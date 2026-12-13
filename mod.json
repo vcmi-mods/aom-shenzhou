@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-shenzhou",
 	"modType": "Expansion",
@@ -19,6 +19,16 @@
 	"changelog": {
 		"0.1.0": [
 			"First public release"
+		],
+		"0.1.1": [
+			"Fixed: Xuanyuan's ultimate never summoned the Yinglong when the first friendly stack fell",
+			"Fixed: Great Flood now pushes back and washes away the units in its row",
+			"Fiend Seals are now unsealed at the Age Stele instead of the Temple of the Sovereigns; the temple blesses each hero once",
+			"Level 5 and 6 dwellings cost 4500 gold, 10 ore and 10 wood (were 3000 gold, 5 ore, 5 wood)",
+			"The war machine bonuses for the Siege Crossbow and Bian Que's specialty now also apply to upgraded forms",
+			"Celestial Raft: new map images, build dialog preview, movement animation and kingdom overview image",
+			"New puzzle map; battlefield obstacle images (fields, forests, peach groves, prairie, herbs, drought, earth walls) redrawn",
+			"Shoot and Move ability now has a proper name and description"
 		]
 	},
 	"depends": [

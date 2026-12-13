@@ -31,8 +31,15 @@ function Script:applicableTarget(mechanics, problem, target) return true end
 
 function Script:apply(mechanics, server, target)
 	Base.apply(self, mechanics, server, target)
-	if not Sac.real(server) or self._row == nil then return end
-	local battle, side, row = mechanics:getBattle(), mechanics:getCasterSide(), self._row
+	-- transformTarget and apply are not the same object (self._row is nil here, so pushing back and washing away never took effect before): read the row from the target
+	if not Sac.real(server) or #target == 0 then return end
+	local row = nil
+	for _, d in ipairs(target) do
+		local h = d.hex or (d.unit and d.unit:getPosition())
+		if h and h:isValid() then row = h:getY(); break end
+	end
+	if row == nil then return end
+	local battle, side = mechanics:getBattle(), mechanics:getCasterSide()
 	local dir = side == ENUM.BattleSide.attacker and 1 or -1
 	local pushed = 0
 	for _, d in ipairs(target) do

@@ -303,7 +303,7 @@
 	"AOM_CHI_SKIRMISH": {
 		"hidden": true,
 		"creatureNature": false,
-		"description": "Already shot this turn; can only move.",
+		"description": "{Shoot and Move}\nShoot once, then move once more this turn",
 		"valueDescriptions": {
 			"1": "Already shot this turn; can only move."
 		}
@@ -573,6 +573,10 @@
 		"creatureNature": false
 	},
 	"AOM_CHI_UL_LASTRD": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_UL_XYPEND": {
 		"hidden": true,
 		"creatureNature": false
 	},

@@ -476,6 +476,7 @@
 			"aomChiRaftTerrace": {
 				"name": "Raft Terrace",
 				"boat": "aomChiRaft",
+				"kingdomOverviewImage": "aom/chi/boat/aomChiRaftTerraceKingdom.def",
 				"rmg": {
 					"value": 7000,
 					"rarity": 30,
@@ -504,6 +505,9 @@
 			"aomChiRaft": {
 				"name": "Celestial Raft",
 				"special": true,
+				"dialogTitle": "Build A New Celestial Raft",
+				"buildButtonTooltip": "Build Celestial Raft",
+				"cancelButtonTooltip": "Don't build Celestial Raft",
 				"layer": "aviate",
 				"cost": {
 					"wood": 10,
@@ -555,6 +559,18 @@
 					}
 				],
 				"actualAnimation": "aom/chi/boat/aomChiRaft.def",
+				"previewAnimation": "aom/chi/boat/aomChiRaftPreview.json",
+				"previewBackground": "",
+				"sounds": {
+					"move": [ "horse08" ]
+				},
+				"movementAnimation": {
+					"ascending": [ 0, 8 ],
+					"high": [ 8, 16 ],
+					"descending": [ 16, 24 ],
+					"low": [ 24, 32 ],
+					"verticalOffset": 64
+				},
 				"flagAnimations": [
 					"aom/chi/boat/aomChiRaftFL.def",
 					"aom/chi/boat/aomChiRaftFG.def",

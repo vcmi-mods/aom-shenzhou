@@ -3823,7 +3823,8 @@
 					"limiters": [
 						{
 							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "firstAidTent"
+							"creature": "firstAidTent",
+							"includeUpgrades" : true
 						}
 					]
 				},

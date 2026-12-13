@@ -17,7 +17,7 @@
 		},
 		"text": {
 			"name": "Qiongqi Seal",
-			"description": "{Qiongqi Seal}\n\nYour units are immune to mind spells.\n\nQiongqi helps the wicked and punishes the good; \"when men quarrel it helps the one in the wrong\". One of the seals of the Four Fiends; four of them combine into the {Seal of the Fiends}.\n\nFreeing: bring this seal to a Shenzhou town and click the {Temple of the Sovereigns} (the statues of the Three Sovereigns); the seal is freed (you keep it) and the kingdom gains for good: Shenzhou flyers Speed +1. When all four are freed, Shenzhou level 5-6 growth +1 per week and Shenzhou heroes learn {Command the Four Fiends}.",
+			"description": "{Qiongqi Seal}\n\nYour units are immune to mind spells.\n\nQiongqi helps the wicked and punishes the good; \"when men quarrel it helps the one in the wrong\". One of the seals of the Four Fiends; four of them combine into the {Seal of the Fiends}.\n\nFreeing: bring this seal into a Shenzhou town; it is freed at the {Age Stele} (you keep it) and the kingdom gains for good: Shenzhou flyers Speed +1. When all four are freed, Shenzhou level 5-6 growth +1 per week and Shenzhou heroes learn {Command the Four Fiends}.",
 			"event": "Qiongqi lies at your feet; its bloody wings will raise no more wind. From a crack under its claws you dig out a heavy bronze seal with a winged tiger for its knob - the Qiongqi Seal."
 		},
 		"graphics": {
@@ -44,7 +44,7 @@
 		},
 		"text": {
 			"name": "Taowu Seal",
-			"description": "{Taowu Seal}\n\nEnemy charges (jousting) do not work against your units.\n\nTaowu is proud, fierce and untamable; it \"throws the wilds into turmoil\". One of the seals of the Four Fiends; four of them combine into the {Seal of the Fiends}.\n\nFreeing: bring this seal to a Shenzhou town and click the {Temple of the Sovereigns} (the statues of the Three Sovereigns); the seal is freed (you keep it) and the kingdom gains for good: Shenzhou units Defense +1. When all four are freed, Shenzhou level 5-6 growth +1 per week and Shenzhou heroes learn {Command the Four Fiends}.",
+			"description": "{Taowu Seal}\n\nEnemy charges (jousting) do not work against your units.\n\nTaowu is proud, fierce and untamable; it \"throws the wilds into turmoil\". One of the seals of the Four Fiends; four of them combine into the {Seal of the Fiends}.\n\nFreeing: bring this seal into a Shenzhou town; it is freed at the {Age Stele} (you keep it) and the kingdom gains for good: Shenzhou units Defense +1. When all four are freed, Shenzhou level 5-6 growth +1 per week and Shenzhou heroes learn {Command the Four Fiends}.",
 			"event": "Taowu roared to its last breath, its tusks broken all over the ground. Deep in the cave it guarded lies a black bronze seal carved with fierce patterns - the Taowu Seal."
 		},
 		"graphics": {
@@ -69,7 +69,7 @@
 		},
 		"text": {
 			"name": "Paoxiao Seal",
-			"description": "{Paoxiao Seal}\n\nEnemy life drain does not work on your units.\n\nPaoxiao has a sheep's body and a human face, with eyes under its armpits; \"it eats people\". One of the seals of the Four Fiends; four of them combine into the {Seal of the Fiends}.\n\nFreeing: bring this seal to a Shenzhou town and click the {Temple of the Sovereigns} (the statues of the Three Sovereigns); the seal is freed (you keep it) and the kingdom gains for good: each Shenzhou town with a Temple of the Sovereigns makes 500 more gold a day. When all four are freed, Shenzhou level 5-6 growth +1 per week and Shenzhou heroes learn {Command the Four Fiends}.",
+			"description": "{Paoxiao Seal}\n\nEnemy life drain does not work on your units.\n\nPaoxiao has a sheep's body and a human face, with eyes under its armpits; \"it eats people\". One of the seals of the Four Fiends; four of them combine into the {Seal of the Fiends}.\n\nFreeing: bring this seal into a Shenzhou town; it is freed at the {Age Stele} (you keep it) and the kingdom gains for good: each Shenzhou town with a Temple of the Sovereigns makes 500 more gold a day. When all four are freed, Shenzhou level 5-6 growth +1 per week and Shenzhou heroes learn {Command the Four Fiends}.",
 			"event": "Paoxiao's great maw under its armpit has closed at last. In the gold and silver it swallowed you find a seal with a sheep's body and a human face - the Paoxiao Seal."
 		},
 		"graphics": {
@@ -105,7 +105,7 @@
 		},
 		"text": {
 			"name": "Dijiang Seal",
-			"description": "{Dijiang Seal}\n\nYour units are never afraid and are not affected by Berserk.\n\nDijiang is like a yellow sack with six legs and four wings, faceless chaos, \"yet it knows song and dance\". One of the seals of the Four Fiends; four of them combine into the {Seal of the Fiends}.\n\nFreeing: bring this seal to a Shenzhou town and click the {Temple of the Sovereigns} (the statues of the Three Sovereigns); the seal is freed (you keep it) and the kingdom gains for good: Shenzhou units Morale +1. When all four are freed, Shenzhou level 5-6 growth +1 per week and Shenzhou heroes learn {Command the Four Fiends}.",
+			"description": "{Dijiang Seal}\n\nYour units are never afraid and are not affected by Berserk.\n\nDijiang is like a yellow sack with six legs and four wings, faceless chaos, \"yet it knows song and dance\". One of the seals of the Four Fiends; four of them combine into the {Seal of the Fiends}.\n\nFreeing: bring this seal into a Shenzhou town; it is freed at the {Age Stele} (you keep it) and the kingdom gains for good: Shenzhou units Morale +1. When all four are freed, Shenzhou level 5-6 growth +1 per week and Shenzhou heroes learn {Command the Four Fiends}.",
 			"event": "Dijiang has no face; when it falls, only a red glow slowly fades. Where the light dies, a jade seal with six legs and four wings is left - the Dijiang Seal."
 		},
 		"graphics": {
@@ -172,7 +172,7 @@
 		},
 		"text": {
 			"name": "Seal of the Fiends",
-			"description": "{Seal of the Fiends}\n\nAll effects of the four Fiend Seals; also in battle enemy myth units Morale -2.\n\nShun banished the four fiendish clans to the four frontiers to hold off the demons. The four seals combine into one jade seal, and the beasts bow before it.\n\nFreeing: bring it to a Shenzhou town and click the {Temple of the Sovereigns} (the statues of the Three Sovereigns) to free all four at once: the kingdom gains all the freeing effects of the four seals for good, Shenzhou level 5-6 growth +1 per week, and Shenzhou heroes learn {Command the Four Fiends}.",
+			"description": "{Seal of the Fiends}\n\nAll effects of the four Fiend Seals; also in battle enemy myth units Morale -2.\n\nShun banished the four fiendish clans to the four frontiers to hold off the demons. The four seals combine into one jade seal, and the beasts bow before it.\n\nFreeing: bring it into a Shenzhou town to free all four at once at the {Age Stele}: the kingdom gains all the freeing effects of the four seals for good, Shenzhou level 5-6 growth +1 per week, and Shenzhou heroes learn {Command the Four Fiends}.",
 			"event": "The four Fiend Seals lock together in your hands; bronze, jade and black bronze melt into one jade seal with a fiend crouching at each corner - the Seal of the Fiends."
 		},
 		"graphics": {
