@@ -1,0 +1,45 @@
+{
+	"basepath": "aom/chi/boat/aomChiRaftPreview/",
+	"images": [
+		{
+			"group": 0,
+			"frame": 0,
+			"file": "aomChiRaftH000.png"
+		},
+		{
+			"group": 0,
+			"frame": 1,
+			"file": "aomChiRaftH001.png"
+		},
+		{
+			"group": 0,
+			"frame": 2,
+			"file": "aomChiRaftH002.png"
+		},
+		{
+			"group": 0,
+			"frame": 3,
+			"file": "aomChiRaftH003.png"
+		},
+		{
+			"group": 0,
+			"frame": 4,
+			"file": "aomChiRaftH004.png"
+		},
+		{
+			"group": 0,
+			"frame": 5,
+			"file": "aomChiRaftH005.png"
+		},
+		{
+			"group": 0,
+			"frame": 6,
+			"file": "aomChiRaftH006.png"
+		},
+		{
+			"group": 0,
+			"frame": 7,
+			"file": "aomChiRaftH007.png"
+		}
+	]
+}

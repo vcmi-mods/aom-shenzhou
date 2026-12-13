@@ -4,7 +4,7 @@
 			"aomChiQiongqiBank": {
 				"rewards": {
 					"insert@1": {
-						"message": "Qiongqi falls from the cliff, then swoops back as True Qiongqi; when you bring it down once more, it folds its wings and bows to you as its master. In the bone nest you find a black jade seal with a winged tiger for its knob, and the gems it collected.",
+						"message": "Qiongqi falls from the cliff, then swoops back as True Qiongqi; when you bring it down once more, it folds its wings and bows to you as its master. In the bone nest you find a black jade seal with a winged tiger for its knob, and the gems it collected.\n\nThe Book of Chaos you carry flutters and takes a copy of the seal.",
 						"appearChance": {
 							"min": 0,
 							"max": 100
@@ -65,7 +65,7 @@
 			"aomChiTaowuBank": {
 				"rewards": {
 					"insert@1": {
-						"message": "Taowu smashes the last tree and falls before the altar, then stands up again as True Taowu; when you bring it down once more, it lowers its tusks and will follow you. Under the altar lies a bronze seal with a long-tusked tiger for its knob.",
+						"message": "Taowu smashes the last tree and falls before the altar, then stands up again as True Taowu; when you bring it down once more, it lowers its tusks and will follow you. Under the altar lies a bronze seal with a long-tusked tiger for its knob.\n\nThe Book of Chaos you carry flutters and takes a copy of the seal.",
 						"appearChance": {
 							"min": 0,
 							"max": 100
@@ -126,7 +126,7 @@
 			"aomChiPaoxiaoBank": {
 				"rewards": {
 					"insert@1": {
-						"message": "Paoxiao sinks into the mud, then bursts out again as True Paoxiao; when you drive it back once more, it licks the mud from its lips and will follow you. From a bronze cauldron you fish out a green jade seal; a layer of mercury lies at the bottom.",
+						"message": "Paoxiao sinks into the mud, then bursts out again as True Paoxiao; when you drive it back once more, it licks the mud from its lips and will follow you. From a bronze cauldron you fish out a green jade seal; a layer of mercury lies at the bottom.\n\nThe Book of Chaos you carry flutters and takes a copy of the seal.",
 						"appearChance": {
 							"min": 0,
 							"max": 100
@@ -187,7 +187,7 @@
 			"aomChiDijiangBank": {
 				"rewards": {
 					"insert@1": {
-						"message": "The fog clears, and Dijiang shrinks into a yellow sack, then swells up again as True Dijiang; when you scatter it once more, it dances around you and will follow you. By the hole you find a red jade seal and a pile of stones smelling of sulfur.",
+						"message": "The fog clears, and Dijiang shrinks into a yellow sack, then swells up again as True Dijiang; when you scatter it once more, it dances around you and will follow you. By the hole you find a red jade seal and a pile of stones smelling of sulfur.\n\nThe Book of Chaos you carry flutters and takes a copy of the seal.",
 						"appearChance": {
 							"min": 0,
 							"max": 100
