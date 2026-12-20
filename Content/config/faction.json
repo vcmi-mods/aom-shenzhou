@@ -675,9 +675,9 @@
 					"name": "Upg. Yazi Cliff",
 					"description": "The upgraded Yazi Cliff lets you recruit Glaring Yazi and Blade Yazi, and convert between them in town.",
 					"cost": {
-						"gold": 3000,
+						"gold": 6000,
 						"ore": 10,
-						"crystal": 5
+						"crystal": 10
 					},
 					"upgrades": "dwellingLvl7"
 				},
@@ -685,9 +685,9 @@
 					"name": "Upg. Yazi Cliff",
 					"description": "The upgraded Yazi Cliff lets you recruit Glaring Yazi and Blade Yazi, and convert between them in town.",
 					"cost": {
-						"gold": 3000,
+						"gold": 6000,
 						"ore": 10,
-						"crystal": 5
+						"crystal": 10
 					},
 					"upgrades": "dwellingUpLvl7",
 					"mode": "auto"

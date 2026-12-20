@@ -19,7 +19,7 @@ function Script:onRoundStart(server, battle, unit, other)
 		if Sac.real(server) then Sac.log(server, battle, 45, { name }, {}) end
 		return
 	end
-	server:addUnitBonus(battle, unit, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomChiGpLeave", val = 1, hidden = true, stacking = "aomChiGpLeave",
+	server:addUnitBonus(battle, unit, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-shenzhou:aomChiGpLeave", val = 1, hidden = true, stacking = "aomChiGpLeave",
 		sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber, duration = ENUM.BonusDuration.oneBattle, addInfo = { left = left } }, false)
 	server:addUnitBonus(battle, unit, { type = "AOM_CHI_GP_LEAVE", val = left, sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber,
 		duration = ENUM.BonusDuration.oneBattle, stacking = "aomChiGpLeaveMark" }, false)

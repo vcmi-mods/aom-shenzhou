@@ -13,12 +13,17 @@ local function go(self, server, battle, unit)
 	for _, v in ipairs(list) do
 		local miss = v:getMaxHealth() - v:getFirstHPleft()
 		local hp = math.min(amount, miss)
-		if hp > 0 then server:healUnit(battle, v, hp, ENUM.HealLevel.heal, ENUM.HealPower.permanent); healed[#healed + 1] = v; total = total + hp end
+		if hp > 0 then
+			local restored = server:healUnit(battle, v, hp, ENUM.HealLevel.heal, ENUM.HealPower.permanent) or 0      -- 2026-12-13 (QA14): use the amount actually restored by healUnit
+			if restored > 0 then healed[#healed + 1] = v; total = total + restored end
+		end
 	end
 	if #healed == 0 then return end
 	G.anim(server, battle, healed, G.FX.heal, true)
-	server:refreshBattleUnits(battle)
-	G.log(server, battle, 10, { G.name(unit) }, { #healed, total })
+	if G.real(server) then      -- 2026-12-13 (QA14): no refresh and no battle log during AI simulation
+		server:refreshBattleUnits(battle)
+		G.log(server, battle, 10, { G.name(unit) }, { #healed, total })
+	end
 end
 function Script:onBattleStart(server, battle, unit) go(self, server, battle, unit) end
 function Script:onRoundStart(server, battle, unit) go(self, server, battle, unit) end

@@ -47,7 +47,7 @@ function Script:onBattleStart(server, battle, unit)
 	elseif mode == "pishan" then
 		if not find(battle, unit, "juling", false) then return end
 		for _, v in ipairs(battle:getUnitsIf(function(v) return G.ally(battle, unit, v) and not v:isTurret() end)) do
-			G.add(server, battle, v, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomChiPlot", val = 1, tag = "aomChiSave", hidden = true, addInfo = { mode = "save" } })
+			G.add(server, battle, v, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-shenzhou:aomChiPlot", val = 1, tag = "aomChiSave", hidden = true, addInfo = { mode = "save" } })
 		end
 	elseif mode == "qiling" then
 		if not find(battle, unit, "yang", true) then return end
@@ -207,9 +207,11 @@ function Script:onRoundStart(server, battle, unit)
 	G.drop(server, battle, unit, "AOM_CHI_JUELONG_PENDING")
 	local miss = unit:getBaseAmount() * unit:getMaxHealth() - unit:getAvailableHealth()
 	if miss > 0 then server:healUnit(battle, unit, miss, ENUM.HealLevel.resurrect, ENUM.HealPower.permanent) end
-	G.add(server, battle, unit, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomChiExtra", val = 50, tag = "aomChiJuelong", addInfo = { school = "air", log = 26 } })
+	G.add(server, battle, unit, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-shenzhou:aomChiExtra", val = 50, tag = "aomChiJuelong", addInfo = { school = "air", log = 26 } })
 	G.add(server, battle, unit, { type = "AOM_CHI_THUNDERGOD", val = 1 })
-	server:refreshBattleUnits(battle)
-	show(server, battle, { unit }, 31, { G.name(unit) }, {})
+	if G.real(server) then      -- 2026-12-13 (QA14): no refresh and no battle log during AI simulation
+		server:refreshBattleUnits(battle)
+		show(server, battle, { unit }, 31, { G.name(unit) }, {})
+	end
 end
 return Script

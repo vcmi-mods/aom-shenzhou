@@ -51,7 +51,7 @@ local function siegeway(server, battle, unit)
 		end
 	end
 	if changed then
-		server:refreshBattleUnits(battle)
+		if real(server) then server:refreshBattleUnits(battle) end      -- 2026-12-13 (QA14): no refresh during AI simulation
 		if real(server) and bonus.val > 0 then
 			if defending then server:appendLog(battle, { append = { "core.bonus." .. LOG .. ".description.5" }, replaceNumbers = { standing, bonus.val } })
 			else server:appendLog(battle, { append = { "core.bonus." .. LOG .. ".description.6" }, replaceNumbers = { #WALLS - standing, bonus.val } }) end

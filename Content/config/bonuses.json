@@ -291,7 +291,7 @@
 	"AOM_CHI_FLASH_RAGE": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Killing Rage}\nFlash 80%, cooldown 3; acts\nagain after wiping a stack",
+		"description": "{Killing Rage}\nFlash 60%, cooldown 3; acts\nagain after wiping a stack",
 		"graphics": {
 			"icon": "aom/chi/abicons/flash.png"
 		}

@@ -27,7 +27,8 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 	end
 	if not back or not G.foe(battle, unit, back) then return end
 	G.anim(server, battle, { back }, G.FX.hit, true)      -- the pierced stack also shows the hit effect
+	local bname = G.name(back)      -- 2026-12-13 (QA14): take the name before the damage
 	local d = G.hurt(server, battle, { { u = back, hp = math.max(1, math.floor(t.damage / 2)) } })
-	if d > 0 and G.real(server) then server:refreshBattleUnits(battle); G.log(server, battle, 97, { G.name(back) }, { d }) end
+	if d > 0 and G.real(server) then server:refreshBattleUnits(battle); G.log(server, battle, 97, { bname }, { d }) end
 end
 return Script

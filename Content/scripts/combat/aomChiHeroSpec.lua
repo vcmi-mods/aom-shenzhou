@@ -50,11 +50,12 @@ function Script:onBattleStart(server, battle, unit)
 			if v:getAvailableHealth() > hp then t, hp = v, v:getAvailableHealth() end
 		end
 		if t == nil then return end
+		local tname = G.name(t)      -- 2026-12-13 (QA14): take the name before the damage
 		local d = G.hurt(server, battle, { { u = t, hp = 20 * lv(unit) } })
 		G.anim(server, battle, { t }, G.FX.hit, true)
 		if t:isAlive() then G.stun(server, battle, t, 1, "AOM_CHI_STUNNED") end
 		server:refreshBattleUnits(battle)
-		G.log(server, battle, 42, { G.name(t) }, { d })
+		G.log(server, battle, 42, { tname }, { d })
 	elseif m == "houyi" then
 		local list = foes(battle, unit)
 		if #list == 0 then return end
@@ -90,10 +91,13 @@ function Script:onRoundStart(server, battle, unit)      -- from round 2
 		if best == nil then return end
 		local pct = 10 + 5 * math.floor(lv(unit) / 5)
 		local hp = math.min(miss, math.max(1, math.floor(best:getBaseAmount() * best:getMaxHealth() * pct / 100)))
-		server:healUnit(battle, best, hp, ENUM.HealLevel.heal, ENUM.HealPower.permanent)
+		local restored = server:healUnit(battle, best, hp, ENUM.HealLevel.heal, ENUM.HealPower.permanent) or 0      -- 2026-12-13 (QA14): use the amount actually restored by healUnit (heal only tops up the first unit, often less than hp)
+		if restored <= 0 then return end
 		G.anim(server, battle, { best }, G.FX.heal, true)
-		server:refreshBattleUnits(battle)
-		G.log(server, battle, 113, { G.name(best) }, { hp })
+		if G.real(server) then      -- 2026-12-13 (QA14): no refresh and no battle log during AI simulation
+			server:refreshBattleUnits(battle)
+			G.log(server, battle, 113, { G.name(best) }, { restored })
+		end
 	end
 end
 

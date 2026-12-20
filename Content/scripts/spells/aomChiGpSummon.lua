@@ -70,7 +70,7 @@ function Script:apply(mechanics, server, target)
 		local left = self.leave + Sac.extra(self, mechanics)
 		for _, u in ipairs(list) do
 			if not u:hasBonuses({ type = "AOM_CHI_GP_LEAVE" }) then      -- only the newly summoned ones
-				server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomChiGpLeave", val = 1, hidden = true, stacking = "aomChiGpLeave",
+				server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-shenzhou:aomChiGpLeave", val = 1, hidden = true, stacking = "aomChiGpLeave",
 					sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber, duration = ENUM.BonusDuration.oneBattle, addInfo = { left = left } }, false)
 				server:addUnitBonus(battle, u, { type = "AOM_CHI_GP_LEAVE", val = left, sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber,
 					duration = ENUM.BonusDuration.oneBattle, stacking = "aomChiGpLeaveMark" }, false)

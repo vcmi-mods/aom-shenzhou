@@ -1,0 +1,9 @@
+{
+	"basepath" : "aom/chi/cursors/aomChiCursorWall/",
+	"images" : [
+		{
+			"frame" : 0,
+			"file" : "aomChiCursorWall.png"
+		}
+	]
+}

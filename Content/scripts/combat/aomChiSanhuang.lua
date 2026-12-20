@@ -48,7 +48,7 @@ local function heroLv(battle, side) return math.max(1, get(battle, side, "AOM_CH
 local function foes(battle, side) return battle:getUnitsIf(function(u) return u:isAlive() and not u:isGhost() and not u:isTurret() and u:getSide() ~= side and not u:hasBonuses({ type = "SIEGE_WEAPON" }) end) end
 local function mine(battle, side) return battle:getUnitsIf(function(u) return u:isAlive() and not u:isGhost() and not u:isTurret() and u:getSide() == side and not u:hasBonuses({ type = "SIEGE_WEAPON" }) end) end
 local function heal(server, battle, u, v)
-	if v > 0 and u:getAvailableHealth() < u:getTotalHealth() then server:healUnit(battle, u, v, ENUM.HealLevel.heal, ENUM.HealPower.permanent) return true end
+	if v > 0 and u:getAvailableHealth() < u:getTotalHealth() then return (server:healUnit(battle, u, v, ENUM.HealLevel.heal, ENUM.HealPower.permanent) or 0) > 0 end      -- 2026-12-13 (QA14): decide whether anything was healed from the amount actually restored
 	return false
 end
 
@@ -206,7 +206,10 @@ NAMED[5 * 8 + 2] = function(server, battle, side, dbl)      -- Jiji
 	for _, u in ipairs(battle:getUnitsIf(function(u) return u:getSide() == side and not u:isGhost() and not u:isTurret() and not u:copy():isSummoned() and not u:hasBonuses({ type = "SIEGE_WEAPON" }) end)) do
 		local lost = u:getBaseAmount() * u:getMaxHealth() - u:getAvailableHealth()
 		local v = math.max(math.floor(lost * (dbl and 1 or 0.5)), math.min(lost, 5 * heroLv(battle, side)))      -- with small losses heals at least hero level x 5
-		if v > 0 then server:healUnit(battle, u, v, ENUM.HealLevel.resurrect, ENUM.HealPower.permanent); total = total + v; if u:isAlive() then fx[#fx + 1] = u end end
+		if v > 0 then      -- 2026-12-13 (QA14): use the amount actually restored by healUnit
+			local restored = server:healUnit(battle, u, v, ENUM.HealLevel.resurrect, ENUM.HealPower.permanent) or 0
+			if restored > 0 then total = total + restored; if u:isAlive() then fx[#fx + 1] = u end end
+		end
 	end
 	if G.real(server) then G.anim(server, battle, fx, G.FX.revive, true); server:refreshBattleUnits(battle); G.log(server, battle, 91, {}, { total }) end
 end
@@ -273,7 +276,10 @@ NAMED[3 * 8 + 3] = function(server, battle, side, dbl)      -- Dui for Lake
 	for _, u in ipairs(battle:getUnitsIf(function(u) return u:getSide() == side and not u:isGhost() and not u:isTurret() and not u:copy():isSummoned() and not u:hasBonuses({ type = "SIEGE_WEAPON" }) end)) do
 		local lost = u:getBaseAmount() * u:getMaxHealth() - u:getAvailableHealth()
 		local v = math.floor(lost * (dbl and 0.5 or 0.25))
-		if v > 0 then server:healUnit(battle, u, v, ENUM.HealLevel.resurrect, ENUM.HealPower.permanent); total = total + v; if u:isAlive() then fx[#fx + 1] = u end end
+		if v > 0 then      -- 2026-12-13 (QA14): use the amount actually restored by healUnit
+			local restored = server:healUnit(battle, u, v, ENUM.HealLevel.resurrect, ENUM.HealPower.permanent) or 0
+			if restored > 0 then total = total + restored; if u:isAlive() then fx[#fx + 1] = u end end
+		end
 	end
 	if G.real(server) then G.anim(server, battle, fx, G.FX.revive, true) end
 	pureLog(server, battle, 152, { total })
@@ -355,7 +361,7 @@ local function summonBeast(server, battle, side, q, count, turns)
 	server:addUnit(battle, { count = count, type = c, side = side, position = pos, summoned = true })
 	local u = battle:getUnitByPos(pos, true)
 	if u then
-		server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomChiGpLeave", val = 1, hidden = true, stacking = "aomChiGpLeave",
+		server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-shenzhou:aomChiGpLeave", val = 1, hidden = true, stacking = "aomChiGpLeave",
 			sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber, duration = ENUM.BonusDuration.oneBattle, addInfo = { left = turns } }, false)
 		server:addUnitBonus(battle, u, { type = "AOM_CHI_GP_LEAVE", val = turns, sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber,
 			duration = ENUM.BonusDuration.oneBattle, stacking = "aomChiGpLeaveMark" }, false)
@@ -469,7 +475,14 @@ local function herbRound(server, battle, side)
 					if p:size() > 0 then
 						server:removeUnitBonuses(battle, u, p)
 						local sh = u:getBonuses({ type = "STACK_HEALTH" }):filter(function(b) return b:getVal() < 0 end)
-						if sh:size() > 0 then server:removeUnitBonuses(battle, u, sh) end
+						-- Poisons do not stack, the engine shows only the strongest one: remove them one by one and remove the worsening trigger too
+						for _ = 1, 40 do
+							if sh:size() == 0 then break end
+							server:removeUnitBonuses(battle, u, sh)
+							sh = u:getBonuses({ type = "STACK_HEALTH" }):filter(function(b) return b:getVal() < 0 end)
+						end
+						local tick = u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return string.find(b:getSubtype() or "", "kadPoisonTick", 1, true) ~= nil end)
+						if tick:size() > 0 then server:removeUnitBonuses(battle, u, tick) end
 						G.add(server, battle, u, { type = "PRIMARY_SKILL", subtype = "primarySkill.attack", val = 2, turns = 2, tag = "aomChiTaste" })
 					end
 				end
@@ -728,7 +741,7 @@ function Script:onActionFinished(server, battle, unit)
 		server:addUnit(battle, { count = n, type = c, side = side, position = pos, summoned = true })
 		local u = battle:getUnitByPos(pos, true)
 		if u then
-			server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomChiGpLeave", val = 1, hidden = true, stacking = "aomChiGpLeave",
+			server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-shenzhou:aomChiGpLeave", val = 1, hidden = true, stacking = "aomChiGpLeave",
 				sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber, duration = ENUM.BonusDuration.oneBattle, addInfo = { left = 3 } }, false)
 			if G.real(server) and not born then server:showBattleAnimation(battle, { { unit = u } }, "aom/chi/fx/spClay.json", "aom/chi/sp_aomChiGpClay.ogg", 1.0, true) end
 		end
