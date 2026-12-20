@@ -173,7 +173,7 @@ function M.hurt(server, battle, list)   -- list = { {u, hp} }, returns total dam
 	local total = 0
 	for _, h in ipairs(list) do
 		local d = math.min(h.hp, h.u:getAvailableHealth())
-		if d > 0 then server:damageUnit(battle, h.u, d); total = total + d end
+		if d > 0 then total = total + (server:damageUnit(battle, h.u, d) or 0) end      -- 2026-12-13 (QA14): add up the damage actually dealt by damageUnit
 	end
 	return total
 end
@@ -208,7 +208,7 @@ function M.ignite(server, battle, u, dmg, turns)
 	if not u:isAlive() or M.immune(u, "fire") or dmg <= 0 then return false end
 	M.drop(server, battle, u, "AOM_CHI_BURNING")
 	M.dropTag(server, battle, u, "aomChiBurn")
-	M.add(server, battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomChiBurn", val = dmg, turns = turns + 1, tag = "aomChiBurn", hidden = true })
+	M.add(server, battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-shenzhou:aomChiBurn", val = dmg, turns = turns + 1, tag = "aomChiBurn", hidden = true })
 	M.add(server, battle, u, { type = "AOM_CHI_BURNING", val = dmg, turns = turns + 1 })
 	return true
 end

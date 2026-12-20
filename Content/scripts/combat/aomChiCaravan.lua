@@ -13,7 +13,7 @@ local function track(server, battle, side)
 	for _, u in ipairs(shooters(battle, side)) do
 		if not u:hasBonuses({ type = "AOM_CHI_CARAVAN_TRACK" }) then
 			G.add(server, battle, u, { type = "AOM_CHI_CARAVAN_TRACK", val = 1, hidden = true })
-			server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomChiCaravan", val = 0, hidden = true, duration = ENUM.BonusDuration.oneBattle,
+			server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-shenzhou:aomChiCaravan", val = 0, hidden = true, duration = ENUM.BonusDuration.oneBattle,
 				valueType = ENUM.BonusValueType.baseNumber, sourceType = ENUM.BonusSource.other, sourceID = "aomChiCaravanTrack", stacking = "aomChiCaravanTrack" }, false)
 		end
 	end

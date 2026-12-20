@@ -9,9 +9,12 @@ function Script:onRoundStart(server, battle, unit)
 	local hp = math.floor(unit:getMaxHealth() * unit:getCount() * (self.val or 20) / 100)
 	hp = math.min(hp, unit:getMaxHealth() - unit:getFirstHPleft())
 	if hp <= 0 then return end
-	server:healUnit(battle, unit, hp, ENUM.HealLevel.heal, ENUM.HealPower.permanent)
+	local restored = server:healUnit(battle, unit, hp, ENUM.HealLevel.heal, ENUM.HealPower.permanent) or 0      -- 2026-12-13 (QA14): use the amount actually restored by healUnit
+	if restored <= 0 then return end
 	G.anim(server, battle, { unit }, G.FX.fire, true)
-	server:refreshBattleUnits(battle)
-	G.log(server, battle, 22, { G.name(unit) }, { hp })
+	if G.real(server) then      -- 2026-12-13 (QA14): no refresh and no battle log during AI simulation
+		server:refreshBattleUnits(battle)
+		G.log(server, battle, 22, { G.name(unit) }, { restored })
+	end
 end
 return Script

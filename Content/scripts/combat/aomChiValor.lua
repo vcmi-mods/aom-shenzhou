@@ -27,6 +27,6 @@ end
 function Script:onRoundStart(server, battle, unit)
 	if not unit:isAlive() or not unit:hasBonuses({ type = USED }) or unit:hasBonuses({ type = RAGE }) then return end
 	G.hurt(server, battle, { { u = unit, hp = unit:getAvailableHealth() } })
-	server:refreshBattleUnits(battle)
+	if G.real(server) then server:refreshBattleUnits(battle) end      -- 2026-12-13 (QA14): no refresh during AI simulation
 end
 return Script

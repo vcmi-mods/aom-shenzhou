@@ -29,9 +29,10 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 	G.dropTag(server, battle, unit, ST)
 	gain = math.floor(gain)
 	if gain <= 0 then return end
-	server:healUnit(battle, unit, gain, ENUM.HealLevel.resurrect, ENUM.HealPower.permanent)
+	local restored = server:healUnit(battle, unit, gain, ENUM.HealLevel.resurrect, ENUM.HealPower.permanent) or 0      -- 2026-12-13 (QA14): use the amount actually restored by healUnit (no animation or log at full health)
+	if restored <= 0 then return end
 	G.anim(server, battle, { unit }, mode == "gold" and G.FX.gold or G.FX.heal, true)
 	server:refreshBattleUnits(battle)
-	G.log(server, battle, mode == "gold" and 8 or 24, { G.name(unit) }, { gain })
+	G.log(server, battle, mode == "gold" and 8 or 24, { G.name(unit) }, { restored })
 end
 return Script

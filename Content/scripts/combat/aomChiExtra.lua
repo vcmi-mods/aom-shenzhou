@@ -21,7 +21,8 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 	local us = {}
 	for _, h in ipairs(hits) do us[#us + 1] = h.u end
 	G.anim(server, battle, us, self.school == "air" and G.FX.bolt or G.FX.hit, true)
+	local who = G.name(self.log == 28 and hits[1].u or unit)      -- 2026-12-13 (QA14): take the name before the damage
 	local total = G.hurt(server, battle, hits)
-	if total > 0 then G.log(server, battle, self.log or 26, { G.name(self.log == 28 and hits[1].u or unit) }, { total }) end
+	if total > 0 then G.log(server, battle, self.log or 26, { who }, { total }) end
 end
 return Script

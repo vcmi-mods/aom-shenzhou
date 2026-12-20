@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-shenzhou",
 	"modType": "Expansion",
@@ -29,6 +29,14 @@
 			"Celestial Raft: new map images, build dialog preview, movement animation and kingdom overview image",
 			"New puzzle map; battlefield obstacle images (fields, forests, peach groves, prairie, herbs, drought, earth walls) redrawn",
 			"Shoot and Move ability now has a proper name and description"
+		],
+		"0.1.2": [
+			"New optional compatibility submod: Takamagahara myth units count as myth units for Shenzhou abilities (loads only when Takamagahara is enabled)",
+			"Yazi line stronger: more health, Attack, Defense and damage; Flash Strike deals 60% (Blade) and 100% (Glare) damage, Life Drain 20%; the upgraded level 7 dwellings cost 6000 gold and 10 crystal",
+			"Shennong's herbs now cure every poison on the stack",
+			"New spell-targeting cursors for more god powers",
+			"Battle scripts: damage, healing and counters now use the amounts actually dealt or restored; nothing is shown or logged while the AI simulates; shooters without ammo count as melee units",
+			"The town hall background is a palette image again (fixes a blue strip in the lower left corner)"
 		]
 	},
 	"depends": [

@@ -1,0 +1,267 @@
+// Shenzhou: Takamagahara myth units also count as myth units.
+{
+	"aom-takamagahara:aomJapAsura": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapAsuraBlaze": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapAsuraThree": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapHonengyo": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapJorogumo": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapJorogumoLady": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKamaitachi": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKamaitachiGale": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKamaitachiTrio": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKappa": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKitsune": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKuroBozu": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapKyubi": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapMagumo": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapOni": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapOnmoraki": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapOrochi": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapOrochiKoshi": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapOrochiMurakumo": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapRaiju": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapShinigami": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapShinigamiRevenant": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapShinigamiVengeful": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapShutenDoji": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapSojobo": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapTengu": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapTsuchigumo": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapUmiNyudo": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapUmibozu": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapWanyudo": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapWretch": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapYamata": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-takamagahara:aomJapYukiOnna": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}

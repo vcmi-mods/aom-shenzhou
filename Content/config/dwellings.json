@@ -273,7 +273,7 @@
 					"rarity": 50,
 					"zoneLimit": 1
 				},
-				"bannedForRandomDwelling": true,
+				"bannedForRandomDwelling": false,
 				"creatures": [
 					[
 						"aomChiTrueQinglong",

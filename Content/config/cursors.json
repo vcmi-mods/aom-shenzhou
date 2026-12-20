@@ -1,4 +1,7 @@
 // Spell cursor of Shenzhou itself (no other mod needed): the engine merges config/cursors.json of all mods
 {
-	"aomChiCursorPlace" : { "pivotX" : 16, "pivotY" : 31, "animation" : "aom/chi/cursors/aomChiCursorPlace", "frame" : 0 }
+	"aomChiCursorPlace" : { "pivotX" : 16, "pivotY" : 31, "animation" : "aom/chi/cursors/aomChiCursorPlace", "frame" : 0 },
+	"aomChiCursorBless" : { "pivotX" : 16, "pivotY" : 16, "animation" : "aom/chi/cursors/aomChiCursorBless", "frame" : 0 },
+	"aomChiCursorSweep" : { "pivotX" : 16, "pivotY" : 16, "animation" : "aom/chi/cursors/aomChiCursorSweep", "frame" : 0 },
+	"aomChiCursorWall" : { "pivotX" : 16, "pivotY" : 16, "animation" : "aom/chi/cursors/aomChiCursorWall", "frame" : 0 }
 }

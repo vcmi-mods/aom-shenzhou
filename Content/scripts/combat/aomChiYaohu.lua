@@ -20,7 +20,7 @@ function Script:onBattleStart(server, battle, unit)
 				server:addUnit(battle, { count = 1, type = c, side = side, position = pos, summoned = true })
 				local u = battle:getUnitByPos(pos, true)
 				if u then
-					server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomChiGpLeave", val = 1, hidden = true, stacking = "aomChiGpLeave",
+					server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-shenzhou:aomChiGpLeave", val = 1, hidden = true, stacking = "aomChiGpLeave",
 						sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber, duration = ENUM.BonusDuration.oneBattle, addInfo = { left = 1 } }, false)
 					server:addUnitBonus(battle, u, { type = "AOM_CHI_GP_LEAVE", val = 1, sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber,
 						duration = ENUM.BonusDuration.oneBattle, stacking = "aomChiGpLeaveMark" }, false)

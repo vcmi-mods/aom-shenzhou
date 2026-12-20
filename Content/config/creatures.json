@@ -3810,12 +3810,12 @@
 			"gold": 950
 		},
 		"speed": 10,
-		"hitPoints": 96,
+		"hitPoints": 110,
 		"attack": 17,
-		"defense": 12,
+		"defense": 13,
 		"damage": {
-			"min": 16,
-			"max": 21
+			"min": 17,
+			"max": 22
 		},
 		"doubleWide": true,
 		"growth": 2,
@@ -3854,8 +3854,8 @@
 			},
 			"timeBetweenFidgets": 1
 		},
-		"aiValue": 1823,
-		"fightValue": 1557,
+		"aiValue": 2099,
+		"fightValue": 1793,
 		"upgrades": [
 			"aomChiYaziGlare",
 			"aomChiYaziBlade"
@@ -4007,12 +4007,12 @@
 			"gems": 1
 		},
 		"speed": 11,
-		"hitPoints": 98,
-		"attack": 19,
+		"hitPoints": 125,
+		"attack": 20,
 		"defense": 14,
 		"damage": {
-			"min": 14,
-			"max": 19
+			"min": 17,
+			"max": 23
 		},
 		"doubleWide": true,
 		"growth": 2,
@@ -4035,7 +4035,7 @@
 				"type": "SPELLCASTER",
 				"val": 3,
 				"subtype": "aomChiFlashGlare",
-				"description": "{Flash Strike}\nBlinks into the enemy, 150%\nto all around, cooldown 3",
+				"description": "{Flash Strike}\nBlinks into the enemy, 100%\nto all around, cooldown 3",
 				"icon": "aom/chi/abicons/flash.png"
 			},
 			"b2_casts": {
@@ -4073,8 +4073,8 @@
 			},
 			"timeBetweenFidgets": 1
 		},
-		"aiValue": 2959,
-		"fightValue": 2527,
+		"aiValue": 3563,
+		"fightValue": 3043,
 		"upgrades": [
 			"aomChiYaziBlade"
 		],
@@ -4225,12 +4225,12 @@
 			"gems": 1
 		},
 		"speed": 10,
-		"hitPoints": 130,
-		"attack": 20,
-		"defense": 16,
+		"hitPoints": 165,
+		"attack": 21,
+		"defense": 17,
 		"damage": {
-			"min": 16,
-			"max": 21
+			"min": 19,
+			"max": 26
 		},
 		"doubleWide": true,
 		"growth": 2,
@@ -4247,9 +4247,9 @@
 			},
 			"b0_battle_event_trigger": {
 				"type": "BATTLE_EVENT_TRIGGER",
-				"val": 30,
+				"val": 20,
 				"subtype": "lifeDrain",
-				"description": "{Life Drain}\n30% of damage dealt\nheals this stack",
+				"description": "{Life Drain}\n20% of damage dealt\nheals this stack",
 				"icon": "aom/chi/abicons/drain.png"
 			},
 			"b3_battle_event_trigger": {
@@ -4266,7 +4266,7 @@
 			"b5_aom_chi_flash_rage": {
 				"type": "AOM_CHI_FLASH_RAGE",
 				"val": 1,
-				"description": "{Flash Strike, Killing Rage}\nFlash 80%, cooldown 3; acts\nagain after wiping a stack",
+				"description": "{Flash Strike, Killing Rage}\nFlash 60%, cooldown 3; acts\nagain after wiping a stack",
 				"icon": "aom/chi/abicons/flash.png"
 			}
 		},
@@ -4288,8 +4288,8 @@
 			},
 			"timeBetweenFidgets": 1
 		},
-		"aiValue": 2822,
-		"fightValue": 2410,
+		"aiValue": 3569,
+		"fightValue": 3048,
 		"upgrades": [
 			"aomChiYaziGlare"
 		],

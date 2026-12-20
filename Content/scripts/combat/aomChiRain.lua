@@ -12,12 +12,17 @@ function Script:onRoundStart(server, battle, unit)
 		if v:hasBonuses({ type = "AOM_CHI_BURNING" }) then G.unburn(server, battle, v) end
 		if v:isLiving() then
 			local hp = math.min(amount, v:getMaxHealth() - v:getFirstHPleft())
-			if hp > 0 then server:healUnit(battle, v, hp, ENUM.HealLevel.heal, ENUM.HealPower.permanent); healed[#healed + 1] = v; total = total + hp end
+			if hp > 0 then
+				local restored = server:healUnit(battle, v, hp, ENUM.HealLevel.heal, ENUM.HealPower.permanent) or 0      -- 2026-12-13 (QA14): use the amount actually restored by healUnit
+				if restored > 0 then healed[#healed + 1] = v; total = total + restored end
+			end
 		end
 	end
 	if #healed == 0 then return end
 	G.anim(server, battle, healed, G.FX.rain, true)
-	server:refreshBattleUnits(battle)
-	G.log(server, battle, 11, {}, { #healed, total })
+	if G.real(server) then      -- 2026-12-13 (QA14): no refresh and no battle log during AI simulation
+		server:refreshBattleUnits(battle)
+		G.log(server, battle, 11, {}, { #healed, total })
+	end
 end
 return Script

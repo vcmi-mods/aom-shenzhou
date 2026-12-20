@@ -109,7 +109,7 @@ function Script:apply(mechanics, server, target)
 	Sac.advance(mechanics, server)
 	for _, u in ipairs(battle:getUnitsIf(function(u) return u:isAlive() and u:getSide() == side and not u:isTurret() end)) do
 		server:addUnitBonus(battle, u, {
-			type = "BATTLE_EVENT_TRIGGER", subtype = "aomChiGpZone", val = val,
+			type = "BATTLE_EVENT_TRIGGER", subtype = "aom-shenzhou:aomChiGpZone", val = val,
 			duration = ENUM.BonusDuration.oneBattle, hidden = true, sourceType = ENUM.BonusSource.other, stacking = tag, addInfo = info
 		}, true)
 	end
@@ -126,7 +126,7 @@ function Script:describeTargetStep(mechanics, partialTarget, hoveredHex)
 		local unit = battle:getUnitByPos(hoveredHex, true) or battle:getUnitByPos(hoveredHex, false)
 		local names = { spellName }
 		if unit ~= nil then table.insert(names, unit:getCreature():getNameTextID(unit:getCount())) end
-		return { cursor = "aomChiCursorPlace", text = { append = { "core.genrltxt.27" }, replaceStrings = names }, blockedText = { append = { "core.genrltxt.23" } } }
+		return { cursor = "aomChiCursorWall", text = { append = { "core.genrltxt.27" }, replaceStrings = names }, blockedText = { append = { "core.genrltxt.23" } } }
 	end
 	return { cursor = "aomChiCursorPlace", text = { append = { "core.genrltxt.26" }, replaceStrings = { spellName } } }
 end

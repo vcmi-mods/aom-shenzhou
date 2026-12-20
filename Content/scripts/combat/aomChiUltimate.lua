@@ -214,7 +214,7 @@ end
 function A.chiyou(server, battle, side)
 	local v = 3 * L(battle, side)
 	for _, u in ipairs(mine(battle, side)) do
-		G.add(server, battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomChiGpThunder", val = v, turns = 4, tag = "aomChiGpThunder", hidden = true })
+		G.add(server, battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-shenzhou:aomChiGpThunder", val = v, turns = 4, tag = "aomChiGpThunder", hidden = true })
 		G.add(server, battle, u, { type = "AOM_CHI_GP_THUNDER", val = v, turns = 4, tag = "aomChiGpThunderMark" })
 	end
 	fire(server, battle, side, 78, {}, { v })
@@ -301,7 +301,7 @@ function Script:onBattleStart(server, battle, unit)
 		if G.real(server) then server:refreshBattleUnits(battle); G.log(server, battle, 83, {}, { n }) end
 	elseif m == "fenglei" then      -- every stack on the field gets a hidden script that watches spells
 		for _, u in ipairs(battle:getUnitsIf(function(u) return u:isAlive() and not u:isTurret() and u:getSide() ~= side end)) do
-			server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomChiUltimate", val = 1, hidden = true, stacking = "aomChiFenglei",
+			server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-shenzhou:aomChiUltimate", val = 1, hidden = true, stacking = "aomChiFenglei",
 				sourceType = ENUM.BonusSource.other, valueType = ENUM.BonusValueType.baseNumber, duration = ENUM.BonusDuration.oneBattle,
 				addInfo = { mode = "fengleiWatch", owner = (side == ENUM.BattleSide.attacker) and 1 or 2, lv = L(battle, side) } }, false)
 		end
@@ -445,7 +445,8 @@ function Script:onSpellHit(server, battle, unit, other, payload)
 	local t = list[server:rngInt(1, #list)]
 	if G.immune(t, "air") then return end
 	if G.real(server) then G.anim(server, battle, { t }, G.FX.bolt, true) end
+	local tname = G.name(t)      -- 2026-12-13 (QA14): take the name before the damage
 	local d = G.hurt(server, battle, { { u = t, hp = 5 * (self.lv or 1) } })
-	if G.real(server) then server:refreshBattleUnits(battle); G.log(server, battle, 88, { G.name(t) }, { d }) end
+	if G.real(server) then server:refreshBattleUnits(battle); G.log(server, battle, 88, { tname }, { d }) end
 end
 return Script

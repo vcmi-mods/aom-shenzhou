@@ -21,8 +21,8 @@ local function add(server, battle, u, b)
 end
 local function heal(server, battle, u, val)
 	if val <= 0 or u:hasBonuses({ type = "SIEGE_WEAPON" }) or u:getAvailableHealth() >= u:getTotalHealth() then return false end
-	server:healUnit(battle, u, val, ENUM.HealLevel.heal, ENUM.HealPower.permanent)
-	return true
+	local restored = server:healUnit(battle, u, val, ENUM.HealLevel.heal, ENUM.HealPower.permanent) or 0      -- 2026-12-13 (QA14): decide whether anything was healed from the amount actually restored
+	return restored > 0
 end
 local function units(battle, pred)
 	return battle:getUnitsIf(function(u) return u:isAlive() and not u:isGhost() and not u:isTurret() and pred(u) end)
@@ -126,7 +126,7 @@ function Script:onRoundStart(server, battle, unit, other)
 		if mine:size() > 0 then
 			server:removeUnitBonuses(battle, u, mine)
 			if info.left > 0 and u:isAlive() then
-				server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomChiGpZone", val = self.val or 0, duration = ENUM.BonusDuration.oneBattle, hidden = true,
+				server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-shenzhou:aomChiGpZone", val = self.val or 0, duration = ENUM.BonusDuration.oneBattle, hidden = true,
 					sourceType = ENUM.BonusSource.other, stacking = tag, addInfo = info }, true)
 			end
 		end

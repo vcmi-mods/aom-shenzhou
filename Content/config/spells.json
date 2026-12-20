@@ -185,11 +185,11 @@
 		},
 		"levels": {
 			"base": {
-				"description": "{Flash Strike}\n\nThe Yazi blinks to the densest enemies and strikes every enemy around it (150% damage), cooldown 3 rounds.",
+				"description": "{Flash Strike}\n\nThe Yazi blinks to the densest enemies and strikes every enemy around it (100% damage), cooldown 3 rounds.",
 				"battleEffects": {
 					"flash": {
 						"type": "aomChiFlash",
-						"pct": 150,
+						"pct": 100,
 						"cd": 3,
 						"rage": false
 					}
@@ -399,11 +399,11 @@
 		},
 		"levels": {
 			"base": {
-				"description": "{Flash Strike}\n\nThe Yazi blinks to the densest enemies and strikes every enemy around it (80% damage), cooldown 3 rounds.",
+				"description": "{Flash Strike}\n\nThe Yazi blinks to the densest enemies and strikes every enemy around it (60% damage), cooldown 3 rounds.",
 				"battleEffects": {
 					"flash": {
 						"type": "aomChiFlash",
-						"pct": 80,
+						"pct": 60,
 						"cd": 3,
 						"rage": false
 					}

@@ -36,7 +36,7 @@ local function troops(battle, side, pred)
 end
 local function heal(server, battle, u, pct)
 	local hp = math.max(1, math.floor(u:getBaseAmount() * u:getMaxHealth() * pct / 100))
-	server:healUnit(battle, u, hp, ENUM.HealLevel.heal, ENUM.HealPower.permanent)
+	return server:healUnit(battle, u, hp, ENUM.HealLevel.heal, ENUM.HealPower.permanent) or 0      -- 2026-12-13 (QA14): return the amount actually restored
 end
 local function sanhuangStart(server, battle, unit)
 	if not unit:isAlive() or not G.leader(battle, unit) then return end
@@ -59,9 +59,9 @@ local function shanhai(server, battle, unit)
 	local foes = battle:getUnitsIf(function(x) return G.foe(battle, unit, x) and not x:isTurret() and not x:hasBonuses({ type = "SIEGE_WEAPON" }) end)
 	local o = OMENS[server:rngInt(1, #OMENS)]
 	if o == "dangkang" then
-		local mine = troops(battle, side)
-		for _, u in ipairs(mine) do heal(server, battle, u, 5) end
-		G.anim(server, battle, mine, G.FX.heal, true)
+		local healed = {}      -- 2026-12-13 (QA14): play the heal animation only on stacks that were really healed
+		for _, u in ipairs(troops(battle, side)) do if heal(server, battle, u, 5) > 0 then healed[#healed + 1] = u end end
+		G.anim(server, battle, healed, G.FX.heal, true)
 	elseif o == "fei" then
 		local living = {}
 		for _, u in ipairs(foes) do if u:isLiving() then living[#living + 1] = u end end
@@ -88,10 +88,10 @@ function Script:onRoundStart(server, battle, unit)
 	if self.mode == "sanhuang" then
 		if unit:isAlive() and G.leader(battle, unit) then
 			for _, u in ipairs(troops(battle, unit:getSide(), function(x) return x:hasBonuses({ type = "AOM_CHI_SH_SHENNONG" }) end)) do
-				heal(server, battle, u, 10)
-				if G.real(server) then G.anim(server, battle, { u }, G.FX.heal, true) end
+				local restored = heal(server, battle, u, 10)
+				if restored > 0 and G.real(server) then G.anim(server, battle, { u }, G.FX.heal, true) end      -- 2026-12-13 (QA14): no heal animation at full health
 			end
-			server:refreshBattleUnits(battle)
+			if G.real(server) then server:refreshBattleUnits(battle) end      -- 2026-12-13 (QA14): no refresh during AI simulation
 		end
 	elseif self.mode == "shanhai" then shanhai(server, battle, unit)
 	else act(self, server, battle, unit) end
