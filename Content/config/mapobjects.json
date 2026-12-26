@@ -157,7 +157,7 @@
 				},
 				"templates": {
 					"base": {
-						"allowedTerrains": ["dirt", "grass", "snow", "swamp", "rough", "highlands"],
+						"allowedTerrains": ["dirt", "grass", "snow", "swamp", "rough"],
 						"animation": "aom/chi/map/obj/aomChiFusang.json",
 						"visitableFrom": [
 							"---",
@@ -231,7 +231,7 @@
 				},
 				"templates": {
 					"base": {
-						"allowedTerrains": ["dirt", "grass", "snow", "swamp", "rough", "highlands"],
+						"allowedTerrains": ["dirt", "grass", "snow", "swamp", "rough"],
 						"animation": "aom/chi/map/obj/aomChiPeachSpring.json",
 						"visitableFrom": [
 							"---",
@@ -394,7 +394,7 @@
 				},
 				"templates": {
 					"base": {
-						"allowedTerrains": ["grass", "swamp", "dirt", "snow", "highlands"],
+						"allowedTerrains": ["grass", "swamp", "dirt", "snow", "rough"],
 						"animation": "aom/chi/map/obj/aomChiTianheFerry.json",
 						"visitableFrom": [
 							"---",
@@ -597,8 +597,7 @@
 							"rough",
 							"subterra",
 							"lava",
-							"water",
-							"highlands"
+							"water"
 						]
 					}
 				}
