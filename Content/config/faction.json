@@ -1,10 +1,10 @@
 {
 	"aomChinese": {
 		"name": "Shenzhou",
-		"description": "{Shenzhou}\nAlignment: Neutral, Lawful\nNative terrain: Highlands\nLocation: Jiuzhou - Primordial Wilds\nThe towns of Shenzhou stand among seas of clouds and mountains and revere the Three Sovereigns Fuxi, Nuwa and Shennong. Dao swordsmen and fire archers hold the walls, while the Fei, Pixiu, Chiwen, Qilin, Yazi and Yinglong answer the call from the wilds of the Classic of Mountains and Seas. Age follows age, veterans descend as gods at the Imperial Academy, the central Pillar of Heaven holds up the sky, and the seals of the Four Fiends wait for a hero to break them.",
+		"description": "{Shenzhou}\nAlignment: Neutral, Lawful\nNative terrain: Rough (Highlands if enabled)\nLocation: Jiuzhou - Primordial Wilds\nThe towns of Shenzhou stand among seas of clouds and mountains and revere the Three Sovereigns Fuxi, Nuwa and Shennong. Dao swordsmen and fire archers hold the walls, while the Fei, Pixiu, Chiwen, Qilin, Yazi and Yinglong answer the call from the wilds of the Classic of Mountains and Seas. Age follows age, veterans descend as gods at the Imperial Academy, the central Pillar of Heaven holds up the sky, and the seals of the Four Fiends wait for a hero to break them.",
 		"alignment": "neutral",
 		"nativeTerrain": [
-			"highlands"
+			"rough"
 		],
 		"boat": "boatAomChinese",
 		"creatureBackground": {

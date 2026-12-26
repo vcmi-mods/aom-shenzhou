@@ -937,7 +937,7 @@
 	"creatures.aom-shenzhou.aomChiZhuque.bonus.bT_titanize": "{真身显化}\n整队倒下后原地化为真·陵光朱雀再战\n（每场一次；召唤来的不会）",
 	"creatures.aom-shenzhou.aomChiZhuque.name.plural": "陵光朱雀",
 	"creatures.aom-shenzhou.aomChiZhuque.name.singular": "陵光朱雀",
-	"faction.aom-shenzhou.aomChinese.description": "{神州}\n种族阵营： 中立，守序\n种族地形： 高地\n所在地： 九州-洪荒\n神州的城立在云海与群山之间，敬奉伏羲、女娲、神农三皇。刀剑手和火弓兵守着城墙，蜚、貔貅、螭吻、麒麟、睚眦和应龙从山海经的荒野里应召而来；时代一个接一个到来，老兵在太学受封降神，中央天柱撑起了天地，四凶的封印则留待英雄去解开。",
+	"faction.aom-shenzhou.aomChinese.description": "{神州}\n种族阵营： 中立，守序\n种族地形： 荒地（启用高地地形时为高地）\n所在地： 九州-洪荒\n神州的城立在云海与群山之间，敬奉伏羲、女娲、神农三皇。刀剑手和火弓兵守着城墙，蜚、貔貅、螭吻、麒麟、睚眦和应龙从山海经的荒野里应召而来；时代一个接一个到来，老兵在太学受封降神，中央天柱撑起了天地，四凶的封印则留待英雄去解开。",
 	"faction.aom-shenzhou.aomChinese.name": "神州",
 	"faction.aom-shenzhou.aomChinese.randomName.0": "崆峒",
 	"faction.aom-shenzhou.aomChinese.randomName.1": "轩辕丘",

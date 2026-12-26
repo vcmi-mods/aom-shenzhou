@@ -1,0 +1,77 @@
+{
+	"aom-shenzhou:aomChiFusang": {
+		"types": {
+			"aomChiFusang": {
+				"templates": {
+					"base": {
+						"allowedTerrains": [
+							"dirt",
+							"grass",
+							"snow",
+							"swamp",
+							"rough",
+							"highlands"
+						]
+					}
+				}
+			}
+		}
+	},
+	"aom-shenzhou:aomChiPeachSpring": {
+		"types": {
+			"aomChiPeachSpring": {
+				"templates": {
+					"base": {
+						"allowedTerrains": [
+							"dirt",
+							"grass",
+							"snow",
+							"swamp",
+							"rough",
+							"highlands"
+						]
+					}
+				}
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTianheFerry": {
+		"types": {
+			"aomChiTianheFerry": {
+				"templates": {
+					"base": {
+						"allowedTerrains": [
+							"grass",
+							"swamp",
+							"dirt",
+							"snow",
+							"highlands"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:boat": {
+		"types": {
+			"aomChiRaft": {
+				"templates": {
+					"boatRaft": {
+						"allowedTerrains": [
+							"dirt",
+							"sand",
+							"grass",
+							"snow",
+							"swamp",
+							"rough",
+							"subterra",
+							"lava",
+							"water",
+							"highlands"
+						]
+					}
+				}
+			}
+		}
+	}
+}

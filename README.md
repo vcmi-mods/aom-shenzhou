@@ -29,6 +29,7 @@ Submods (optional):
 - **Age of Mythology relics** (神话时代圣物): 49 more relics of other pantheons and their fused sets (Manual of Siege, Pantheon Shrine). Needs [Greek](https://github.com/vcmi-mods/aom-greek) and [Egyptian](https://github.com/vcmi-mods/aom-egyptian).
 - **Compatibility with Atlantis, Norse, Aztec, Greek, Egyptian and Takamagahara** (six submods): load only when [Atlantis](https://github.com/vcmi-mods/aom-atlantean), [Norse](https://github.com/vcmi-mods/aom-norse), [Aztec](https://github.com/vcmi-mods/aom-aztec), [Greek](https://github.com/vcmi-mods/aom-greek), [Egyptian](https://github.com/vcmi-mods/aom-egyptian) or [Takamagahara](https://github.com/vcmi-mods/aom-takamagahara) is enabled, and make their myth units count as myth units for Shenzhou abilities.
 - **Compatibility with Death Valley, Tears of Ashan and lmods**: skeleton transformation targets for Death Valley, Pixiu hating the demons of Tears of Ashan, and links with the Ten Ancient Artifacts of lmods (including the Pangu Banner, fused from four combined artifacts).
+- **Highlands native terrain**: loads only when the Highlands terrain of [Horn of the Abyss](https://github.com/vcmi-mods/horn-of-the-abyss) is enabled; changes the native terrain of Shenzhou from Rough to Highlands and lets its map objects stand on Highlands.
 
 Languages: English (base) and Chinese. Players using any other game language get English.
 
@@ -37,13 +38,13 @@ Sprites are included at 1x only; VCMI scales them up for higher interface scalin
 ## Requirements
 
 - VCMI 1.8 or later (the mod uses Lua battle scripts and battle actions).
-- The Highlands terrain submod of [Horn of the Abyss](https://github.com/vcmi-mods/horn-of-the-abyss) (`hota.highlandsterrain`): Highlands is the native terrain of Shenzhou. The VCMI launcher installs it automatically.
+- Optional: the Highlands terrain submod of [Horn of the Abyss](https://github.com/vcmi-mods/horn-of-the-abyss) (`hota.highlandsterrain`). The native terrain of Shenzhou is Rough; with Highlands enabled it is Highlands. The launcher does not install Horn of the Abyss for you.
 
 ## Credits
 
 - Author: yche2990
 - The models, textures and animations of creatures, heroes, buildings and effects, as well as sounds and music, come from *Age of Mythology: Retold* (© Microsoft / World's Edge) and were rendered for VCMI by the author. The town screen, buildings, portraits, icons and full-screen plot animations were made with AI (OpenArt) on top of those renders.
-- Highlands terrain: from Horn of the Abyss (HotA Crew, ported by the VCMI Team; required dependency, not included).
+- Highlands terrain: from Horn of the Abyss (HotA Crew, ported by the VCMI Team; optional, not included).
 - The wall-ramming script of the Axe Cart is adapted from Karyoplasma's batteringRam mod.
 - Ability and specialty icon frames use the blank templates of the VCMI modder tools pack.
 - This is a non-commercial fan-made mod. It is not affiliated with or endorsed by Microsoft or World's Edge, and all Age of Mythology assets remain the property of their owners.

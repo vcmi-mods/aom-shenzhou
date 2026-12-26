@@ -1,0 +1,24 @@
+{
+	"language": "english",
+	"name": "Shenzhou: Highlands native terrain",
+	"description": "The native terrain of Shenzhou is Highlands instead of Rough, and its map objects can stand on Highlands. Loads only when the Highlands terrain of Horn of the Abyss is enabled.",
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"depends": [
+		"hota.highlandsterrain"
+	],
+	"factions": [
+		"config/faction.json"
+	],
+	"objects": [
+		"config/objects.json"
+	],
+	"chinese": {
+		"name": "神州：高地本土地形",
+		"description": "神州的本土地形由荒地改为高地，神州的地图物件也能放在高地上。深渊号角（hota）的高地地形启用时才加载。"
+	},
+	"compatibility": {
+		"min": "1.8.0"
+	}
+}
