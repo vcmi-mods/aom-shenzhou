@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.4",
+	"version": "0.1.5",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-shenzhou",
 	"modType": "Expansion",
@@ -44,6 +44,10 @@
 		],
 		"0.1.4": [
 			"Horn of the Abyss is no longer required: the native terrain is now Rough, and a new compatibility submod changes the town and its map objects back to Highlands when the Highlands terrain is enabled"
+		],
+		"0.1.5": [
+			"New town icon background: a blue dusk sky instead of the nearly white one",
+			"The birds in the town sky are gone (town screen, animated clouds, Mage Guild level 5 and the build list pictures)"
 		]
 	},
 	"translations": [
