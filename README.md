@@ -2,6 +2,10 @@
 
 **神话时代：神州** — the Shenzhou town of *Age of Mythology: Retold*, set in the primordial world of the *Classic of Mountains and Seas*, for [VCMI](https://vcmi.eu).
 
+![Town](screenshots/01-town.png)
+
+![Creatures and their upgrades](screenshots/03-creatures-high.png)
+
 ## Contents
 
 - 8 dwellings with 24 creature forms (Chiwen and Qilin share level 5): each level has a base form and two alternative upgrades
