@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.5",
+	"version": "0.1.6",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-shenzhou",
 	"modType": "Expansion",
@@ -49,6 +49,13 @@
 			"New town icon background: a blue dusk sky instead of the nearly white one",
 			"The birds in the town sky are gone (town screen, animated clouds, Mage Guild level 5 and the build list pictures)",
 			"New launcher description with clear sections, and new in-game screenshots of the town, creatures and upgrades"
+		],
+		"0.1.6": [
+			"Town art reworked to sit closer to the original Heroes 3 look: all buildings lit from one direction, a darker background and sea of clouds, and matching animations, build menu pictures and town icons",
+			"The birds in the sky are gone from the double-size town background too",
+			"Stray edges around several town buildings cleaned up",
+			"The computer's damage estimates follow the engine's higher limit on the attack and defence difference",
+			"Images use 256-colour palettes, so the download is much smaller; the game looks the same"
 		]
 	},
 	"translations": [
