@@ -9317,7 +9317,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiCaravan",
 				"val": 10,
-				"description": "{Arrow Supply}\nShooters never run out; most\nhurt one heals 10% a round",
+				"description": "{Arrow Supply}\nShooters never run out; most\nhurt one heals 10% a round (no revival)",
 				"icon": "aom/chi/abicons/oxSupply.png"
 			}
 		},
@@ -11210,7 +11210,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiTrueBeast",
 				"val": 1,
-				"description": "{Azure Rain}\nOnce, round start: all foes\n1 hit; allies heal 10%",
+				"description": "{Azure Rain}\nOnce, round start: all foes\n1 hit; allies heal 10% (no revival)",
 				"icon": "aom/chi/abicons/trueQinglong.png",
 				"addInfo": {
 					"mode": "qinglong"

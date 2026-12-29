@@ -19,6 +19,7 @@ local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
 local HERB = "aom/chi/fx/obHerb.json"
+local HERB_GROW = "aom/chi/fx/obHerbGrow.json"      -- grows out of the soil when planted; the engine plays it backwards on removal
 local GUA = { [7] = "Qian", [0] = "Kun", [1] = "Zhen", [6] = "Xun", [2] = "Kan", [5] = "Li", [4] = "Gen", [3] = "Dui" }      -- three lines from bottom to top: line 1 is the lowest bit
 local function GT(bits) return "core.bonus.AOM_CHI_LOG.description." .. (900 + bits) end
 local ORDER = { 7, 0, 1, 6, 2, 5, 4, 3 }
@@ -206,6 +207,7 @@ NAMED[5 * 8 + 2] = function(server, battle, side, dbl)      -- Jiji
 	for _, u in ipairs(battle:getUnitsIf(function(u) return u:getSide() == side and not u:isGhost() and not u:isTurret() and not u:copy():isSummoned() and not u:hasBonuses({ type = "SIEGE_WEAPON" }) end)) do
 		local lost = u:getBaseAmount() * u:getMaxHealth() - u:getAvailableHealth()
 		local v = math.max(math.floor(lost * (dbl and 1 or 0.5)), math.min(lost, 5 * heroLv(battle, side)))      -- with small losses heals at least hero level x 5
+		v = math.min(v, (dbl and 40 or 20) * heroLv(battle, side))      -- at most hero level x20 per stack (x40 when doubled)
 		if v > 0 then      -- 2026-12-13 (QA14): use the amount actually restored by healUnit
 			local restored = server:healUnit(battle, u, v, ENUM.HealLevel.resurrect, ENUM.HealPower.permanent) or 0
 			if restored > 0 then total = total + restored; if u:isAlive() then fx[#fx + 1] = u end end
@@ -427,7 +429,7 @@ local function plant(server, battle, side, n)
 		local h = cand[i]; local a = h:copyToWest(); if not a:isValid() then a = h end
 		server:addObstacle(battle, { pos = a, obstacleType = ENUM.ObstacleType.spellCreated, spell = sp, casterSpellPower = 1, spellLevel = 0, casterSide = side,
 			turnsRemaining = -1, hidden = false, passable = true, nativeVisible = true, trap = false, removeOnTrigger = false, minimalDamage = 0,
-			appearSound = "", appearAnimation = HERB, animation = HERB, removalAnimation = "", customSize = { h } })
+			appearSound = "", appearAnimation = HERB_GROW, animation = HERB, removalAnimation = "", customSize = { h } })
 		done = done + 1
 	end
 	return done

@@ -682,7 +682,7 @@
 			"type": "object",
 			"additionalProperties": true
 		},
-		"description": "{Arrow Supply}\nUnlimited arrows; most hurt\nshooter heals ${val}%/round"
+		"description": "{Arrow Supply}\nUnlimited arrows; most hurt\nshooter heals ${val}%/round (no revival)"
 	},
 	"aomChiRenzhe": {
 		"implements": "battleEvent",

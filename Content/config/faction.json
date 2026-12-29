@@ -499,7 +499,7 @@
 					"cost": {
 						"gold": 1500,
 						"ore": 5,
-						"crystal": 2
+						"gems": 2
 					},
 					"requires": [
 						"allOf",
@@ -517,7 +517,7 @@
 					"cost": {
 						"gold": 1500,
 						"ore": 5,
-						"crystal": 2
+						"gems": 2
 					},
 					"upgrades": "dwellingLvl3"
 				},
@@ -527,7 +527,7 @@
 					"cost": {
 						"gold": 1500,
 						"ore": 5,
-						"crystal": 2
+						"gems": 2
 					},
 					"upgrades": "dwellingUpLvl3",
 					"mode": "auto"
@@ -578,7 +578,7 @@
 						"gold": 4500,
 						"wood": 10,
 						"ore": 10,
-						"crystal": 5
+						"gems": 5
 					},
 					"requires": [
 						"allOf",
@@ -595,7 +595,7 @@
 					"description": "The upgraded Ridge Hall lets you recruit Ridge Chiwens and Firewarden Chiwens, and convert between them in town.",
 					"cost": {
 						"gold": 2000,
-						"crystal": 5
+						"gems": 5
 					},
 					"upgrades": "dwellingLvl5"
 				},
@@ -604,7 +604,7 @@
 					"description": "The upgraded Ridge Hall lets you recruit Ridge Chiwens and Firewarden Chiwens, and convert between them in town.",
 					"cost": {
 						"gold": 2000,
-						"crystal": 5
+						"gems": 5
 					},
 					"upgrades": "dwellingUpLvl5",
 					"mode": "auto"
@@ -616,7 +616,7 @@
 						"gold": 4500,
 						"wood": 10,
 						"ore": 10,
-						"crystal": 5
+						"gems": 5
 					},
 					"requires": [
 						"allOf",
@@ -633,7 +633,7 @@
 					"description": "The upgraded Qilin Terrace lets you recruit Auspicious Qilin and Flame Qilin, and convert between them in town.",
 					"cost": {
 						"gold": 2000,
-						"crystal": 5
+						"gems": 5
 					},
 					"upgrades": "dwellingLvl6"
 				},
@@ -642,7 +642,7 @@
 					"description": "The upgraded Qilin Terrace lets you recruit Auspicious Qilin and Flame Qilin, and convert between them in town.",
 					"cost": {
 						"gold": 2000,
-						"crystal": 5
+						"gems": 5
 					},
 					"upgrades": "dwellingUpLvl6",
 					"mode": "auto"
@@ -653,7 +653,7 @@
 					"cost": {
 						"gold": 5000,
 						"ore": 20,
-						"crystal": 5
+						"crystal": 2, "gems": 3
 					},
 					"requires": [
 						"allOf",
@@ -677,7 +677,7 @@
 					"cost": {
 						"gold": 6000,
 						"ore": 10,
-						"crystal": 10
+						"crystal": 5, "gems": 5
 					},
 					"upgrades": "dwellingLvl7"
 				},
@@ -687,7 +687,7 @@
 					"cost": {
 						"gold": 6000,
 						"ore": 10,
-						"crystal": 10
+						"crystal": 5, "gems": 5
 					},
 					"upgrades": "dwellingUpLvl7",
 					"mode": "auto"

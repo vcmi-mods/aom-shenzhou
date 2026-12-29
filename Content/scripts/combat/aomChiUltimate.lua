@@ -85,7 +85,7 @@ function A.fuxi(server, battle, side)      -- Eight Gates (resolved at each roun
 	local cnt = {}
 	for _, u in ipairs(foes(battle, side)) do
 		local g = pool[server:rngInt(1, #pool)]; cnt[g] = (cnt[g] or 0) + 1
-		if g == "si" then G.stun(server, battle, u, 1, "AOM_CHI_STUNNED")
+		if g == "si" then G.stun(server, battle, u, 1, "AOM_CHI_STUNNED", true)
 		elseif g == "shang" then G.add(server, battle, u, { type = "GENERAL_DAMAGE_REDUCTION", subtype = "damageTypeAll", val = -25, turns = 1, tag = "aomChiBamen" })
 		elseif g == "jing" then G.add(server, battle, u, { type = "MORALE", val = -3, turns = 1, tag = "aomChiBamen" })
 		elseif g == "du" then G.add(server, battle, u, { type = "STACKS_SPEED", val = -2, turns = 1, tag = "aomChiBamen" })
@@ -170,7 +170,7 @@ function A.houtu(server, battle, side)
 			local around, mineH = u:getSurroundingHexes(), {}
 			for i = 1, around:size() do
 				local h = around:at(i)
-				if h:isValid() and h:isAvailable() and battle:getUnitByPos(h, true) == nil and #battle:getObstaclesOnPos(h, false) == 0 then rock(server, battle, side, h, 1); n = n + 1 end
+				if h:isValid() and h:isAvailable() and battle:getUnitByPos(h, true) == nil and #battle:getObstaclesOnPos(h, false) == 0 then rock(server, battle, side, h, 2); n = n + 1 end
 			end
 		end
 	end
