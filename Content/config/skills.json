@@ -52,7 +52,7 @@
 			}
 		},
 		"basic": {
-			"description": "{Basic Way of the Three Sovereigns}\n\nWorks by the class of the hero:\nFuxi line (Bagua Diviner): changing line and hexagram once each per battle;\nNuwa line (Creation Shaman): lights 4 mansions per battle;\nShennong line (Yan-Huang Warrior): plants 2 herbs at battle start; fallen stacks\nleave a soul seed that brings back 15% next round.\n(Not learned: Fuxi only casts single trigrams, Nuwa lights 2 mansions a battle, Shennong plants 1 herb.)\n\n {#F800F8|Combos} \n {#D7D7D7|Wisdom}: one more hexagram per battle.\n {#D7D7D7|First Aid}: soul seeds bring back +50%.\n {#002366|Qilin}: a single trigram on a Qilin lasts a round longer.\n {#C5FFA5|Heaven and Man}: each god power moves this line one step on.\n {#C5FFA5|Fuxi and Nuwa}: with both lines in the kingdom, Fuxi's trigrams\nlight a mansion, and when Nuwa summons a Symbol Fuxi sends Qian.\n {#C5FFA5|Tools from Trigrams}: with a Fuxi hero in the kingdom, Shennong heroes\nalso count lines and trigrams; Zhen, Xun or Li plant one more herb.",
+			"description": "{Basic Way of the Three Sovereigns}\n\nWorks by hero class:\n\n{Bagua Diviner}: each action of your units records a line, solid for attacks and spells, broken for waiting, defending, retaliating and healing; 3 lines make a trigram, and two trigrams in a row merge into a stronger hexagram, once per battle.\n\n{Creation Shaman}: lights up to 4 star mansions per battle, then summons a Symbol beast for 3 rounds.\n\n{Yan-Huang Warrior}: starts with 2 healing herbs; a fallen stack returns next round at 15%.\n\n {#F800F8|Combos}\n {#D7D7D7|Wisdom}: one more hexagram per battle.\n {#D7D7D7|First Aid}: 50% more of a fallen stack returns.\n\nMore in the wiki, page Shenzhou.",
 			"images": {
 				"small": "aom/chi/skills/aomChiSanhuang_basic_32",
 				"medium": "aom/chi/skills/aomChiSanhuang_basic_44",
@@ -68,7 +68,7 @@
 			}
 		},
 		"advanced": {
-			"description": "{Advanced Way of the Three Sovereigns}\n\nWorks by the class of the hero:\nFuxi line (Bagua Diviner): changing line and hexagram twice each per battle;\nNuwa line (Creation Shaman): lights 6 mansions per battle, Symbols +25%;\nShennong line (Yan-Huang Warrior): plants 3 herbs at battle start, rescue from death;\npoison on units on herbs turns into Attack +2.\n(Not learned: Fuxi only casts single trigrams, Nuwa lights 2 mansions a battle, Shennong plants 1 herb.)\n\n {#F800F8|Combos} \n {#D7D7D7|Wisdom}: one more hexagram per battle.\n {#D7D7D7|First Aid}: soul seeds bring back +50%.\n {#002366|Qilin}: a single trigram on a Qilin lasts a round longer.\n {#C5FFA5|Heaven and Man}: each god power moves this line one step on.\n {#C5FFA5|Fuxi and Nuwa}: with both lines in the kingdom, Fuxi's trigrams\nlight a mansion, and when Nuwa summons a Symbol Fuxi sends Qian.\n {#C5FFA5|Tools from Trigrams}: with a Fuxi hero in the kingdom, Shennong heroes\nalso count lines and trigrams; Zhen, Xun or Li plant one more herb.",
+			"description": "{Advanced Way of the Three Sovereigns}\n\nWorks by hero class:\n\n{Bagua Diviner}: each action of your units records a line, solid for attacks and spells, broken for waiting, defending, retaliating and healing; 3 lines make a trigram, and two trigrams in a row merge into a stronger hexagram, twice per battle.\n\n{Creation Shaman}: lights up to 6 star mansions per battle, then summons a Symbol beast for 3 rounds (+25%).\n\n{Yan-Huang Warrior}: starts with 3 healing herbs; a fallen stack returns next round at 15%; herbs turn poison into Attack +2.\n\n {#F800F8|Combos}\n {#D7D7D7|Wisdom}: one more hexagram per battle.\n {#D7D7D7|First Aid}: 50% more of a fallen stack returns.\n\nMore in the wiki, page Shenzhou.",
 			"images": {
 				"small": "aom/chi/skills/aomChiSanhuang_advanced_32",
 				"medium": "aom/chi/skills/aomChiSanhuang_advanced_44",
@@ -84,7 +84,7 @@
 			}
 		},
 		"expert": {
-			"description": "{Expert Way of the Three Sovereigns}\n\nWorks by the class of the hero:\nFuxi line (Bagua Diviner): changing line and hexagram 3 times each per battle;\nNuwa line (Creation Shaman): lights 8 mansions per battle, Symbols +50%;\nShennong line (Yan-Huang Warrior): plants 4 herbs at battle start, rescue, tasting herbs;\nherbs heal +50%.\nAt the start of round 3 the Three Sovereigns descend: the last trigram is cast again (x2,\n3 rounds), a Symbol is summoned, the army heals and 3 herbs are planted.\n(Not learned: Fuxi only casts single trigrams, Nuwa lights 2 mansions a battle, Shennong plants 1 herb.)\n\n {#F800F8|Combos} \n {#D7D7D7|Wisdom}: one more hexagram per battle.\n {#D7D7D7|First Aid}: soul seeds bring back +50%.\n {#002366|Qilin}: a single trigram on a Qilin lasts a round longer.\n {#C5FFA5|Heaven and Man}: each god power moves this line one step on.\n {#C5FFA5|Fuxi and Nuwa}: with both lines in the kingdom, Fuxi's trigrams\nlight a mansion, and when Nuwa summons a Symbol Fuxi sends Qian.\n {#C5FFA5|Tools from Trigrams}: with a Fuxi hero in the kingdom, Shennong heroes\nalso count lines and trigrams; Zhen, Xun or Li plant one more herb.",
+			"description": "{Expert Way of the Three Sovereigns}\n\nWorks by hero class:\n\n{Bagua Diviner}: each action of your units records a line, solid for attacks and spells, broken for waiting, defending, retaliating and healing; 3 lines make a trigram, and two trigrams in a row merge into a stronger hexagram, 3 times per battle.\n\n{Creation Shaman}: lights up to 8 star mansions per battle, then summons a Symbol beast for 3 rounds (+50%).\n\n{Yan-Huang Warrior}: starts with 4 healing herbs (+50% healing); a fallen stack returns next round at 15%; herbs turn poison into Attack +2.\n\n{Round 3, all classes}: the last trigram is cast again at double strength, a Symbol beast arrives, the army heals and 3 herbs grow.\n\n {#F800F8|Combos}\n {#D7D7D7|Wisdom}: one more hexagram per battle.\n {#D7D7D7|First Aid}: 50% more of a fallen stack returns.\n\nMore in the wiki, page Shenzhou.",
 			"images": {
 				"small": "aom/chi/skills/aomChiSanhuang_expert_32",
 				"medium": "aom/chi/skills/aomChiSanhuang_expert_44",
@@ -319,7 +319,7 @@
 			}
 		},
 		"basic": {
-			"description": "{Basic Heaven and Man}\n\nThe twelve god powers are cast at Basic level (or at the elemental magic level\nif higher), mana cost -20%, effect +10%.\nEach god power moves the Way of the Three Sovereigns a step: Fuxi counts one more\nyang line, Nuwa one more Vermilion Bird deed, Shennong plants one more herb.\n\n {#F800F8|Combos} \n {#D7D7D7|Air Magic}: Yinglong's Wrath summons one more Yinglong.\n {#D7D7D7|Mysticism}: god powers +5% more.\n {#C5FFA5|Three Sovereigns}: each god power moves the line one step on.",
+			"description": "{Basic Heaven and Man}\n\nThe twelve god powers are cast at Basic level or better, cost 20% less mana and are 10% stronger.\n\nEach god power also moves your Three Sovereigns skill one step forward.\n\n {#F800F8|Combos}\n {#D7D7D7|Air Magic}: Yinglong's Wrath summons one more Yinglong.\n {#D7D7D7|Mysticism}: god powers +5% more.",
 			"images": {
 				"small": "aom/chi/skills/aomChiTianren_basic_32",
 				"medium": "aom/chi/skills/aomChiTianren_basic_44",
@@ -413,7 +413,7 @@
 			}
 		},
 		"advanced": {
-			"description": "{Advanced Heaven and Man}\n\nThe twelve god powers are cast at Advanced level (or at the elemental magic level\nif higher), mana cost -30%, effect +15%.\nEach god power moves the Way of the Three Sovereigns a step: Fuxi counts one more\nyang line, Nuwa one more Vermilion Bird deed, Shennong plants one more herb.\n\n {#F800F8|Combos} \n {#D7D7D7|Air Magic}: Yinglong's Wrath summons one more Yinglong.\n {#D7D7D7|Mysticism}: god powers +5% more.\n {#C5FFA5|Three Sovereigns}: each god power moves the line one step on.",
+			"description": "{Advanced Heaven and Man}\n\nThe twelve god powers are cast at Advanced level or better, cost 30% less mana and are 15% stronger.\n\nEach god power also moves your Three Sovereigns skill one step forward.\n\n {#F800F8|Combos}\n {#D7D7D7|Air Magic}: Yinglong's Wrath summons one more Yinglong.\n {#D7D7D7|Mysticism}: god powers +5% more.",
 			"images": {
 				"small": "aom/chi/skills/aomChiTianren_advanced_32",
 				"medium": "aom/chi/skills/aomChiTianren_advanced_44",
@@ -507,7 +507,7 @@
 			}
 		},
 		"expert": {
-			"description": "{Expert Heaven and Man}\n\nThe twelve god powers are cast at Expert level (or at the elemental magic level\nif higher), mana cost -40%, effect +20%.\nEach god power moves the Way of the Three Sovereigns a step: Fuxi counts one more\nyang line, Nuwa one more Vermilion Bird deed, Shennong plants one more herb.\n\n {#F800F8|Combos} \n {#D7D7D7|Air Magic}: Yinglong's Wrath summons one more Yinglong.\n {#D7D7D7|Mysticism}: god powers +5% more.\n {#C5FFA5|Three Sovereigns}: each god power moves the line one step on.",
+			"description": "{Expert Heaven and Man}\n\nThe twelve god powers are cast at Expert level or better, cost 40% less mana and are 20% stronger.\n\nEach god power also moves your Three Sovereigns skill one step forward.\n\n {#F800F8|Combos}\n {#D7D7D7|Air Magic}: Yinglong's Wrath summons one more Yinglong.\n {#D7D7D7|Mysticism}: god powers +5% more.",
 			"images": {
 				"small": "aom/chi/skills/aomChiTianren_expert_32",
 				"medium": "aom/chi/skills/aomChiTianren_expert_44",

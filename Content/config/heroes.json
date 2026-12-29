@@ -3997,7 +3997,7 @@
 			"specialty": {
 				"name": "Felling the Osmanthus",
 				"tooltip": "Felling the Osmanthus",
-				"description": "Each round start, your most wounded stack heals (10 + 5 per 5 levels)% of its health, like the osmanthus that heals as it is cut.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+				"description": "Each round start, your most wounded stack heals (10 + 5 per 5 levels)% of its health (no resurrection), like the osmanthus that heals as it is cut.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
 			}
 		},
 		"images": {

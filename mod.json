@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.6",
+	"version": "0.1.7",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-shenzhou",
 	"modType": "Expansion",
@@ -56,6 +56,16 @@
 			"Stray edges around several town buildings cleaned up",
 			"The computer's damage estimates follow the engine's higher limit on the attack and defence difference",
 			"Images use 256-colour palettes, so the download is much smaller; the game looks the same"
+		],
+		"0.1.7": [
+			"Foot soldiers keep both feet on the ground when they are hit or defend (16 units, including the Dao Swordsman and both Fire Archers)",
+			"The customer in the marketplace no longer fades out and jumps back",
+			"New portraits for the Fire Archer and Divine Fire Archer, without the stray pieces around the figure",
+			"The healing herbs of Shennong heroes are now red-berry bushes that grow out of the ground instead of a green spell glow; they still stay until trampled",
+			"Fire Archers and Divine Fire Archers light the arrow only when they draw the bow",
+			"Some dwelling costs use gems instead of crystal, so the Resource Silo helps: all of it for level 3 and both level 5 dwellings, about half for level 6; the totals are the same",
+			"The Jiji hexagram restores at most 20 health per hero level to each stack (40 when doubled), and stuns at the start of battle cost one round instead of two",
+			"Shorter descriptions for the Three Sovereigns and Heaven and Man skills; the links between the hero lines moved to the wiki page"
 		]
 	},
 	"translations": [

@@ -312,7 +312,7 @@
 		"value": 1500,
 		"text": {
 			"name": "Ox Caravan",
-			"description": "{Ox Caravan}\n\nIn battle, while the Ox Caravan stands, your shooters never run out of ammunition; each round start it heals your most wounded shooter stack by 10%. Replaces the Ammo Cart.",
+			"description": "{Ox Caravan}\n\nIn battle, while the Ox Caravan stands, your shooters never run out of ammunition; each round start it heals your most wounded shooter stack by 10% (no resurrection). Replaces the Ammo Cart.",
 			"event": "A covered wagon drawn by a wooden ox walks up by itself and stops before you, the gears in its belly clicking. Carved on the cart are the words \"Gongshu\"."
 		},
 		"graphics": {
@@ -487,7 +487,7 @@
 		},
 		"text": {
 			"name": "Jade Rabbit",
-			"description": "{Jade Rabbit}\n\nEach round start, your most wounded stack heals 10% of its full health.\n\nIn the moon there is a rabbit pounding herbs with a pestle - the elixir of immortality.",
+			"description": "{Jade Rabbit}\n\nEach round start, your most wounded stack heals 10% of its full health (no resurrection).\n\nIn the moon there is a rabbit pounding herbs with a pestle - the elixir of immortality.",
 			"event": "You have found the Jade Rabbit. In the moon there is a rabbit pounding herbs with a pestle - the elixir of immortality."
 		},
 		"graphics": {
@@ -769,7 +769,7 @@
 		"fusedComponents": true,
 		"text": {
 			"name": "Relics of the Three Sovereigns",
-			"description": "{Relics of the Three Sovereigns}\n\nAll effects of its six parts; also {#C5FFA5|Protection of the Sovereigns}: at battle start your three most valuable stacks are each shielded by one of the Sovereigns until the end of the battle - Fuxi: Attack +3, Speed +1; Nuwa: damage taken -20%; Shennong: heals 10% of full health at each round start.\n\nFuxi drew the trigrams, Nuwa mended the sky, Shennong tasted the herbs. Gather the relics of the Three Sovereigns, and the world has writing, medicine and the order of heaven and earth.",
+			"description": "{Relics of the Three Sovereigns}\n\nAll effects of its six parts; also {#C5FFA5|Protection of the Sovereigns}: at battle start your three most valuable stacks are each shielded by one of the Sovereigns until the end of the battle - Fuxi: Attack +3, Speed +1; Nuwa: damage taken -20%; Shennong: heals 10% of full health at each round start (no resurrection).\n\nFuxi drew the trigrams, Nuwa mended the sky, Shennong tasted the herbs. Gather the relics of the Three Sovereigns, and the world has writing, medicine and the order of heaven and earth.",
 			"event": "The ancient relics in your pack answer one another, their light running together, and the shadows of Fuxi, Nuwa and Shennong flash in it - the Relics of the Three Sovereigns."
 		},
 		"graphics": {
@@ -866,7 +866,7 @@
 		"fusedComponents": true,
 		"text": {
 			"name": "Classic of Mountains and Seas",
-			"description": "{Classic of Mountains and Seas}\n\nAll effects of its seven parts; also {#C5FFA5|Omens}: each round start a random beast appears - the Dangkang brings a great harvest (your army heals 5%), the Fei a great plague (the enemy army is poisoned), the Bifang strange fires (a random enemy stack burns for two rounds), the Kui roars like thunder (enemy army Morale -1 for a round), Jingwei fills the sea (a random enemy stack is slowed).\n\nThe strange beasts between the mountains and the seas are all written in this scroll: where each lives, what it looks like, and what follows when it is seen.",
+			"description": "{Classic of Mountains and Seas}\n\nAll effects of its seven parts; also {#C5FFA5|Omens}: each round start a random beast appears - the Dangkang brings a great harvest (your army heals 5%, no resurrection), the Fei a great plague (the enemy army is poisoned), the Bifang strange fires (a random enemy stack burns for two rounds), the Kui roars like thunder (enemy army Morale -1 for a round), Jingwei fills the sea (a random enemy stack is slowed).\n\nThe strange beasts between the mountains and the seas are all written in this scroll: where each lives, what it looks like, and what follows when it is seen.",
 			"event": "The relics of strange beasts from far and wide gather in your hands into a silk scroll; with every page you turn, a monster raises its head from the paper - the Classic of Mountains and Seas."
 		},
 		"graphics": {

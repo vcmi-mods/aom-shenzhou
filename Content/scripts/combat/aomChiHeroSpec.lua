@@ -53,7 +53,7 @@ function Script:onBattleStart(server, battle, unit)
 		local tname = G.name(t)      -- 2026-12-13 (QA14): take the name before the damage
 		local d = G.hurt(server, battle, { { u = t, hp = 20 * lv(unit) } })
 		G.anim(server, battle, { t }, G.FX.hit, true)
-		if t:isAlive() then G.stun(server, battle, t, 1, "AOM_CHI_STUNNED") end
+		if t:isAlive() then G.stun(server, battle, t, 1, "AOM_CHI_STUNNED", true) end
 		server:refreshBattleUnits(battle)
 		G.log(server, battle, 42, { tname }, { d })
 	elseif m == "houyi" then
