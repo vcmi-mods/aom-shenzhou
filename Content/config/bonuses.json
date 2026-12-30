@@ -219,7 +219,7 @@
 	"AOM_CHI_THUNDERGOD": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{God of Thunder}\nAttacks add 50% lightning",
+		"description": "{God of Thunder}\nAttacks add 50% lightning.",
 		"graphics": {
 			"icon": "aom/chi/abicons/thunderGod.png"
 		}
@@ -247,7 +247,7 @@
 	"AOM_CHI_BURNING": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Burning}\n${val} fire damage at each\nround start",
+		"description": "{Burning}\n${val} fire damage at each round start.",
 		"graphics": {
 			"icon": "aom/chi/abicons/burning.png"
 		}
@@ -255,7 +255,7 @@
 	"AOM_CHI_STUNNED": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Held}\nLoses its next turn",
+		"description": "{Held}\nLoses its next turn.",
 		"graphics": {
 			"icon": "aom/chi/abicons/stunned.png"
 		}
@@ -263,7 +263,7 @@
 	"AOM_CHI_VALOR": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Undying Will}\nHeadless, +100% damage;\nfalls at next round start",
+		"description": "{Undying Will}\nDeals double damage without its head, but dies at the start of the next round.",
 		"graphics": {
 			"icon": "aom/chi/abicons/valor.png"
 		}
@@ -271,7 +271,7 @@
 	"AOM_CHI_WALLGUARD": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Firewarden}\n${val} more rounds of walls\nsiege shots can't break",
+		"description": "{Firewarden}\n${val} more rounds of walls siege shots can't break.",
 		"graphics": {
 			"icon": "aom/chi/abicons/wallGuard.png"
 		},
@@ -283,7 +283,7 @@
 	"AOM_CHI_CD": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Cooldown}\n${val} rounds until it can\nbe cast again",
+		"description": "{Cooldown}\n${val} rounds until it can be cast again.",
 		"graphics": {
 			"icon": "aom/chi/abicons/cooldown.png"
 		}
@@ -291,7 +291,7 @@
 	"AOM_CHI_FLASH_RAGE": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Killing Rage}\nFlash 60%, cooldown 3; acts\nagain after wiping a stack",
+		"description": "{Killing Rage}\nFlash Strike deals 60% damage every 3 rounds. Acts again after destroying a stack.",
 		"graphics": {
 			"icon": "aom/chi/abicons/flash.png"
 		}
@@ -303,7 +303,7 @@
 	"AOM_CHI_SKIRMISH": {
 		"hidden": true,
 		"creatureNature": false,
-		"description": "{Shoot and Move}\nShoot once, then move once more this turn",
+		"description": "{Shoot and Move}\nCan move once more after shooting.",
 		"valueDescriptions": {
 			"1": "Already shot this turn; can only move."
 		}
@@ -343,7 +343,7 @@
 	"AOM_CHI_GP_LEAVE": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Summoned}\nLeaves in ${val} rounds",
+		"description": "{Summoned}\nLeaves in ${val} rounds.",
 		"graphics": {
 			"icon": "aom/chi/abicons/brittle.png"
 		}
@@ -351,7 +351,7 @@
 	"AOM_CHI_GP_THUNDER": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Thunder Blades}\n+${val} lightning damage,\n20% chance to stun",
+		"description": "{Thunder Blades}\nAttacks deal ${val} extra lightning damage and have a 20% chance to stun.",
 		"graphics": {
 			"icon": "aom/chi/abicons/thunder.png"
 		}
@@ -359,7 +359,7 @@
 	"AOM_CHI_NOHEAL": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Scorched}\nCan't heal or be resurrected",
+		"description": "{Scorched}\nCan't heal or be resurrected.",
 		"graphics": {
 			"icon": "aom/chi/abicons/crack.png"
 		}
@@ -367,7 +367,7 @@
 	"AOM_CHI_GP_VANISH": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Vanishing Art}\nRanged and spells miss;\nshows itself when attacking",
+		"description": "{Vanishing Art}\nRanged attacks and spells miss this unit until it attacks.",
 		"graphics": {
 			"icon": "aom/chi/abicons/vanish.png"
 		}
@@ -375,7 +375,7 @@
 	"AOM_CHI_SH_SHOW": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Three Sovereigns}\nYour trigram and mansion\nprogress",
+		"description": "{Three Sovereigns}\nYour trigram and mansion progress.",
 		"graphics": {
 			"icon": "aom/chi/abicons/taiji.png"
 		}
@@ -487,7 +487,7 @@
 	"AOM_CHI_UL_SKY": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Heaven's Protection}\nComes back with 1 the first\ntime it is wiped out",
+		"description": "{Heaven's Protection}\nComes back with 1 the first time it is wiped out.",
 		"graphics": {
 			"icon": "aom/chi/abicons/revive.png"
 		}
@@ -583,7 +583,7 @@
 	"AOM_CHI_RAM": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Siege Ram}\nBatters gate, wall, tower or\nkeep beside it, 2-3 damage",
+		"description": "{Siege Ram}\nRams an adjacent gate, wall, tower or keep for 2-3 damage.",
 		"graphics": {
 			"icon": "aom/chi/abicons/ram.png"
 		},
@@ -618,7 +618,7 @@
 	"AOM_CHI_LIJI": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Taking a Stand}\nHeld by the pillar: can't be\npushed, swept, teleported",
+		"description": "{Taking a Stand}\nHeld by the pillar. This unit cannot be pushed, swept away or teleported.",
 		"graphics": {
 			"icon": "aom/chi/abicons/wallGuard.png"
 		}
@@ -722,7 +722,7 @@
 	"AOM_CHI_PANGU_DOOM": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Sky and Earth Parting}\nReturns to chaos in ${val}\nrounds",
+		"description": "{Sky and Earth Parting}\nReturns to chaos in ${val} rounds.",
 		"graphics": {
 			"icon": "aom/chi/abicons/panguDoom.png"
 		}
@@ -757,7 +757,7 @@
 	"AOM_CHI_FX_DREAD_MORDN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Bane Beast}\nMorale -${val}",
+		"description": "{Bane Beast}\nReduces morale by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/valor.png"
 		}
@@ -765,7 +765,7 @@
 	"AOM_CHI_FX_GUIYEKU_MORDN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Ghosts Wail}\nMorale -${val}",
+		"description": "{Ghosts Wail}\nReduces morale by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/dread.png"
 		}
@@ -773,7 +773,7 @@
 	"AOM_CHI_FX_BINGZHU_RNGRED": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Fog of the Lord of War}\nRanged damage taken -${val}%",
+		"description": "{Fog of the Lord of War}\nReduces ranged damage taken by ${val}%.",
 		"graphics": {
 			"icon": "aom/chi/abicons/block.png"
 		}
@@ -781,7 +781,7 @@
 	"AOM_CHI_FX_LIT_DEFDN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Lit by Sky Lanterns}\nDefense -${val}",
+		"description": "{Lit by Sky Lanterns}\nReduces Defense by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/lantern.png"
 		}
@@ -789,7 +789,7 @@
 	"AOM_CHI_FX_FENGSHEN_ATKUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{List of Gods}\nAttack +${val}",
+		"description": "{List of Gods}\nIncreases Attack by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/plotFengshen.png"
 		}
@@ -797,7 +797,7 @@
 	"AOM_CHI_FX_LOTUS_MIND": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Lotus Rebirth}\nImmune to mind spells",
+		"description": "{Lotus Rebirth}\nThis unit cannot be targeted by spells that affect its mind.",
 		"graphics": {
 			"icon": "aom/chi/abicons/plotLotus.png"
 		}
@@ -805,7 +805,7 @@
 	"AOM_CHI_FX_HUAGUO_ATKUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Battle of Huaguo}\nAttack +${val}",
+		"description": "{Battle of Huaguo}\nIncreases Attack by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/plotHuaguo.png"
 		}
@@ -813,7 +813,7 @@
 	"AOM_CHI_FX_SHFUXI_ATKUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Legacy of Fuxi}\nAttack +${val}",
+		"description": "{Legacy of Fuxi}\nIncreases Attack by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/axe.png"
 		}
@@ -821,7 +821,7 @@
 	"AOM_CHI_FX_SHFUXISPD_SPDUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Legacy of Fuxi}\nSpeed +${val}",
+		"description": "{Legacy of Fuxi}\nIncreases Speed by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/pounce.png"
 		}
@@ -829,7 +829,7 @@
 	"AOM_CHI_FX_SHNVWA_ALLRED": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Legacy of Nuwa}\nDamage taken -${val}%",
+		"description": "{Legacy of Nuwa}\nReduces damage taken by ${val}%.",
 		"graphics": {
 			"icon": "aom/chi/abicons/block.png"
 		}
@@ -837,7 +837,7 @@
 	"AOM_CHI_FX_SHKUI_MORDN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Kui Drum}\nMorale -${val}",
+		"description": "{Kui Drum}\nReduces morale by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/valor.png"
 		}
@@ -845,7 +845,7 @@
 	"AOM_CHI_FX_AURA_ATKUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Stratagem}\nAttack +${val}",
+		"description": "{Stratagem}\nIncreases Attack by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/stratagem.png"
 		}
@@ -853,7 +853,7 @@
 	"AOM_CHI_FX_BAMEN_ALLVUL": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Eight Gates Array}\nDamage taken +${val}%",
+		"description": "{Eight Gates Array}\nIncreases damage taken by ${val}%.",
 		"graphics": {
 			"icon": "aom/chi/abicons/bagua.png"
 		}
@@ -861,7 +861,7 @@
 	"AOM_CHI_FX_BAMEN_MORDN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Eight Gates Array}\nMorale -${val}",
+		"description": "{Eight Gates Array}\nReduces morale by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/bagua.png"
 		}
@@ -869,7 +869,7 @@
 	"AOM_CHI_FX_BAMEN_SPDDN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Eight Gates Array}\nSpeed -${val}",
+		"description": "{Eight Gates Array}\nReduces Speed by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/bagua.png"
 		}
@@ -877,7 +877,7 @@
 	"AOM_CHI_FX_BAMEN_RNGVUL": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Eight Gates Array}\nRanged damage taken +${val}%",
+		"description": "{Eight Gates Array}\nIncreases ranged damage taken by ${val}%.",
 		"graphics": {
 			"icon": "aom/chi/abicons/bagua.png"
 		}
@@ -885,7 +885,7 @@
 	"AOM_CHI_FX_BAMEN_ATK2": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Eight Gates Array}\nAttacks one more time",
+		"description": "{Eight Gates Array}\nAttacks one more time.",
 		"graphics": {
 			"icon": "aom/chi/abicons/bagua.png"
 		}
@@ -893,7 +893,7 @@
 	"AOM_CHI_FX_JIUTIAN_BLOCK": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Ninth Heaven Tactics}\nAttacks are not retaliated",
+		"description": "{Ninth Heaven Tactics}\nEnemies cannot retaliate against this unit's melee attacks.",
 		"graphics": {
 			"icon": "aom/chi/abicons/vanish.png"
 		}
@@ -901,7 +901,7 @@
 	"AOM_CHI_FX_GPVANISH_RNGRED": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Vanishing Art}\nRanged damage taken -${val}%",
+		"description": "{Vanishing Art}\nReduces ranged damage taken by ${val}%.",
 		"graphics": {
 			"icon": "aom/chi/abicons/block.png"
 		}
@@ -909,7 +909,7 @@
 	"AOM_CHI_FX_GPVANISH_SPLRED": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Vanishing Art}\nSpell damage taken -${val}%",
+		"description": "{Vanishing Art}\nReduces spell damage taken by ${val}%.",
 		"graphics": {
 			"icon": "aom/chi/abicons/bixie.png"
 		}
@@ -917,7 +917,7 @@
 	"AOM_CHI_FX_CHUNMU_BIND": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Spring Revival}\nEntangled, cannot move",
+		"description": "{Spring Revival}\nEntangled, cannot move.",
 		"graphics": {
 			"icon": "aom/chi/abicons/spine.png"
 		}
@@ -925,7 +925,7 @@
 	"AOM_CHI_FX_HOUTU_DEFUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Earth Bears All}\nDefense +${val}",
+		"description": "{Earth Bears All}\nIncreases Defense by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/block.png"
 		}
@@ -933,7 +933,7 @@
 	"AOM_CHI_FX_CHIDI_DEFDN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Scorched Land}\nDefense -${val}",
+		"description": "{Scorched Land}\nReduces Defense by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/crack.png"
 		}
@@ -941,7 +941,7 @@
 	"AOM_CHI_FX_CHIDI_MORDN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Scorched Land}\nMorale -${val}",
+		"description": "{Scorched Land}\nReduces morale by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/crack.png"
 		}
@@ -949,7 +949,7 @@
 	"AOM_CHI_FX_ZHIYU_NEGIMM": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Nuba Stops the Rain}\nImmune to negative spells",
+		"description": "{Nuba Stops the Rain}\nImmune to negative spells.",
 		"graphics": {
 			"icon": "aom/chi/abicons/bixie.png"
 		}
@@ -957,7 +957,7 @@
 	"AOM_CHI_FX_ZHUOLU_MORUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Battle of Zhuolu}\nMorale +${val}",
+		"description": "{Battle of Zhuolu}\nIncreases morale by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/longwei.png"
 		}
@@ -965,7 +965,7 @@
 	"AOM_CHI_FX_QUEQIAO_FLY": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Magpie Bridge}\nFlying",
+		"description": "{Magpie Bridge}\nThis unit flies and ignores battlefield obstacles while moving.",
 		"graphics": {
 			"icon": "aom/chi/abicons/auspice.png"
 		}
@@ -973,7 +973,7 @@
 	"AOM_CHI_FX_QUEQIAO_SPDUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Magpie Bridge}\nSpeed +${val}",
+		"description": "{Magpie Bridge}\nIncreases Speed by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/auspice.png"
 		}
@@ -981,7 +981,7 @@
 	"AOM_CHI_FX_TASTE_ATKUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Tasting the Herbs}\nAttack +${val}",
+		"description": "{Tasting the Herbs}\nIncreases Attack by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/revive.png"
 		}
@@ -989,7 +989,7 @@
 	"AOM_CHI_FX_TASTE_DEFUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Tasting the Herbs}\nDefense +${val}",
+		"description": "{Tasting the Herbs}\nIncreases Defense by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/revive.png"
 		}
@@ -997,7 +997,7 @@
 	"AOM_CHI_FX_YY_ATKUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Yin and Yang}\nAttack +${val}",
+		"description": "{Yin and Yang}\nIncreases Attack by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/taiji.png"
 		}
@@ -1005,7 +1005,7 @@
 	"AOM_CHI_FX_YY_DEFDN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Yin and Yang}\nDefense -${val}",
+		"description": "{Yin and Yang}\nReduces Defense by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/taiji.png"
 		}
@@ -1013,7 +1013,7 @@
 	"AOM_CHI_FX_YY_DEFUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Yin and Yang}\nDefense +${val}",
+		"description": "{Yin and Yang}\nIncreases Defense by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/taiji.png"
 		}
@@ -1021,7 +1021,7 @@
 	"AOM_CHI_FX_YY_SPDDN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Yin and Yang}\nSpeed -${val}",
+		"description": "{Yin and Yang}\nReduces Speed by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/taiji.png"
 		}
@@ -1029,7 +1029,7 @@
 	"AOM_CHI_FX_TAI_LUCKUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Peace}\nLuck +${val}",
+		"description": "{Peace}\nIncreases luck by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/hex.png"
 		}
@@ -1037,7 +1037,7 @@
 	"AOM_CHI_FX_PI_ATKDN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Standstill}\nAttack -${val}",
+		"description": "{Standstill}\nReduces Attack by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/hex.png"
 		}
@@ -1045,7 +1045,7 @@
 	"AOM_CHI_FX_YYBURST_RETAL": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Extremes Reverse}\n+${val} retaliations a round",
+		"description": "{Extremes Reverse}\nThis unit can retaliate ${val} additional time(s).",
 		"graphics": {
 			"icon": "aom/chi/abicons/taiji.png"
 		}
@@ -1053,7 +1053,7 @@
 	"AOM_CHI_FX_HERB_RNGRED": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Shelter of Herbs}\nRanged damage taken -${val}%",
+		"description": "{Shelter of Herbs}\nReduces ranged damage taken by ${val}%.",
 		"graphics": {
 			"icon": "aom/chi/abicons/rain.png"
 		}
@@ -1061,7 +1061,7 @@
 	"AOM_CHI_FX_PEACH_MORUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Herbs into Peaches}\nMorale +${val}",
+		"description": "{Herbs into Peaches}\nIncreases morale by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/renshou.png"
 		}
@@ -1069,7 +1069,7 @@
 	"AOM_CHI_FX_XIHE_SPDUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Xihe Drives the Sun}\nSpeed +${val}",
+		"description": "{Xihe Drives the Sun}\nIncreases Speed by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/pounce.png"
 		}
@@ -1077,7 +1077,7 @@
 	"AOM_CHI_FX_RONGCHENG_SPDUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Rongcheng's Calendar}\nSpeed +${val}",
+		"description": "{Rongcheng's Calendar}\nIncreases Speed by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/pounce.png"
 		}
@@ -1085,7 +1085,7 @@
 	"AOM_CHI_FX_TUSHAN_LUCKUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Waiting Song}\nLuck +${val}",
+		"description": "{Waiting Song}\nIncreases luck by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/auspice.png"
 		}
@@ -1093,7 +1093,7 @@
 	"AOM_CHI_FX_TUSHAN_MORUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Waiting Song}\nMorale +${val}",
+		"description": "{Waiting Song}\nIncreases morale by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/valor.png"
 		}
@@ -1101,7 +1101,7 @@
 	"AOM_CHI_FX_KUAFU_SPDUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Kuafu Chases the Sun}\nSpeed +${val}",
+		"description": "{Kuafu Chases the Sun}\nIncreases Speed by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/pounce.png"
 		}
@@ -1109,7 +1109,7 @@
 	"AOM_CHI_FX_TRUEBAIHU_MORDN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{White Tiger Roar}\nMorale -${val}",
+		"description": "{White Tiger Roar}\nReduces morale by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/valor.png"
 		}
@@ -1117,7 +1117,7 @@
 	"AOM_CHI_FX_TRUEXUANWU_SPDDN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Sea Tide}\nSpeed -${val}",
+		"description": "{Sea Tide}\nReduces Speed by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/cooldown.png"
 		}
@@ -1125,7 +1125,7 @@
 	"AOM_CHI_FX_TRUEXUANWU_DEFUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Sea Tide}\nDefense +${val}",
+		"description": "{Sea Tide}\nIncreases Defense by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/block.png"
 		}
@@ -1133,7 +1133,7 @@
 	"AOM_CHI_FX_TRUEDIJIANG_ATKDN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Faceless Chaos}\nAttack -${val}",
+		"description": "{Faceless Chaos}\nReduces Attack by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/axe.png"
 		}
@@ -1141,7 +1141,7 @@
 	"AOM_CHI_FX_TIANZHUFALL_SPDDN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Pillar of Heaven}\nThe pillar holds the sky:\nflying troops Speed -${val}",
+		"description": "{Pillar of Heaven}\nThe pillar holds the sky. Reduces the Speed of flying troops by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/cooldown.png"
 		}
@@ -1149,7 +1149,7 @@
 	"AOM_CHI_FX_GPPEACH_MORUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Peach Blossom Land}\nMorale +${val}",
+		"description": "{Peach Blossom Land}\nIncreases morale by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/valor.png"
 		}
@@ -1157,7 +1157,7 @@
 	"AOM_CHI_FX_GPFIELD_RNGRED": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Blessed Field}\nRanged damage taken -${val}%",
+		"description": "{Blessed Field}\nReduces ranged damage taken by ${val}%.",
 		"graphics": {
 			"icon": "aom/chi/abicons/block.png"
 		}
@@ -1165,7 +1165,7 @@
 	"AOM_CHI_FX_GPFOREST_BIND": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Forest Shelter}\nEntangled, cannot move",
+		"description": "{Forest Shelter}\nEntangled, cannot move.",
 		"graphics": {
 			"icon": "aom/chi/abicons/spine.png"
 		}
@@ -1173,7 +1173,7 @@
 	"AOM_CHI_FX_GPDROUGHT_DEFDN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Drought Demon}\nDefense -${val}",
+		"description": "{Drought Demon}\nReduces Defense by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/block.png"
 		}
@@ -1181,7 +1181,7 @@
 	"AOM_CHI_FX_GUA7_MORUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Qian Trigram}\nMorale +${val}",
+		"description": "{Qian Trigram}\nIncreases morale by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua7.png"
 		}
@@ -1189,7 +1189,7 @@
 	"AOM_CHI_FX_GUAF7_MORUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Qian Trigram, Whole Field}\nMorale +${val}",
+		"description": "{Qian Trigram, Whole Field}\nIncreases morale by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua7.png"
 		}
@@ -1197,7 +1197,7 @@
 	"AOM_CHI_FX_GUAWX7_MORUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Qian: Five Elements}\nMorale +${val}",
+		"description": "{Qian: Five Elements}\nIncreases morale by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua7.png"
 		}
@@ -1205,7 +1205,7 @@
 	"AOM_CHI_FX_GUA0_DEFUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Kun Trigram}\nDefense +${val}",
+		"description": "{Kun Trigram}\nIncreases Defense by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua0.png"
 		}
@@ -1213,7 +1213,7 @@
 	"AOM_CHI_FX_GUAF0_DEFUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Kun Trigram, Whole Field}\nDefense +${val}",
+		"description": "{Kun Trigram, Whole Field}\nIncreases Defense by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua0.png"
 		}
@@ -1221,7 +1221,7 @@
 	"AOM_CHI_FX_GUAWX0_DEFUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Kun: Five Elements}\nDefense +${val}",
+		"description": "{Kun: Five Elements}\nIncreases Defense by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua0.png"
 		}
@@ -1229,7 +1229,7 @@
 	"AOM_CHI_FX_GUAWX1_ATKUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Zhen: Five Elements}\nAttack +${val}",
+		"description": "{Zhen: Five Elements}\nIncreases Attack by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua1.png"
 		}
@@ -1237,7 +1237,7 @@
 	"AOM_CHI_FX_GUA6_SPDUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Xun Trigram}\nSpeed +${val}",
+		"description": "{Xun Trigram}\nIncreases Speed by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua6.png"
 		}
@@ -1245,7 +1245,7 @@
 	"AOM_CHI_FX_GUAF6_SPDUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Xun Trigram, Whole Field}\nSpeed +${val}",
+		"description": "{Xun Trigram, Whole Field}\nIncreases Speed by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua6.png"
 		}
@@ -1253,7 +1253,7 @@
 	"AOM_CHI_FX_GUAWX6_SPDUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Xun: Five Elements}\nSpeed +${val}",
+		"description": "{Xun: Five Elements}\nIncreases Speed by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua6.png"
 		}
@@ -1261,7 +1261,7 @@
 	"AOM_CHI_FX_GUA2_SPDDN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Kan Trigram}\nSpeed -${val}",
+		"description": "{Kan Trigram}\nReduces Speed by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua2.png"
 		}
@@ -1269,7 +1269,7 @@
 	"AOM_CHI_FX_GUAF2_SPDDN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Kan Trigram, Whole Field}\nSpeed -${val}",
+		"description": "{Kan Trigram, Whole Field}\nReduces Speed by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua2.png"
 		}
@@ -1277,7 +1277,7 @@
 	"AOM_CHI_FX_GUAWX2_ATKUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Kan: Five Elements}\nAttack +${val}",
+		"description": "{Kan: Five Elements}\nIncreases Attack by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua2.png"
 		}
@@ -1285,7 +1285,7 @@
 	"AOM_CHI_FX_GUAWX5_ATKUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Li: Five Elements}\nAttack +${val}",
+		"description": "{Li: Five Elements}\nIncreases Attack by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua5.png"
 		}
@@ -1293,7 +1293,7 @@
 	"AOM_CHI_FX_GUA4_ALLRED": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Gen Trigram}\nDamage taken -${val}%",
+		"description": "{Gen Trigram}\nReduces damage taken by ${val}%.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua4.png"
 		}
@@ -1301,7 +1301,7 @@
 	"AOM_CHI_FX_GUAF4_ALLRED": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Gen Trigram, Whole Field}\nDamage taken -${val}%",
+		"description": "{Gen Trigram, Whole Field}\nReduces damage taken by ${val}%.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua4.png"
 		}
@@ -1309,7 +1309,7 @@
 	"AOM_CHI_FX_GUAWX4_ALLRED": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Gen: Five Elements}\nDamage taken -${val}%",
+		"description": "{Gen: Five Elements}\nReduces damage taken by ${val}%.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua4.png"
 		}
@@ -1317,7 +1317,7 @@
 	"AOM_CHI_FX_GUAWX3_ATKUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Dui: Five Elements}\nAttack +${val}",
+		"description": "{Dui: Five Elements}\nIncreases Attack by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua3.png"
 		}
@@ -1325,7 +1325,7 @@
 	"AOM_CHI_FX_PURE7_ATKUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Qian, Heaven}\nAttack +${val}",
+		"description": "{Qian, Heaven}\nIncreases Attack by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua7.png"
 		}
@@ -1333,7 +1333,7 @@
 	"AOM_CHI_FX_PURE0_ALLRED": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Kun, Earth}\nDamage taken -${val}%",
+		"description": "{Kun, Earth}\nReduces damage taken by ${val}%.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua0.png"
 		}
@@ -1341,7 +1341,7 @@
 	"AOM_CHI_FX_PURE6_FLY": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Xun, Wind}\nFlying",
+		"description": "{Xun, Wind}\nThis unit flies and ignores battlefield obstacles while moving.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua6.png"
 		}
@@ -1349,7 +1349,7 @@
 	"AOM_CHI_FX_PURE6_SPDUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Xun, Wind}\nSpeed +${val}",
+		"description": "{Xun, Wind}\nIncreases Speed by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua6.png"
 		}
@@ -1357,7 +1357,7 @@
 	"AOM_CHI_FX_PURE2_DEFDN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Kan, Water}\nDefense -${val}",
+		"description": "{Kan, Water}\nReduces Defense by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua2.png"
 		}
@@ -1365,7 +1365,7 @@
 	"AOM_CHI_FX_PURE5_LUCKUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Li, Fire}\nLuck +${val}",
+		"description": "{Li, Fire}\nIncreases luck by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua5.png"
 		}
@@ -1373,7 +1373,7 @@
 	"AOM_CHI_FX_PURE4_NORET": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Gen, Mountain}\nCannot retaliate",
+		"description": "{Gen, Mountain}\nThis unit cannot retaliate.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua4.png"
 		}
@@ -1404,7 +1404,7 @@
 	"AOM_CHI_SHOW_STAR": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Twenty-Eight Mansions}\n${val} mansions lit\nthis battle",
+		"description": "{Twenty-Eight Mansions}\n${val} mansions lit this battle.",
 		"graphics": {
 			"icon": "aom/chi/abicons/stars.png"
 		}
@@ -1412,7 +1412,7 @@
 	"AOM_CHI_SHOW_HERB": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Hundred Herbs}\n${val} herbs left on the field",
+		"description": "{Hundred Herbs}\n${val} herbs left on the field.",
 		"graphics": {
 			"icon": "aom/chi/abicons/revive.png"
 		}
@@ -1420,7 +1420,7 @@
 	"AOM_CHI_SHOW_SOUL": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Soul Seeds}\n${val} stacks to be saved\nnext round",
+		"description": "{Soul Seeds}\n${val} stacks to be saved next round.",
 		"graphics": {
 			"icon": "aom/chi/abicons/revive.png"
 		}
@@ -1505,7 +1505,7 @@
 	"AOM_CHI_FX_YY_ATKUP_DEFDN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Yin and Yang}\nAttack +${val}, Defense -1",
+		"description": "{Yin and Yang}\nIncreases Attack by ${val}, but reduces Defense by 1.",
 		"graphics": {
 			"icon": "aom/chi/abicons/taiji.png"
 		}
@@ -1513,7 +1513,7 @@
 	"AOM_CHI_FX_YY_DEFUP_SPDDN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Yin and Yang}\nDefense +${val}, Speed -1",
+		"description": "{Yin and Yang}\nIncreases Defense by ${val}, but reduces Speed by 1.",
 		"graphics": {
 			"icon": "aom/chi/abicons/taiji.png"
 		}
@@ -1521,7 +1521,7 @@
 	"AOM_CHI_FX_CHIDI_DEFDN_MORDN": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Scorched Land}\nDefense -${val}, Morale -1",
+		"description": "{Scorched Land}\nReduces Defense by ${val} and morale by 1.",
 		"graphics": {
 			"icon": "aom/chi/abicons/crack.png"
 		}
@@ -1529,7 +1529,7 @@
 	"AOM_CHI_FX_GPVANISH_RNGRED_SPLRED": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Vanishing Art}\nRanged damage taken -${val}%\nSpell damage taken -100%",
+		"description": "{Vanishing Art}\nReduces ranged damage taken by ${val}% and spell damage taken by 100%.",
 		"graphics": {
 			"icon": "aom/chi/abicons/bixie.png"
 		}
@@ -1537,7 +1537,7 @@
 	"AOM_CHI_FX_QUEQIAO_FLY_SPDUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Magpie Bridge}\nFlying, Speed +${val}",
+		"description": "{Magpie Bridge}\nThis unit flies. Increases Speed by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/auspice.png"
 		}
@@ -1545,7 +1545,7 @@
 	"AOM_CHI_FX_TASTE_ATKUP_DEFUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Tasting the Herbs}\nAttack +${val}, Defense +${val}",
+		"description": "{Tasting the Herbs}\nIncreases Attack by ${val} and Defense by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/revive.png"
 		}
@@ -1553,7 +1553,7 @@
 	"AOM_CHI_FX_TUSHAN_LUCKUP_MORUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Waiting Song}\nLuck +${val}, Morale +1",
+		"description": "{Waiting Song}\nIncreases luck by ${val} and morale by 1.",
 		"graphics": {
 			"icon": "aom/chi/abicons/valor.png"
 		}
@@ -1561,7 +1561,7 @@
 	"AOM_CHI_FX_PURE6_FLY_SPDUP": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Xun, Wind}\nFlying, Speed +${val}",
+		"description": "{Xun, Wind}\nThis unit flies. Increases Speed by ${val}.",
 		"graphics": {
 			"icon": "aom/chi/abicons/gua6.png"
 		}

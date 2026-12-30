@@ -537,14 +537,14 @@ hud = function(server, battle, side)
 		local s = get(battle, side, "AOM_CHI_SH_YAO"); local n, bits = math.floor(s / 8), s % 8
 		local diff = (get(battle, side, "AOM_CHI_SH_YY") > 0 and get(battle, side, "AOM_CHI_SH_YY") or 7) - 7
 		local last = get(battle, side, "AOM_CHI_SH_GUA") - 1
-		hudPut(server, battle, side, 4, "gua" .. (last >= 0 and last or 8))
-		hudPut(server, battle, side, 5, "yao" .. n .. "_" .. bits)
-		hudPut(server, battle, side, 6, "yy" .. (math.max(-6, math.min(6, diff)) + 6))
+		hudPut(server, battle, side, 4, last >= 0 and ("gua" .. last) or nil)      -- slots with nothing to show stay hidden
+		hudPut(server, battle, side, 5, n > 0 and ("yao" .. n .. "_" .. bits) or nil)
+		hudPut(server, battle, side, 6, (diff ~= 0 or n > 0 or last >= 0) and ("yy" .. (math.max(-6, math.min(6, diff)) + 6)) or nil)
 	elseif g == 2 then
 		local lit = get(battle, side, "AOM_CHI_SH_LIT")
-		for q = 1, 4 do hudPut(server, battle, side, 2 + q, "q" .. q .. "_" .. math.min(7, digit(lit, q))) end
+		for q = 1, 4 do local d = math.min(7, digit(lit, q)); hudPut(server, battle, side, 2 + q, d > 0 and ("q" .. q .. "_" .. d) or nil) end
 	elseif g == 3 then
-		hudPut(server, battle, side, 5, "herb" .. math.min(9, #herbs(battle, side)))
+		local c = math.min(9, #herbs(battle, side)); hudPut(server, battle, side, 5, c > 0 and ("herb" .. c) or nil)
 	end
 	G.sync(server, battle)      -- continue after the altar's new image has appeared (removes Unexpected animations state)
 end

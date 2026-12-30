@@ -16,7 +16,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Xuanyuan Blood}\n+${val}% melee damage per\nfallen ally stack beside it"
+		"description": "{Xuanyuan Blood}\nMelee attacks deal ${val}% extra damage for each fallen allied stack beside it."
 	},
 	"aomChiGuard": {
 		"implements": "battleEvent",
@@ -32,7 +32,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Damage Reduction}\nLess damage when attacked"
+		"description": "{Damage Reduction}\nReduces damage from attacks."
 	},
 	"aomChiIgnite": {
 		"implements": "battleEvent",
@@ -51,7 +51,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Ignite}\nEnemies it hits catch fire"
+		"description": "{Ignite}\nEnemies it hits catch fire."
 	},
 	"aomChiBurn": {
 		"implements": "battleEvent",
@@ -63,7 +63,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Burning}\n${val} fire damage at each\nround start"
+		"description": "{Burning}\n${val} fire damage at each round start."
 	},
 	"aomChiTrail": {
 		"implements": "battleEvent",
@@ -79,7 +79,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Path of the Fei}\nAfter moving, adjacent foes\nare poisoned or set on fire"
+		"description": "{Path of the Fei}\nAfter moving, adjacent enemies are poisoned or set on fire."
 	},
 	"aomChiDread": {
 		"implements": "battleEvent",
@@ -95,7 +95,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Bane Beast}\nMorale -${val}"
+		"description": "{Bane Beast}\nReduces morale by ${val}."
 	},
 	"aomChiLeap": {
 		"implements": "battleEvent",
@@ -107,7 +107,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Swoop}\nAttack after moving: ${val}%\nto foes around the target"
+		"description": "{Swoop}\nAfter moving, attacks deal ${val}% of the damage to enemies around the target."
 	},
 	"aomChiHeal": {
 		"implements": "battleEvent",
@@ -123,7 +123,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Auspice}\nHeals nearby allies at\neach round start"
+		"description": "{Auspice}\nHeals nearby allies at each round start."
 	},
 	"aomChiRain": {
 		"implements": "battleEvent",
@@ -135,7 +135,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Sweet Rain}\nRound start: your army heals\nand fire is put out"
+		"description": "{Sweet Rain}\nAt the start of each round your army heals and fires are put out."
 	},
 	"aomChiDevour": {
 		"implements": "battleEvent",
@@ -151,7 +151,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Devour}\nDamage turns into health"
+		"description": "{Devour}\nDamage turns into health."
 	},
 	"aomChiExtra": {
 		"implements": "battleEvent",
@@ -176,7 +176,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Extra Damage}\nAfter attacking: +${val}%"
+		"description": "{Extra Damage}\nDeals ${val}% extra damage after attacking."
 	},
 	"aomChiStun": {
 		"implements": "battleEvent",
@@ -198,7 +198,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Hold}\nOnce per battle: the target\nloses its next turn"
+		"description": "{Hold}\nOnce per battle, the target loses its next turn."
 	},
 	"aomChiChain": {
 		"implements": "battleEvent",
@@ -214,7 +214,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Chain Water}\nShots leap to nearby foes"
+		"description": "{Chain Water}\nShots leap to nearby enemies."
 	},
 	"aomChiDecay": {
 		"implements": "battleEvent",
@@ -226,7 +226,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Cracking Clay}\nLoses ${val}% health at\neach round start"
+		"description": "{Cracking Clay}\nLoses ${val}% health at each round start."
 	},
 	"aomChiDismount": {
 		"implements": "battleEvent",
@@ -238,7 +238,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Fight On Foot}\nFights on foot when the\nstack dies"
+		"description": "{Fight On Foot}\nFights on foot when the stack dies."
 	},
 	"aomChiLantern": {
 		"implements": "battleEvent",
@@ -254,7 +254,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Light}\nAdjacent enemies\nDefense -${val}"
+		"description": "{Light}\nReduces the Defense of adjacent enemies by ${val}."
 	},
 	"aomChiPhoenix": {
 		"implements": "battleEvent",
@@ -266,7 +266,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Nirvana Fire}\nHeals ${val}% at each\nround start"
+		"description": "{Nirvana Fire}\nHeals ${val}% at each round start."
 	},
 	"aomChiValor": {
 		"implements": "battleEvent",
@@ -278,7 +278,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Undying Will}\nWhen it falls it stands with\none and rages for a round"
+		"description": "{Undying Will}\nWhen it falls it stands with one and rages for a round."
 	},
 	"aomChiAura": {
 		"implements": "battleEvent",
@@ -290,7 +290,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Stratagem}\nAdjacent allies\nAttack +${val}"
+		"description": "{Stratagem}\nIncreases the Attack of adjacent allies by ${val}."
 	},
 	"aomChiPlot": {
 		"implements": "battleEvent",
@@ -306,7 +306,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Myth}\nMyths of the hero units"
+		"description": "{Myth}\nMyths of the hero units."
 	},
 	"aomChiWallGuard": {
 		"implements": "battleEvent",
@@ -318,7 +318,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Firewarden}\nFirst ${val} rounds: siege\nshots can't break walls"
+		"description": "{Firewarden}\nFor the first ${val} rounds, siege shots cannot damage the walls."
 	},
 	"core:catapult": {
 		"patches": {
@@ -335,7 +335,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Cooldown}\nAbility cooling down"
+		"description": "{Cooldown}\nAbility cooling down."
 	},
 	"aomChiFlash": {
 		"implements": "spellEffect",
@@ -347,7 +347,7 @@
 			"properties": {},
 			"additionalProperties": true
 		},
-		"description": "{Flash Strike}\nBlinks in, hits all around"
+		"description": "{Flash Strike}\nBlinks in, hits all around."
 	},
 	"aomChiThunder": {
 		"implements": "spellEffect",
@@ -359,7 +359,7 @@
 			"properties": {},
 			"additionalProperties": true
 		},
-		"description": "{Thunder Wrath}\nTwo lightning bolts"
+		"description": "{Thunder Wrath}\nTwo lightning bolts."
 	},
 	"aomChiSummon": {
 		"implements": "spellEffect",
@@ -371,7 +371,7 @@
 			"properties": {},
 			"additionalProperties": true
 		},
-		"description": "{Summon}\nSummons cast by creatures"
+		"description": "{Summon}\nSummons cast by creatures."
 	},
 	"aomChiFlashRageAction": {
 		"implements": "battleAction",
@@ -411,7 +411,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Mounted Archery}\nShoot-then-move marker"
+		"description": "{Mounted Archery}\nShoot-then-move marker."
 	},
 	"aomChiHeroSpec": {
 		"implements": "battleEvent",
@@ -511,7 +511,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{God Power Ground}\nPeach grove, field, forest,\ndrought and fire each round."
+		"description": "{God Power Ground}\nPeach grove, field, forest, drought and fire each round."
 	},
 	"aomChiGpThunder": {
 		"implements": "battleEvent",
@@ -523,7 +523,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Thunder Blades}\nAttacks add lightning,\nmay stun."
+		"description": "{Thunder Blades}\nAttacks deal extra lightning damage and may stun."
 	},
 	"aomChiGpVanish": {
 		"implements": "battleEvent",
@@ -563,7 +563,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Way of the Three Sovereigns}\nFuxi casts trigrams, Nuwa\nreads stars, Shennong plants"
+		"description": "{Way of the Three Sovereigns}\nFuxi casts trigrams, Nuwa reads stars, Shennong plants."
 	},
 	"aomChiUltimate": {
 		"implements": "battleEvent",
@@ -585,7 +585,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{God Ultimate}\nThe hero's ultimate, cast\nautomatically when due."
+		"description": "{God Ultimate}\nThe hero's ultimate, cast automatically when due."
 	},
 	"aomChiTerracottaPit": {
 		"implements": "battleEvent",
@@ -597,7 +597,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Terracotta Pit}\nTerracotta Riders ride out\nto defend the town"
+		"description": "{Terracotta Pit}\nTerracotta Riders ride out to defend the town."
 	},
 	"aomChiPlague": {
 		"implements": "battleEvent",
@@ -649,7 +649,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Siege Ram}\nBatters the walls in sieges"
+		"description": "{Siege Ram}\nBatters the walls in sieges."
 	},
 	"aomChiRamAI": {
 		"implements": "battleEvent",
@@ -671,7 +671,7 @@
 			"type": "object",
 			"additionalProperties": true
 		},
-		"description": "{Pierce}\nHalf damage to the enemy\nright behind the target"
+		"description": "{Pierce}\nShots deal half damage to the enemy behind the target."
 	},
 	"aomChiCaravan": {
 		"implements": "battleEvent",
@@ -682,7 +682,7 @@
 			"type": "object",
 			"additionalProperties": true
 		},
-		"description": "{Arrow Supply}\nUnlimited arrows; most hurt\nshooter heals ${val}%/round (no revival)"
+		"description": "{Arrow Supply}\nShooters have unlimited shots. Each round heals the most wounded one by ${val}%."
 	},
 	"aomChiRenzhe": {
 		"implements": "battleEvent",
@@ -694,7 +694,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Benevolence}\nHeals the most hurt ally\n${val} x hero level, half near"
+		"description": "{Benevolence}\nHeals the most hurt ally ${val} x hero level, half near."
 	},
 	"aomChiRelic": {
 		"implements": "battleEvent",
@@ -738,7 +738,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Myth}\nMyths of the descended\ncampaign heroes"
+		"description": "{Myth}\nMyths of the descended campaign heroes."
 	},
 	"aomChiPangu": {
 		"implements": "battleEvent",
@@ -750,7 +750,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Pangu Splits the Sky}\nPangu Banner: after 9 rounds\nthe enemy returns to chaos"
+		"description": "{Pangu Splits the Sky}\nThe Pangu Banner destroys the enemy after 9 rounds."
 	},
 	"aomChiTrueBeast": {
 		"implements": "battleEvent",
@@ -766,6 +766,6 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Wrath of the True Beasts}\nOnce-per-battle field attack\nof the True Symbols, Fiends"
+		"description": "{Wrath of the True Beasts}\nOnce-per-battle field attack of the True Symbols, Fiends."
 	}
 }

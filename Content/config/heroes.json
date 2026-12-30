@@ -9,7 +9,7 @@
 			"specialty": {
 				"name": "Trigrams",
 				"tooltip": "Eight Gates Array",
-				"description": "{Eight Gates Array}: once per battle, at the start of round 2, the array is laid for three rounds. Each round start every enemy stack falls on a gate (Death: cannot act; Harm: takes more damage; Fright: Morale -3; Block: Speed -2; View: ranged damage taken +50%); with strong yang more fall on Death and Harm, with strong yin more on Block and Fright. Each of your stacks falls on Life (heals hero level x3), Open (one more attack) or Rest.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
+				"description": "{Eight Gates Array}: once per battle, at the start of round 2, the array is laid for three rounds. At the start of each round every enemy stack falls on a gate (Death: cannot act; Harm: takes more damage; Fright: Morale -3; Block: Speed -2; View: ranged damage taken +50%); with strong yang more fall on Death and Harm, with strong yin more on Block and Fright. Each of your stacks falls on Life (heals hero level x3), Open (one more attack) or Rest.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -363,7 +363,7 @@
 			"specialty": {
 				"name": "Butting Mount Buzhou",
 				"tooltip": "Butting Mount Buzhou",
-				"description": "{Butting Mount Buzhou}: once per battle, when an enemy first enters your half of the field: a great wave sweeps its whole row; enemies in the row take hero level x20 damage and are pushed back 2 hexes, and obstacles in the row are washed away.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
+				"description": "{Butting Mount Buzhou}: once per battle, when an enemy first enters your half of the field: a great wave sweeps its whole row; enemies in the row take hero level × 20 damage and are pushed back 2 hexes, and obstacles in the row are washed away.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -484,7 +484,7 @@
 			"specialty": {
 				"name": "Overturning Seal",
 				"tooltip": "Overturning Seal",
-				"description": "At battle start the Heaven-Overturning Seal crashes onto the strongest enemy stack: damage = hero level x20, stunned 1 round.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
+				"description": "At the start of battle the Heaven-Overturning Seal crashes onto the strongest enemy stack, dealing 20 damage per hero level and stunning it for 1 round.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -595,7 +595,7 @@
 			"specialty": {
 				"name": "Wind-Thunder Wings",
 				"tooltip": "Wind-Thunder Wings",
-				"description": "Air spell damage +15%.\nWings of Wind and Thunder: each time your hero casts an air damage or negative spell, a lightning bolt strikes a random enemy stack (hero level x5 damage).\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
+				"description": "Increases air spell damage by 15%.\nWings of Wind and Thunder: each time your hero casts an air damage or negative spell, a lightning bolt strikes a random enemy stack (hero level × 5 damage).\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -714,7 +714,7 @@
 			"specialty": {
 				"name": "Drilling Fire",
 				"tooltip": "Drilling Fire",
-				"description": "The first time each of your stacks attacks, the target catches fire and takes hero level x3 fire damage each round for 2 rounds.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
+				"description": "The first time each of your stacks attacks, the target catches fire and takes hero level × 3 fire damage each round for 2 rounds.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -825,7 +825,7 @@
 			"specialty": {
 				"name": "Ice Bolt Master",
 				"tooltip": "Ice Bolt Master",
-				"description": "Ice Bolt grows with hero level, more so against lower-level creatures. Water spell damage +10%.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
+				"description": "Casts Ice Bolt with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units). Increases water spell damage by 10%.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -934,7 +934,7 @@
 			"specialty": {
 				"name": "Qilin",
 				"tooltip": "Creature bonus: Qilin",
-				"description": "Qilin and their upgrades get +20% Attack and Defense every 5 levels, and +1 Speed. Spell damage to Qilin -20%.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
+				"description": "Increases the Speed of Qilin and their upgrades by 1, and their Attack and Defense skills by 20% for every 5 levels attained. Reduces spell damage to Qilin by 20%.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1050,7 +1050,7 @@
 			"specialty": {
 				"name": "Mysticism",
 				"tooltip": "Skill bonus: Mysticism",
-				"description": "Receives a 5% per level bonus to Mysticism. Knowledge +2.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
+				"description": "Receives a 5% per level bonus to Mysticism skill percentage. Increases Knowledge by 2.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1159,7 +1159,7 @@
 			"specialty": {
 				"name": "+1 Gem",
 				"tooltip": "Resource: +1 gem per day",
-				"description": "Brings an extra 1 gem to the kingdom each day. Also +2 wood per day.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
+				"description": "Adds 1 gem to the kingdom each day. Also adds 2 wood each day.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1273,7 +1273,7 @@
 			"specialty": {
 				"name": "Stars and Symbols",
 				"tooltip": "Mending the Sky",
-				"description": "{Mending the Sky}: once per battle, when your total health first drops below half of its starting value: your army heals and resurrects hero level x10 health and loses negative effects; afterwards each stack comes back with 1 when it is first wiped out.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+				"description": "{Mending the Sky}: once per battle, when your total health first drops below half of its starting value: your army heals and resurrects hero level × 10 health and loses negative effects; afterwards each stack comes back with 1 when it is first wiped out.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1619,7 +1619,7 @@
 			"specialty": {
 				"name": "Wildfire",
 				"tooltip": "Southern Fire Rain",
-				"description": "{Southern Fire Rain}: once per battle, from round 3 for three rounds: fire sweeps column by column from the enemy back rows; enemies it reaches take hero level x10 damage.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+				"description": "{Southern Fire Rain}: once per battle, from round 3 for three rounds: fire sweeps column by column from the enemy back rows; enemies it reaches take hero level × 10 damage.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1732,7 +1732,7 @@
 			"specialty": {
 				"name": "Filling the Sea",
 				"tooltip": "Filling the Sea",
-				"description": "Movement at sea +20%.\nFilling the Sea: at battle start drops 3 stones in the enemy front row (they block, for the whole battle).\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+				"description": "Increases movement at sea by 20%.\nFilling the Sea: at the start of battle drops 3 stones in the enemy front row (they block, for the whole battle).\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1851,7 +1851,7 @@
 			"specialty": {
 				"name": "Magpie Bridge",
 				"tooltip": "Magpie Bridge",
-				"description": "Spell Power +1 every 4 hero levels.\nMagpie Bridge: at battle start your slowest stack crosses the magpie bridge: flying and Speed +3 in round 1.\nBoarding or leaving an airship does not use up movement points.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+				"description": "Increases Spell Power by 1 for every 4 hero levels.\nMagpie Bridge: at the start of battle your slowest stack crosses the magpie bridge: flying and Speed +3 in round 1.\nBoarding or leaving an airship does not use up movement points.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -1986,7 +1986,7 @@
 			"specialty": {
 				"name": "Driving the Sun",
 				"tooltip": "Driving the Sun",
-				"description": "Round 1: your army Speed +3; hero sight +2.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+				"description": "Round 1: increases the Speed of your army by 3. Increases the hero's scouting radius by 2.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -2102,7 +2102,7 @@
 			"specialty": {
 				"name": "Diplomacy",
 				"tooltip": "Skill bonus: Diplomacy",
-				"description": "Receives a 5% per level bonus to Diplomacy. Army Morale +1.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+				"description": "Receives a 5% per level bonus to Diplomacy skill percentage. Increases the morale of the whole army by 1.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -2210,7 +2210,7 @@
 			"specialty": {
 				"name": "Chiwen",
 				"tooltip": "Creature bonus: Chiwen",
-				"description": "Chiwen and their upgrades get +20% Attack and Defense every 5 levels, and +1 Speed. Fire spell damage to Chiwen -50%.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+				"description": "Increases the Speed of Chiwen and their upgrades by 1, and their Attack and Defense skills by 20% for every 5 levels attained. Reduces fire spell damage to Chiwen by 50%.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -2326,7 +2326,7 @@
 			"specialty": {
 				"name": "Frost Ring Master",
 				"tooltip": "Frost Ring Master",
-				"description": "Frost Ring grows with hero level, more so against lower-level creatures. Water spell damage +10%.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+				"description": "Casts Frost Ring with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units). Increases water spell damage by 10%.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -2435,7 +2435,7 @@
 			"specialty": {
 				"name": "Peaches of Immortality",
 				"tooltip": "Army health +10%",
-				"description": "Army health +10%.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+				"description": "Increases the health of your army by 10%.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -2542,7 +2542,7 @@
 			"specialty": {
 				"name": "Tasting Herbs",
 				"tooltip": "Tasting the Herbs",
-				"description": "{Tasting the Herbs}: all battle, at each round start: poison on your units is tasted out and turns into Attack +2; poisoned enemy units take 5% of their total health as damage; your fallen stacks come back next round as plant puppets (25% of their size).\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+				"description": "{Tasting the Herbs}: all battle, at the start of each round: poison on your units is tasted out and turns into Attack +2; poisoned enemy units take 5% of their total health as damage; your fallen stacks come back next round as plant puppets (25% of their size).\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -2657,7 +2657,7 @@
 			"specialty": {
 				"name": "Lord of War",
 				"tooltip": "Thunder of the Lord of War",
-				"description": "{Thunder of the Lord of War}: once per battle, at the start of round 1: for three rounds all your attacks carry lightning (hero level x3 damage, 20% chance to stun).\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+				"description": "{Thunder of the Lord of War}: once per battle, at the start of round 1: for three rounds all your attacks carry lightning (hero level × 3 damage, 20% chance to stun).\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -2878,7 +2878,7 @@
 			"specialty": {
 				"name": "Zhuolu",
 				"tooltip": "Battle of Zhuolu",
-				"description": "{Battle of Zhuolu}: once per battle, the first time one of your stacks is wiped out: summons Yinglong (hero level / 10, at least 1) until the end of the battle; your army Morale +2.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+				"description": "{Battle of Zhuolu}: once per battle, the first time one of your stacks is wiped out: summons Yinglong (hero level / 10, at least 1) until the end of the battle; increases the morale of your army by 2.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -2999,7 +2999,7 @@
 			"specialty": {
 				"name": "Chasing the Sun",
 				"tooltip": "Chasing the Sun",
-				"description": "Your fastest stack Speed +2; land movement +15%.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+				"description": "Increases the Speed of your fastest stack by 2 and land movement by 15%.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -3110,7 +3110,7 @@
 			"specialty": {
 				"name": "Taming the Flood",
 				"tooltip": "Taming the Flood",
-				"description": "Water spell damage to your army -50%; no movement penalty in swamps.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+				"description": "Reduces water spell damage to your army by 50%; no movement penalty in swamps.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -3218,7 +3218,7 @@
 			"specialty": {
 				"name": "Master Craftsman",
 				"tooltip": "Master Craftsman",
-				"description": "War machines health +50%, damage +25%.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+				"description": "Increases the health of war machines by 50% and their damage by 25%.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -3340,7 +3340,7 @@
 			"specialty": {
 				"name": "Waiting Song",
 				"tooltip": "Waiting Song",
-				"description": "For 3 rounds after the battle starts your army Luck +2, Morale +1.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+				"description": "Increases the luck of your army by 2 and its morale by 1 for the first 3 rounds of battle.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -3445,7 +3445,7 @@
 			"specialty": {
 				"name": "Bountiful Harvest",
 				"tooltip": "Creature growth in your towns +10%",
-				"description": "Creature growth in your towns +10%.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+				"description": "Increases creature growth in your towns by 10%.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -3547,7 +3547,7 @@
 			"specialty": {
 				"name": "Haste Master",
 				"tooltip": "Haste Master",
-				"description": "Haste grows with hero level, more so for lower-level creatures. Your flying units Speed +1.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+				"description": "Casts Haste with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units). Increases the Speed of your flying units by 1.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -3667,7 +3667,7 @@
 			"specialty": {
 				"name": "Pixiu",
 				"tooltip": "Creature bonus: Pixiu",
-				"description": "Pixiu and their upgrades get +20% Attack and Defense every 4 levels, and +1 Speed. Pixiu Attack +1.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+				"description": "Increases the Speed of Pixiu and their upgrades by 1, and their Attack and Defense skills by 20% for every 4 levels attained. Increases the Attack of Pixiu by 1.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -3777,7 +3777,7 @@
 			"specialty": {
 				"name": "First Aid",
 				"tooltip": "Skill bonus: First Aid",
-				"description": "Receives a 5% per level bonus to First Aid. First Aid Tent health +50%.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+				"description": "Receives a 5% per level bonus to First Aid skill percentage. Increases First Aid Tent health by 50%.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -3886,7 +3886,7 @@
 			"specialty": {
 				"name": "Making the Calendar",
 				"tooltip": "Making the Calendar",
-				"description": "Rounds 1, 4, 7... (every third round): your army Speed +1.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
+				"description": "Increases the Speed of your army by 1 in rounds 1, 4, 7... (every third round).\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
 			}
 		},
 		"images": {
@@ -3997,7 +3997,7 @@
 			"specialty": {
 				"name": "Felling the Osmanthus",
 				"tooltip": "Felling the Osmanthus",
-				"description": "Each round start, your most wounded stack heals (10 + 5 per 5 levels)% of its health (no resurrection), like the osmanthus that heals as it is cut.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+				"description": "At the start of each round, your most wounded stack heals (10 + 5 per 5 levels)% of its health (no resurrection), like the osmanthus that heals as it is cut.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
 			}
 		},
 		"images": {

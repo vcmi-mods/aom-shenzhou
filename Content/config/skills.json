@@ -319,7 +319,7 @@
 			}
 		},
 		"basic": {
-			"description": "{Basic Heaven and Man}\n\nThe twelve god powers are cast at Basic level or better, cost 20% less mana and are 10% stronger.\n\nEach god power also moves your Three Sovereigns skill one step forward.\n\n {#F800F8|Combos}\n {#D7D7D7|Air Magic}: Yinglong's Wrath summons one more Yinglong.\n {#D7D7D7|Mysticism}: god powers +5% more.",
+			"description": "{Basic Heaven and Man}\n\nThe twelve god powers are cast at Basic level or better, cost 20% less mana and are 10% stronger.\n\nEach god power also moves your Three Sovereigns skill one step forward.\n\n {#F800F8|Combos}\n {#D7D7D7|Air Magic}: Yinglong's Wrath summons one more Yinglong.\n {#D7D7D7|Mysticism}: god powers are 5% stronger.",
 			"images": {
 				"small": "aom/chi/skills/aomChiTianren_basic_32",
 				"medium": "aom/chi/skills/aomChiTianren_basic_44",
@@ -413,7 +413,7 @@
 			}
 		},
 		"advanced": {
-			"description": "{Advanced Heaven and Man}\n\nThe twelve god powers are cast at Advanced level or better, cost 30% less mana and are 15% stronger.\n\nEach god power also moves your Three Sovereigns skill one step forward.\n\n {#F800F8|Combos}\n {#D7D7D7|Air Magic}: Yinglong's Wrath summons one more Yinglong.\n {#D7D7D7|Mysticism}: god powers +5% more.",
+			"description": "{Advanced Heaven and Man}\n\nThe twelve god powers are cast at Advanced level or better, cost 30% less mana and are 15% stronger.\n\nEach god power also moves your Three Sovereigns skill one step forward.\n\n {#F800F8|Combos}\n {#D7D7D7|Air Magic}: Yinglong's Wrath summons one more Yinglong.\n {#D7D7D7|Mysticism}: god powers are 5% stronger.",
 			"images": {
 				"small": "aom/chi/skills/aomChiTianren_advanced_32",
 				"medium": "aom/chi/skills/aomChiTianren_advanced_44",
@@ -507,7 +507,7 @@
 			}
 		},
 		"expert": {
-			"description": "{Expert Heaven and Man}\n\nThe twelve god powers are cast at Expert level or better, cost 40% less mana and are 20% stronger.\n\nEach god power also moves your Three Sovereigns skill one step forward.\n\n {#F800F8|Combos}\n {#D7D7D7|Air Magic}: Yinglong's Wrath summons one more Yinglong.\n {#D7D7D7|Mysticism}: god powers +5% more.",
+			"description": "{Expert Heaven and Man}\n\nThe twelve god powers are cast at Expert level or better, cost 40% less mana and are 20% stronger.\n\nEach god power also moves your Three Sovereigns skill one step forward.\n\n {#F800F8|Combos}\n {#D7D7D7|Air Magic}: Yinglong's Wrath summons one more Yinglong.\n {#D7D7D7|Mysticism}: god powers are 5% stronger.",
 			"images": {
 				"small": "aom/chi/skills/aomChiTianren_expert_32",
 				"medium": "aom/chi/skills/aomChiTianren_expert_44",
