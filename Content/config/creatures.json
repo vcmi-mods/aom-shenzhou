@@ -29,7 +29,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiBlood",
 				"val": 10,
-				"description": "{Xuanyuan Blood}\nPer ally body beside it and\nper 1/3 lost: lifesteal +10%",
+				"description": "{Xuanyuan Blood}\nDrains 10% life for each fallen ally beside it and each third of its own losses.",
 				"icon": "aom/chi/abicons/blood.png",
 				"addInfo": {
 					"drain": 10,
@@ -230,7 +230,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiBlood",
 				"val": 15,
-				"description": "{Xuanyuan Blood}\nPer ally body beside it and\nper 1/3 lost: lifesteal +15%",
+				"description": "{Xuanyuan Blood}\nDrains 15% life for each fallen ally beside it and each third of its own losses.",
 				"icon": "aom/chi/abicons/blood.png",
 				"addInfo": {
 					"drain": 15,
@@ -431,7 +431,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiGuard",
 				"val": 20,
-				"description": "{Rattan Shield}\nMelee hits: 20% chance to\nhalve the damage",
+				"description": "{Rattan Shield}\nHas a 20% chance to halve the damage of a melee attack.",
 				"icon": "aom/chi/abicons/block.png",
 				"addInfo": {
 					"mode": "chance"
@@ -441,7 +441,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiBlood",
 				"val": 15,
-				"description": "{Xuanyuan Blood}\nPer ally body beside it and\nper 1/3 lost: lifesteal +15%",
+				"description": "{Xuanyuan Blood}\nDrains 15% life for each fallen ally beside it and each third of its own losses.",
 				"icon": "aom/chi/abicons/blood.png",
 				"addInfo": {
 					"drain": 15,
@@ -635,7 +635,7 @@
 		"abilities": {
 			"b0_no_distance_penalty": {
 				"type": "NO_DISTANCE_PENALTY",
-				"description": "{Hundred-Pace Archery}\nNo range penalty",
+				"description": "{Hundred-Pace Archery}\nRanged attacks always deal full damage, regardless of distance.",
 				"icon": "aom/chi/abicons/longShot.png"
 			},
 			"shooter": {
@@ -870,7 +870,7 @@
 		"abilities": {
 			"b0_no_distance_penalty": {
 				"type": "NO_DISTANCE_PENALTY",
-				"description": "{Hundred-Pace Archery}\nNo range penalty",
+				"description": "{Hundred-Pace Archery}\nRanged attacks always deal full damage, regardless of distance.",
 				"icon": "aom/chi/abicons/longShot.png"
 			},
 			"shooter": {
@@ -880,7 +880,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiIgnite",
 				"val": 3,
-				"description": "{Fire Arrows}\nTargets burn 2 rounds,\n3 per 10 archers each round",
+				"description": "{Fire Arrows}\nTargets burn for 2 rounds, taking 3 damage per 10 archers each round.",
 				"icon": "aom/chi/abicons/fireArrow.png",
 				"addInfo": {
 					"turns": 2,
@@ -1115,7 +1115,7 @@
 		"abilities": {
 			"b0_no_distance_penalty": {
 				"type": "NO_DISTANCE_PENALTY",
-				"description": "{Hundred-Pace Archery}\nNo range penalty",
+				"description": "{Hundred-Pace Archery}\nRanged attacks always deal full damage, regardless of distance.",
 				"icon": "aom/chi/abicons/longShot.png"
 			},
 			"shooter": {
@@ -1355,7 +1355,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiDread",
 				"val": 1,
-				"description": "{Bane Beast}\nAfter each move, adjacent\nenemies Morale -1 (1 round)",
+				"description": "{Bane Beast}\nAfter each move, reduces the morale of adjacent enemies by 1 for 1 round.",
 				"icon": "aom/chi/abicons/dread.png",
 				"addInfo": {
 					"mode": "dread"
@@ -1555,7 +1555,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiDread",
 				"val": 1,
-				"description": "{Bane Beast}\nAfter each move, adjacent\nenemies Morale -1 (1 round)",
+				"description": "{Bane Beast}\nAfter each move, reduces the morale of adjacent enemies by 1 for 1 round.",
 				"icon": "aom/chi/abicons/dread.png",
 				"addInfo": {
 					"mode": "dread"
@@ -1573,7 +1573,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiTrail",
 				"val": 10,
-				"description": "{Venom Path}\nAfter each move, adjacent\nenemies are poisoned",
+				"description": "{Venom Path}\nAfter each move, adjacent enemies are poisoned.",
 				"icon": "aom/chi/abicons/poisonTrail.png",
 				"addInfo": {
 					"mode": "poison"
@@ -1772,7 +1772,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiDread",
 				"val": 1,
-				"description": "{Bane Beast}\nAfter each move, adjacent\nenemies Morale -1 (1 round)",
+				"description": "{Bane Beast}\nAfter each move, reduces the morale of adjacent enemies by 1 for 1 round.",
 				"icon": "aom/chi/abicons/dread.png",
 				"addInfo": {
 					"mode": "dread"
@@ -1787,7 +1787,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiTrail",
 				"val": 20,
-				"description": "{Scorched Path}\nAfter moving, adjacent foes\nburn 1 round (2 per Fei)",
+				"description": "{Scorched Path}\nAfter each move, adjacent enemies burn for 1 round, taking 2 damage per Fei.",
 				"icon": "aom/chi/abicons/fireTrail.png",
 				"addInfo": {
 					"mode": "fire"
@@ -1986,7 +1986,7 @@
 				"type": "HATES_TRAIT",
 				"subtype": "UNDEAD",
 				"val": 20,
-				"description": "{Ward Evil}\n+20% damage vs undead\nand demons",
+				"description": "{Ward Evil}\nDeals 20% extra damage to undead and demons.",
 				"icon": "aom/chi/abicons/bixie.png"
 			},
 			"b1_aom_myth": {
@@ -2183,7 +2183,7 @@
 				"type": "HATES_TRAIT",
 				"subtype": "UNDEAD",
 				"val": 20,
-				"description": "{Ward Evil}\n+20% damage vs undead\nand demons",
+				"description": "{Ward Evil}\nDeals 20% extra damage to undead and demons.",
 				"icon": "aom/chi/abicons/bixie.png"
 			},
 			"b0_additional_retaliation": {
@@ -2194,7 +2194,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiDevour",
 				"val": 12,
-				"description": "{Swallowing Gold}\nHeals 12% of the HP of the\nfoes it kills by attacking",
+				"description": "{Swallowing Gold}\nHeals 12% of the health of enemies killed by its attacks.",
 				"icon": "aom/chi/abicons/gold.png",
 				"addInfo": {
 					"mode": "gold"
@@ -2393,7 +2393,7 @@
 				"type": "HATES_TRAIT",
 				"subtype": "UNDEAD",
 				"val": 20,
-				"description": "{Ward Evil}\n+20% damage vs undead\nand demons",
+				"description": "{Ward Evil}\nDeals 20% extra damage to undead and demons.",
 				"icon": "aom/chi/abicons/bixie.png"
 			},
 			"flying": {
@@ -2403,7 +2403,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiLeap",
 				"val": 30,
-				"description": "{Swoop}\nMelee after moving: 30% to\nfoes around the target",
+				"description": "{Swoop}\nAfter moving, melee attacks deal 30% of the damage to enemies around the target.",
 				"icon": "aom/chi/abicons/pounce.png"
 			},
 			"b1_aom_myth": {
@@ -2599,7 +2599,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiGuard",
 				"val": 10,
-				"description": "{Ridge Guard}\nThe first attack it takes\neach round deals 10% less",
+				"description": "{Ridge Guard}\nThe first attack it takes each round deals 10% less.",
 				"icon": "aom/chi/abicons/spine.png",
 				"addInfo": {
 					"mode": "first"
@@ -2799,7 +2799,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiGuard",
 				"val": 12,
-				"description": "{Ridge Guard}\nThe first attack it takes\neach round deals 12% less",
+				"description": "{Ridge Guard}\nThe first attack it takes each round deals 12% less.",
 				"icon": "aom/chi/abicons/spine.png",
 				"addInfo": {
 					"mode": "first"
@@ -3008,7 +3008,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiGuard",
 				"val": 10,
-				"description": "{Ridge Guard}\nThe first attack it takes\neach round deals 10% less",
+				"description": "{Ridge Guard}\nThe first attack it takes each round deals 10% less.",
 				"icon": "aom/chi/abicons/spine.png",
 				"addInfo": {
 					"mode": "first"
@@ -3018,7 +3018,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiWallGuard",
 				"val": 3,
-				"description": "{Firewarden}\nIn town defense, siege shots\ncan't break walls for 3 rds",
+				"description": "{Firewarden}\nWhen defending a town, siege shots cannot damage the walls for 3 rounds.",
 				"icon": "aom/chi/abicons/wallGuard.png"
 			},
 			"b4_aom_myth": {
@@ -3214,7 +3214,7 @@
 				"type": "MORALE",
 				"val": 1,
 				"propagator": "ARMY",
-				"description": "{Benevolent Beast}\nYour whole army Morale +1",
+				"description": "{Benevolent Beast}\nIncreases allied morale by 1.",
 				"icon": "aom/chi/abicons/renshou.png"
 			},
 			"b1_aom_myth": {
@@ -3411,14 +3411,14 @@
 				"type": "MORALE",
 				"val": 1,
 				"propagator": "ARMY",
-				"description": "{Benevolent Beast}\nYour whole army Morale +1",
+				"description": "{Benevolent Beast}\nIncreases allied morale by 1.",
 				"icon": "aom/chi/abicons/renshou.png"
 			},
 			"b0_battle_event_trigger": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiHeal",
 				"val": 8,
-				"description": "{Auspice}\nRound start: heals self and\nhurt allies in 3 hexes, 8 ea",
+				"description": "{Auspice}\nEach round heals itself and wounded allies within 3 hexes, 8 hit points per creature.",
 				"icon": "aom/chi/abicons/auspice.png",
 				"addInfo": {
 					"range": 3
@@ -3617,13 +3617,13 @@
 				"type": "MORALE",
 				"val": 1,
 				"propagator": "ARMY",
-				"description": "{Benevolent Beast}\nYour whole army Morale +1",
+				"description": "{Benevolent Beast}\nIncreases allied morale by 1.",
 				"icon": "aom/chi/abicons/renshou.png"
 			},
 			"b0_two_hex_attack_breath": {
 				"type": "TWO_HEX_ATTACK_BREATH",
 				"val": 0,
-				"description": "{Searing Breath}\nAlso hits the hex behind;\nburns 3 per Qilin",
+				"description": "{Searing Breath}\nAttacks also hit the unit behind the target. Targets burn for 3 damage per Qilin.",
 				"icon": "aom/chi/abicons/breath.png"
 			},
 			"b1_battle_event_trigger": {
@@ -3827,7 +3827,7 @@
 			"b0_bibao": {
 				"type": "UNLIMITED_RETALIATIONS",
 				"val": 0,
-				"description": "{Vengeful}\nRetaliates every attack",
+				"description": "{Vengeful}\nThis unit can retaliate against an unlimited number of attacks.",
 				"icon": "aom/chi/abicons/bibao.png"
 			},
 			"b3_aom_myth": {
@@ -4024,7 +4024,7 @@
 			"b0_bibao": {
 				"type": "UNLIMITED_RETALIATIONS",
 				"val": 0,
-				"description": "{Vengeful}\nRetaliates every attack",
+				"description": "{Vengeful}\nThis unit can retaliate against an unlimited number of attacks.",
 				"icon": "aom/chi/abicons/bibao.png"
 			},
 			"b0_blocks_retaliation": {
@@ -4035,7 +4035,7 @@
 				"type": "SPELLCASTER",
 				"val": 3,
 				"subtype": "aomChiFlashGlare",
-				"description": "{Flash Strike}\nBlinks into the enemy, 100%\nto all around, cooldown 3",
+				"description": "{Flash Strike}\nBlinks into the enemy for 100% damage to all around it. Recharges for 3 rounds.",
 				"icon": "aom/chi/abicons/flash.png"
 			},
 			"b2_casts": {
@@ -4242,14 +4242,14 @@
 			"b0_bibao": {
 				"type": "UNLIMITED_RETALIATIONS",
 				"val": 0,
-				"description": "{Vengeful}\nRetaliates every attack",
+				"description": "{Vengeful}\nThis unit can retaliate against an unlimited number of attacks.",
 				"icon": "aom/chi/abicons/bibao.png"
 			},
 			"b0_battle_event_trigger": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"val": 20,
 				"subtype": "lifeDrain",
-				"description": "{Life Drain}\n20% of damage dealt\nheals this stack",
+				"description": "{Life Drain}\n20% of damage dealt heals this stack.",
 				"icon": "aom/chi/abicons/drain.png"
 			},
 			"b3_battle_event_trigger": {
@@ -4266,7 +4266,7 @@
 			"b5_aom_chi_flash_rage": {
 				"type": "AOM_CHI_FLASH_RAGE",
 				"val": 1,
-				"description": "{Flash Strike, Killing Rage}\nFlash 60%, cooldown 3; acts\nagain after wiping a stack",
+				"description": "{Flash Strike, Killing Rage}\nFlash Strike deals 60% damage every 3 rounds. Acts again after destroying a stack.",
 				"icon": "aom/chi/abicons/flash.png"
 			}
 		},
@@ -4461,7 +4461,7 @@
 				"limiters": [
 					"OPPOSITE_SIDE"
 				],
-				"description": "{Dragon Majesty}\nEnemy army Morale -1",
+				"description": "{Dragon Majesty}\nLowers the morale of enemy units by 1.",
 				"icon": "aom/chi/abicons/longwei.png"
 			},
 			"flying": {
@@ -4677,7 +4677,7 @@
 				"limiters": [
 					"OPPOSITE_SIDE"
 				],
-				"description": "{Dragon Majesty}\nEnemy army Morale -1",
+				"description": "{Dragon Majesty}\nLowers the morale of enemy units by 1.",
 				"icon": "aom/chi/abicons/longwei.png"
 			},
 			"flying": {
@@ -4696,7 +4696,7 @@
 				"type": "SPELLCASTER",
 				"val": 3,
 				"subtype": "aomChiThunderStrong",
-				"description": "{Thunder Wrath}\n2 bolts at dense foes, 70%\nto each stack, cooldown 3",
+				"description": "{Thunder Wrath}\nEvery 3 rounds, 2 bolts strike enemy groups for 70% damage to each stack.",
 				"icon": "aom/chi/abicons/thunder.png"
 			},
 			"b3_casts": {
@@ -4915,7 +4915,7 @@
 				"limiters": [
 					"OPPOSITE_SIDE"
 				],
-				"description": "{Dragon Majesty}\nEnemy army Morale -1",
+				"description": "{Dragon Majesty}\nLowers the morale of enemy units by 1.",
 				"icon": "aom/chi/abicons/longwei.png"
 			},
 			"flying": {
@@ -4934,7 +4934,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiRain",
 				"val": 60,
-				"description": "{Sweet Rain}\nRound start: living allies\nheal 60 per dragon, no fire",
+				"description": "{Sweet Rain}\nEach round living allies heal 60 hit points per dragon and fires are put out.",
 				"icon": "aom/chi/abicons/rain.png"
 			},
 			"b3_aom_myth": {
@@ -5138,7 +5138,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "KAD_MOUNTED",
-				"description": "{Cheval de Frise}\n+50% damage vs cavalry\nand mounted units",
+				"description": "{Cheval de Frise}\nDeals 50% extra damage to cavalry and mounted units.",
 				"icon": "aom/chi/abicons/antiCav.png"
 			}
 		},
@@ -5329,7 +5329,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "SHOOTER",
-				"description": "{Breaking Ranks}\n+50% damage vs shooters",
+				"description": "{Breaking Ranks}\nDeals 50% extra damage to shooters.",
 				"icon": "aom/chi/abicons/antiShooter.png"
 			}
 		},
@@ -5559,7 +5559,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiDismount",
 				"val": 100,
-				"description": "{Fight On Foot}\nWhen it dies, as many\nDismounted Riders fight on",
+				"description": "{Fight On Foot}\nWhen it dies, as many Dismounted Riders fight on.",
 				"icon": "aom/chi/abicons/dismount.png"
 			},
 			"b1_kad_mounted": {
@@ -5939,7 +5939,7 @@
 			"b0_no_melee_penalty": {
 				"type": "NO_MELEE_PENALTY",
 				"val": 0,
-				"description": "{Mounted Archery}\n1 arrow, can move after it;\nno melee penalty",
+				"description": "{Mounted Archery}\nThis unit has 1 shot, can move after shooting and has no melee penalty.",
 				"icon": "aom/chi/abicons/horseArcher.png"
 			},
 			"b1_aom_chi_skirmish": {
@@ -6192,7 +6192,7 @@
 			"b0_additional_attack": {
 				"type": "ADDITIONAL_ATTACK",
 				"val": 3,
-				"description": "{Volley}\nShoots four bolts at once",
+				"description": "{Volley}\nShoots four bolts at once.",
 				"icon": "aom/chi/abicons/repeater.png"
 			}
 		},
@@ -6430,7 +6430,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiDecay",
 				"val": 15,
-				"description": "{Cracking Clay}\nRound start: loses 15% of\nits current health",
+				"description": "{Cracking Clay}\nLoses 15% of its current health at the start of each round.",
 				"icon": "aom/chi/abicons/crack.png"
 			}
 		},
@@ -6501,7 +6501,7 @@
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"val": -50,
 				"subtype": "damageTypeAll",
-				"description": "{Brittle}\nDamage taken +50%",
+				"description": "{Brittle}\nIncreases damage taken by 50%.",
 				"icon": "aom/chi/abicons/brittle.png"
 			}
 		},
@@ -6566,7 +6566,7 @@
 				"type": "SPELLCASTER",
 				"val": 3,
 				"subtype": "aomChiSkyLantern",
-				"description": "{Sky Lanterns}\nOnce per battle: 1 lantern\nper 2 pioneers",
+				"description": "{Sky Lanterns}\nOnce per battle, releases a stack of Sky Lanterns, 1 for every 2 pioneers.",
 				"icon": "aom/chi/abicons/lantern.png"
 			},
 			"b1_casts": {
@@ -6674,7 +6674,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiLantern",
 				"val": 3,
-				"description": "{Light and Sky Fire}\nAdjacent foes Defense -3;\nshot down: 6 fire/lantern",
+				"description": "{Light and Sky Fire}\nAdjacent enemies lose 3 Defense. When shot down, deals 6 damage per lantern.",
 				"icon": "aom/chi/abicons/skyFire.png",
 				"addInfo": {
 					"fire": 6
@@ -6740,7 +6740,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiLegend",
 				"val": 1,
-				"description": "{True Form}\nOnce, unless summoned: rises\nas its True form on death",
+				"description": "{True Form}\nOnce per battle, rises in its True form when destroyed, unless it was summoned.",
 				"icon": "aom/chi/abicons/trueQinglong.png",
 				"addInfo": {
 					"mode": "titanize",
@@ -6762,7 +6762,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiChain",
 				"val": 50,
-				"description": "{Chain Water}\nShots leap to 2 more foes\nin 3 hexes: 50%, then 25%",
+				"description": "{Chain Water}\nShots leap to 2 more enemies within 3 hexes, dealing 50% and 25% damage.",
 				"icon": "aom/chi/abicons/waterChain.png",
 				"addInfo": {
 					"jumps": 2
@@ -6866,7 +6866,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiLegend",
 				"val": 1,
-				"description": "{True Form}\nOnce, unless summoned: rises\nas its True form on death",
+				"description": "{True Form}\nOnce per battle, rises in its True form when destroyed, unless it was summoned.",
 				"icon": "aom/chi/abicons/trueBaihu.png",
 				"addInfo": {
 					"mode": "titanize",
@@ -6877,7 +6877,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiStun",
 				"val": 1,
-				"description": "{Pounce}\nFirst target it hits in a\nbattle loses its next turn",
+				"description": "{Pounce}\nFirst target it hits in a battle loses its next turn.",
 				"icon": "aom/chi/abicons/maul.png",
 				"addInfo": {
 					"turns": 1
@@ -6948,7 +6948,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiLegend",
 				"val": 1,
-				"description": "{True Form}\nOnce, unless summoned: rises\nas its True form on death",
+				"description": "{True Form}\nOnce per battle, rises in its True form when destroyed, unless it was summoned.",
 				"icon": "aom/chi/abicons/trueZhuque.png",
 				"addInfo": {
 					"mode": "titanize",
@@ -6967,7 +6967,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiPhoenix",
 				"val": 20,
-				"description": "{Nirvana Fire}\nHeals 20% each round; its\nattacks burn foes 1 round",
+				"description": "{Nirvana Fire}\nHeals 20% of its health every round. Its attacks burn enemies for 1 round.",
 				"icon": "aom/chi/abicons/phoenixFire.png"
 			},
 			"b2_battle_event_trigger": {
@@ -7044,7 +7044,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiLegend",
 				"val": 1,
-				"description": "{True Form}\nOnce, unless summoned: rises\nas its True form on death",
+				"description": "{True Form}\nOnce per battle, rises in its True form when destroyed, unless it was summoned.",
 				"icon": "aom/chi/abicons/trueXuanwu.png",
 				"addInfo": {
 					"mode": "titanize",
@@ -7058,7 +7058,7 @@
 				"addInfo": [
 					0
 				],
-				"description": "{Dark Venom}\n50% chance after attacking\nto poison the target",
+				"description": "{Dark Venom}\nHas a 50% chance after attacking to poison the target.",
 				"icon": "aom/chi/abicons/venom.png"
 			},
 			"b1_aom_myth": {
@@ -7126,7 +7126,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiLegend",
 				"val": 1,
-				"description": "{True Form}\nOnce, unless summoned: rises\nas its True form on death",
+				"description": "{True Form}\nOnce per battle, rises in its True form when destroyed, unless it was summoned.",
 				"icon": "aom/chi/abicons/trueQiongqi.png",
 				"addInfo": {
 					"mode": "titanize",
@@ -7144,7 +7144,7 @@
 				"addInfo": [
 					0
 				],
-				"description": "{Confounding Right and Wrong}\n30% chance after attacking\nto berserk the target",
+				"description": "{Confounding Right and Wrong}\nHas a 30% chance after attacking to berserk the target.",
 				"icon": "aom/chi/abicons/reverse.png"
 			},
 			"b2_aom_myth": {
@@ -7212,7 +7212,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiLegend",
 				"val": 1,
-				"description": "{True Form}\nOnce, unless summoned: rises\nas its True form on death",
+				"description": "{True Form}\nOnce per battle, rises in its True form when destroyed, unless it was summoned.",
 				"icon": "aom/chi/abicons/trueTaowu.png",
 				"addInfo": {
 					"mode": "titanize",
@@ -7222,7 +7222,7 @@
 			"b0_jousting": {
 				"type": "JOUSTING",
 				"val": 5,
-				"description": "{Ramming}\n+5% damage per hex moved;\nknocks the target back a hex",
+				"description": "{Ramming}\nEach hex moved grants +5% damage. Knocks the target back 1 hex.",
 				"icon": "aom/chi/abicons/charge.png"
 			},
 			"b1_aom_myth": {
@@ -7295,7 +7295,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiLegend",
 				"val": 1,
-				"description": "{True Form}\nOnce, unless summoned: rises\nas its True form on death",
+				"description": "{True Form}\nOnce per battle, rises in its True form when destroyed, unless it was summoned.",
 				"icon": "aom/chi/abicons/truePaoxiao.png",
 				"addInfo": {
 					"mode": "titanize",
@@ -7306,7 +7306,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiDevour",
 				"val": 30,
-				"description": "{Devour}\n+50% vs humans, 30% heals;\nanother +50% vs Feydom",
+				"description": "{Devour}\nDeals 50% extra damage to humans, 50% more to Feydom, and drains 30% as life.",
 				"icon": "aom/chi/abicons/devour.png",
 				"addInfo": {
 					"mode": "human"
@@ -7377,7 +7377,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiLegend",
 				"val": 1,
-				"description": "{True Form}\nOnce, unless summoned: rises\nas its True form on death",
+				"description": "{True Form}\nOnce per battle, rises in its True form when destroyed, unless it was summoned.",
 				"icon": "aom/chi/abicons/trueDijiang.png",
 				"addInfo": {
 					"mode": "titanize",
@@ -7391,7 +7391,7 @@
 				"addInfo": [
 					0
 				],
-				"description": "{Chaos}\n30% chance after attacking\nto blind the target",
+				"description": "{Chaos}\nHas a 30% chance after attacking to blind the target.",
 				"icon": "aom/chi/abicons/chaos.png"
 			},
 			"b1_aom_myth": {
@@ -7460,7 +7460,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiValor",
 				"val": 1,
-				"description": "{Undying Will}\nOnce: rises with 1 when it\nfalls, double dmg 2 rounds",
+				"description": "{Undying Will}\nOnce per battle, rises with 1 creature when killed and deals double damage for 2 rounds.",
 				"icon": "aom/chi/abicons/valor.png"
 			},
 			"b1_aom_myth": {
@@ -7624,7 +7624,7 @@
 					"type": "FEARFUL",
 					"valueType": "AT_MOST",
 					"val": 0,
-					"description": "{Fearless}\nImmune to fear"
+					"description": "{Fearless}\nImmune to Fear ability."
 				},
 				"values": [
 					false,
@@ -7684,7 +7684,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiExtra",
 				"val": 30,
-				"description": "{Thunder Whip}\nAfter attacking, lightning\nfor 30% of that hit",
+				"description": "{Thunder Whip}\nAttacks strike the target with lightning for 30% of the damage.",
 				"icon": "aom/chi/abicons/thunderWhip.png",
 				"addInfo": {
 					"school": "air",
@@ -7695,7 +7695,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiPlot",
 				"val": 1,
-				"description": "{Juelong Ridge}\nWith Jiang Ziya, under 30%:\nrefills, thunder attacks",
+				"description": "{Juelong Ridge}\nWith Jiang Ziya, below 30% it regains full strength and attacks with thunder.",
 				"icon": "aom/chi/abicons/plotJuelong.png",
 				"addInfo": {
 					"mode": "juelong"
@@ -7904,14 +7904,14 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiAura",
 				"val": 2,
-				"description": "{Stratagem}\nRound start, after moving:\nadjacent allies Attack +2",
+				"description": "{Stratagem}\nAt the start of each round and after moving, adjacent allies gain +2 Attack.",
 				"icon": "aom/chi/abicons/stratagem.png"
 			},
 			"b1_battle_event_trigger": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiPlot",
 				"val": 1,
-				"description": "{List of Gods}\nWith Wen Zhong: he gains a\nskill of stacks he wipes",
+				"description": "{List of Gods}\nWhen fighting beside Wen Zhong, he gains an ability of each stack he destroys.",
 				"icon": "aom/chi/abicons/plotFengshen.png",
 				"addInfo": {
 					"mode": "fengshen"
@@ -7921,7 +7921,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiPlot",
 				"val": 1,
-				"description": "{Ten Deadly Arrays}\nSame target as Wen Zhong:\n10 hidden traps for 3 rds",
+				"description": "{Ten Deadly Arrays}\nIf it attacks the same target as Wen Zhong, places 10 hidden traps for 3 rounds.",
 				"icon": "aom/chi/abicons/plotShijue.png",
 				"addInfo": {
 					"mode": "shijue"
@@ -8155,7 +8155,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiIgnite",
 				"val": 20,
-				"description": "{Fire-Tipped Spear}\nEnemies he hits burn 1 round",
+				"description": "{Fire-Tipped Spear}\nEnemies he hits burn 1 round.",
 				"icon": "aom/chi/abicons/fireSpear.png",
 				"addInfo": {
 					"turns": 1
@@ -8165,7 +8165,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiPlot",
 				"val": 1,
-				"description": "{Lotus Rebirth}\nWith Li Jing, once: half\nrevives, mind immune",
+				"description": "{Lotus Rebirth}\nOnce per battle, beside Li Jing, half the stack revives, immune to mind spells.",
 				"icon": "aom/chi/abicons/plotLotus.png",
 				"addInfo": {
 					"mode": "lotus"
@@ -8175,7 +8175,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiPlot",
 				"val": 1,
-				"description": "{Golden Pagoda}\nOnce, foe next to Li Jing:\n+50% and trapped 2 rounds",
+				"description": "{Golden Pagoda}\nOnce per battle, an enemy beside Li Jing takes +50% damage and is held 2 rounds.",
 				"icon": "aom/chi/abicons/plotPagoda.png",
 				"addInfo": {
 					"mode": "pagoda"
@@ -8185,7 +8185,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiPlot",
 				"val": 1,
-				"description": "{Stirring the Sea}\nWith Li Jing: enemy dragons,\nflying myths skip round 1",
+				"description": "{Stirring the Sea}\nWith Li Jing, enemy dragons and flying myth units cannot act in the first round.",
 				"icon": "aom/chi/abicons/plotNaohai.png",
 				"addInfo": {
 					"mode": "naohai"
@@ -8389,7 +8389,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiStun",
 				"val": 1,
-				"description": "{Golden Pagoda}\nFirst enemy he shoots in a\nbattle loses its next turn",
+				"description": "{Golden Pagoda}\nFirst enemy he shoots in a battle loses its next turn.",
 				"icon": "aom/chi/abicons/pagoda.png",
 				"addInfo": {
 					"ranged": true,
@@ -8623,14 +8623,14 @@
 			"b0_two_hex_attack_breath": {
 				"type": "TWO_HEX_ATTACK_BREATH",
 				"val": 0,
-				"description": "{Flower Axe}\nAlso hits the hex behind",
+				"description": "{Flower Axe}\nAttacks also hit the unit immediately behind the target.",
 				"icon": "aom/chi/abicons/axe.png"
 			},
 			"b1_battle_event_trigger": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiPlot",
 				"val": 1,
-				"description": "{Splitting Mountains}\nWith Yang Jian: breaks gate\nand wall, clears obstacles",
+				"description": "{Splitting Mountains}\nWhen fighting beside Yang Jian, destroys the gate and a wall, or clears obstacles.",
 				"icon": "aom/chi/abicons/plotQiling.png",
 				"addInfo": {
 					"mode": "qiling"
@@ -8640,7 +8640,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiPlot",
 				"val": 1,
-				"description": "{Battle of Huaguo}\nWith Yang Jian: on death he\ngets the Attack, dog x10",
+				"description": "{Battle of Huaguo}\nWhen it dies beside Yang Jian, he gains its Attack and his dog strikes 10 times.",
 				"icon": "aom/chi/abicons/plotHuaguo.png",
 				"addInfo": {
 					"mode": "huaguo"
@@ -8834,14 +8834,14 @@
 			"b0_no_melee_penalty": {
 				"type": "NO_MELEE_PENALTY",
 				"val": 0,
-				"description": "{Three-Pointed Blade}\nNo melee penalty",
+				"description": "{Three-Pointed Blade}\nThis ranged unit deals full damage in melee.",
 				"icon": "aom/chi/abicons/halberd.png"
 			},
 			"b1_battle_event_trigger": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiExtra",
 				"val": 60,
-				"description": "{Howling Dog}\nAfter his first hit the dog\nbites for 60% more",
+				"description": "{Howling Dog}\nAfter his first hit the dog bites for 60% more.",
 				"icon": "aom/chi/abicons/dog.png",
 				"addInfo": {
 					"once": true,
@@ -8853,7 +8853,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiPlot",
 				"val": 1,
-				"description": "{Splitting the Mountain}\nWith Julingshen: allies by\nhim keep 30% (2 per battle)",
+				"description": "{Splitting the Mountain}\nWith Julingshen, dying adjacent allies keep 30% of their number, twice per battle.",
 				"icon": "aom/chi/abicons/plotPishan.png",
 				"addInfo": {
 					"mode": "pishan"
@@ -9113,13 +9113,13 @@
 				"type": "ADDITIONAL_ATTACK",
 				"val": 1,
 				"icon": "aom/chi/abicons/twinBolt.png",
-				"description": "{Twin Bolts}\nShoots two bolts each turn"
+				"description": "{Twin Bolts}\nShoots two bolts each turn."
 			},
 			"pierce": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiPierce",
 				"val": 50,
-				"description": "{Pierce}\nHalf damage to the enemy\nright behind the target",
+				"description": "{Pierce}\nShots deal half damage to the enemy behind the target.",
 				"icon": "aom/chi/abicons/pierce.png"
 			}
 		},
@@ -9317,7 +9317,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiCaravan",
 				"val": 10,
-				"description": "{Arrow Supply}\nShooters never run out; most\nhurt one heals 10% a round (no revival)",
+				"description": "{Arrow Supply}\nShooters have unlimited shots. Each round heals the most wounded one by 10%.",
 				"icon": "aom/chi/abicons/oxSupply.png"
 			}
 		},
@@ -9432,7 +9432,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiRenzhe",
 				"val": 4,
-				"description": "{Benevolence}\nRound start: heals most hurt\nally (level x4), half nearby",
+				"description": "{Benevolence}\nEach round heals the most wounded ally by hero level x4, and its neighbors by half.",
 				"icon": "aom/chi/abicons/renzhe.png"
 			}
 		}
@@ -9467,14 +9467,14 @@
 			"b0": {
 				"type": "ATTACKS_ALL_ADJACENT",
 				"val": 0,
-				"description": "{Four Arms, Five Weapons}\nAttacks all adjacent enemies",
+				"description": "{Four Arms, Five Weapons}\nAttacks all adjacent enemies.",
 				"icon": "aom/chi/abicons/sibiWubing.png"
 			},
 			"b1": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiLegend",
 				"val": 1,
-				"description": "{Lord of War}\nUnder 30%: fog 2 rounds,\nranged damage taken -50%",
+				"description": "{Lord of War}\nBelow 30% of its strength, fog reduces ranged damage to your army by 50% for 2 rounds.",
 				"icon": "aom/chi/abicons/plotBingzhu.png",
 				"addInfo": {
 					"mode": "bingzhu"
@@ -9668,14 +9668,14 @@
 			"b0": {
 				"type": "NO_DISTANCE_PENALTY",
 				"val": 0,
-				"description": "{Script of Cangjie}\nHis thrown characters hurt\nas much far as near",
+				"description": "{Script of Cangjie}\nHis thrown characters hurt as much far as near.",
 				"icon": "aom/chi/abicons/cangjieWrite.png"
 			},
 			"b1": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiLegend",
 				"val": 1,
-				"description": "{Ghosts Wail}\nUndead he shoots: Morale -3\nand no retaliation this turn",
+				"description": "{Ghosts Wail}\nUndead units he shoots lose 3 morale and cannot retaliate this turn.",
 				"icon": "aom/chi/abicons/plotGuiyeku.png",
 				"addInfo": {
 					"mode": "guiyeku"
@@ -9912,14 +9912,14 @@
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"subtype": "damageTypeMelee",
 				"val": 20,
-				"description": "{Stone Body}\nA rock in human shape:\nmelee damage taken -20%",
+				"description": "{Stone Body}\nReduces physical damage from melee attacks by 20%.",
 				"icon": "aom/chi/abicons/stoneBody.png"
 			},
 			"b1": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiLegend",
 				"val": 1,
-				"description": "{Nine Dragon Fire Cover}\nOnce, Nezha's target: burns\n10% HP for 2 rounds",
+				"description": "{Nine Dragon Fire Cover}\nOnce per battle, the target of Nezha burns for 10% of its health for 2 rounds.",
 				"icon": "aom/chi/abicons/plotJiulong.png",
 				"addInfo": {
 					"mode": "jiulong"
@@ -10155,14 +10155,14 @@
 			"b0": {
 				"type": "NO_WALL_PENALTY",
 				"val": 0,
-				"description": "{Divine Archer}\nHis shots ignore town walls",
+				"description": "{Divine Archer}\nHis shots ignore town walls.",
 				"icon": "aom/chi/abicons/shenshe.png"
 			},
 			"b1": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiLegend",
 				"val": 1,
-				"description": "{Shooting the Suns}\nStart: 9 arrows of 15% each;\none more round after Fusang",
+				"description": "{Shooting the Suns}\nOpens battle with 9 arrows of 15% damage each. Repeats once after visiting Fusang.",
 				"icon": "aom/chi/abicons/plotSheri.png",
 				"addInfo": {
 					"mode": "sheri"
@@ -10373,14 +10373,14 @@
 			"b0": {
 				"type": "ATTACKS_ALL_ADJACENT",
 				"val": 0,
-				"description": "{Four Arms, Five Weapons}\nAttacks all adjacent enemies",
+				"description": "{Four Arms, Five Weapons}\nAttacks all adjacent enemies.",
 				"icon": "aom/chi/abicons/sibiWubing.png"
 			},
 			"b1": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiLegend",
 				"val": 1,
-				"description": "{Lord of War}\nUnder 30%: fog 2 rounds,\nranged damage taken -50%",
+				"description": "{Lord of War}\nBelow 30% of its strength, fog reduces ranged damage to your army by 50% for 2 rounds.",
 				"icon": "aom/chi/abicons/plotBingzhu.png",
 				"addInfo": {
 					"mode": "bingzhu"
@@ -10451,7 +10451,7 @@
 			"b0": {
 				"type": "ATTACKS_ALL_ADJACENT",
 				"val": 0,
-				"description": "{Four Arms, Five Weapons}\nAttacks all adjacent enemies",
+				"description": "{Four Arms, Five Weapons}\nAttacks all adjacent enemies.",
 				"icon": "aom/chi/abicons/sibiWubing.png"
 			},
 			"b1": {
@@ -10462,7 +10462,7 @@
 				"addInfo": {
 					"mode": "titanize"
 				},
-				"description": "{Titan Form}\nOnce: when it falls it rises\nas Titan Chiyou, full HP"
+				"description": "{Titan Form}\nOnce per battle, rises as Titan Chiyou with full health when destroyed."
 			},
 			"b2": {
 				"type": "AOM_CHI_MYTH",
@@ -10534,14 +10534,14 @@
 			"b0": {
 				"type": "ADDITIONAL_ATTACK",
 				"val": 1,
-				"description": "{Moye Sword}\nStrikes twice per attack",
+				"description": "{Moye Sword}\nThis unit attacks twice.",
 				"icon": "aom/chi/abicons/moye.png"
 			},
 			"b1": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiLegend",
 				"val": 1,
-				"description": "{Saving His Father}\nOnce: a dead ally stack is\nback with 30% of its start",
+				"description": "{Saving His Father}\nOnce per battle, a destroyed allied stack returns with 30% of its starting number.",
 				"icon": "aom/chi/abicons/plotJiufu.png",
 				"addInfo": {
 					"mode": "jiufu"
@@ -10732,14 +10732,14 @@
 			"b0": {
 				"type": "BLOCKS_RETALIATION",
 				"val": 0,
-				"description": "{Overlord Halberd}\nNo enemy retaliation",
+				"description": "{Overlord Halberd}\nEnemies cannot retaliate against this unit's melee attacks.",
 				"icon": "aom/chi/abicons/bawangji.png"
 			},
 			"b1": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiLegend",
 				"val": 1,
-				"description": "{Capturing Chiyou}\nHit myth units are held\n1 round (2 per battle)",
+				"description": "{Capturing Chiyou}\nMyth units it hits are held for 1 round, twice per battle.",
 				"icon": "aom/chi/abicons/plotQinyou.png",
 				"addInfo": {
 					"mode": "qinyou"
@@ -10749,7 +10749,7 @@
 				"type": "HATES_TRAIT",
 				"subtype": "AOM_CHI_KIN_CHIYOU",
 				"val": 30,
-				"description": "{Binding Chiyou}\n+30% vs the Chiyou line",
+				"description": "{Binding Chiyou}\nDeals 30% extra damage to the Chiyou line.",
 				"icon": "aom/chi/abicons/kunChiyou.png"
 			}
 		},
@@ -10939,7 +10939,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiValor",
 				"val": 1,
-				"description": "{Undying Will}\nOnce: rises with 1 when it\nfalls, double dmg 2 rounds",
+				"description": "{Undying Will}\nOnce per battle, rises with 1 creature when killed and deals double damage for 2 rounds.",
 				"icon": "aom/chi/abicons/valor.png"
 			},
 			"aomMyth": {
@@ -10957,11 +10957,11 @@
 				"subtype": "damageTypeMelee",
 				"val": 20,
 				"icon": "aom/chi/abicons/ganqi.png",
-				"description": "{Shield and Axe}\nShield left, axe right:\nmelee damage taken -20%"
+				"description": "{Shield and Axe}\nReduces physical damage from melee attacks by 20%."
 			},
 			"wushou": {
 				"type": "MIND_IMMUNITY",
-				"description": "{Headless}\nHas no head: immune to\nmind spells"
+				"description": "{Headless}\nThis unit cannot be targeted by spells that affect its mind."
 			}
 		},
 		"graphics": {
@@ -11114,7 +11114,7 @@
 					"type": "FEARFUL",
 					"valueType": "AT_MOST",
 					"val": 0,
-					"description": "{Fearless}\nImmune to fear"
+					"description": "{Fearless}\nImmune to Fear ability."
 				},
 				"values": [
 					false,
@@ -11187,7 +11187,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiChain",
 				"val": 50,
-				"description": "{Chain Water}\nShots leap to 2 more foes\nin 3 hexes: 50%, then 25%",
+				"description": "{Chain Water}\nShots leap to 2 more enemies within 3 hexes, dealing 50% and 25% damage.",
 				"icon": "aom/chi/abicons/waterChain.png",
 				"addInfo": {
 					"jumps": 2
@@ -11210,7 +11210,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiTrueBeast",
 				"val": 1,
-				"description": "{Azure Rain}\nOnce, round start: all foes\n1 hit; allies heal 10% (no revival)",
+				"description": "{Azure Rain}\nOnce per battle, strikes all enemies with one attack and heals allies by 10%.",
 				"icon": "aom/chi/abicons/trueQinglong.png",
 				"addInfo": {
 					"mode": "qinglong"
@@ -11310,7 +11310,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiStun",
 				"val": 1,
-				"description": "{Pounce}\nFirst target it hits in a\nbattle loses its next turn",
+				"description": "{Pounce}\nFirst target it hits in a battle loses its next turn.",
 				"icon": "aom/chi/abicons/maul.png",
 				"addInfo": {
 					"turns": 1
@@ -11325,7 +11325,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiTrueBeast",
 				"val": 1,
-				"description": "{White Tiger Roar}\nOnce, round start: all foes\n1.2 hits, Morale -3 2 rds",
+				"description": "{White Tiger Roar}\nOnce per battle, strikes all enemies for 1.2x damage and -3 morale for 2 rounds.",
 				"icon": "aom/chi/abicons/trueBaihu.png",
 				"addInfo": {
 					"mode": "baihu"
@@ -11408,7 +11408,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiPhoenix",
 				"val": 20,
-				"description": "{Nirvana Fire}\nHeals 20% each round; its\nattacks burn foes 1 round",
+				"description": "{Nirvana Fire}\nHeals 20% of its health every round. Its attacks burn enemies for 1 round.",
 				"icon": "aom/chi/abicons/phoenixFire.png"
 			},
 			"b2_battle_event_trigger": {
@@ -11429,7 +11429,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiTrueBeast",
 				"val": 1,
-				"description": "{Southern Fire}\nOnce, round start: all foes\n1 hit and burn 2 rounds",
+				"description": "{Southern Fire}\nOnce per battle, strikes all enemies with one attack and burns them for 2 rounds.",
 				"icon": "aom/chi/abicons/trueZhuque.png",
 				"addInfo": {
 					"mode": "zhuque"
@@ -11507,7 +11507,7 @@
 				"addInfo": [
 					0
 				],
-				"description": "{Dark Venom}\n50% chance after attacking\nto poison the target",
+				"description": "{Dark Venom}\nHas a 50% chance after attacking to poison the target.",
 				"icon": "aom/chi/abicons/venom.png"
 			},
 			"b1_aom_myth": {
@@ -11519,7 +11519,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiTrueBeast",
 				"val": 1,
-				"description": "{Sea Tide}\nOnce: all foes 0.8 hit and\nSpeed -3; allies Def +8",
+				"description": "{Sea Tide}\nOnce per battle, hits all enemies for 80% and -3 Speed. Allies gain +8 Defense.",
 				"icon": "aom/chi/abicons/trueXuanwu.png",
 				"addInfo": {
 					"mode": "xuanwu"
@@ -11600,7 +11600,7 @@
 				"addInfo": [
 					0
 				],
-				"description": "{Confounding Right and Wrong}\n30% chance after attacking\nto berserk the target",
+				"description": "{Confounding Right and Wrong}\nHas a 30% chance after attacking to berserk the target.",
 				"icon": "aom/chi/abicons/reverse.png"
 			},
 			"b2_aom_myth": {
@@ -11612,7 +11612,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiTrueBeast",
 				"val": 1,
-				"description": "{Punishing the Good}\nOnce, round start: all foes\n0.8 hit, buffs dispelled",
+				"description": "{Punishing the Good}\nOnce per battle, strikes all enemies for 80% damage and dispels their good spells.",
 				"icon": "aom/chi/abicons/trueQiongqi.png",
 				"addInfo": {
 					"mode": "qiongqi"
@@ -11685,7 +11685,7 @@
 			"b0_jousting": {
 				"type": "JOUSTING",
 				"val": 5,
-				"description": "{Ramming}\n+5% damage per hex moved;\nknocks the target back a hex",
+				"description": "{Ramming}\nEach hex moved grants +5% damage. Knocks the target back 1 hex.",
 				"icon": "aom/chi/abicons/charge.png"
 			},
 			"b1_aom_myth": {
@@ -11702,7 +11702,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiTrueBeast",
 				"val": 1,
-				"description": "{Rampage}\nOnce, round start: all foes\n0.8 hit, 2 biggest stunned",
+				"description": "{Rampage}\nOnce per battle, strikes all enemies for 80% damage and stuns the 2 largest stacks.",
 				"icon": "aom/chi/abicons/trueTaowu.png",
 				"addInfo": {
 					"mode": "taowu"
@@ -11776,7 +11776,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiDevour",
 				"val": 30,
-				"description": "{Devour}\n+50% vs humans, 30% heals;\nanother +50% vs Feydom",
+				"description": "{Devour}\nDeals 50% extra damage to humans, 50% more to Feydom, and drains 30% as life.",
 				"icon": "aom/chi/abicons/devour.png",
 				"addInfo": {
 					"mode": "human"
@@ -11791,7 +11791,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiTrueBeast",
 				"val": 1,
-				"description": "{Devouring Heaven}\nOnce, round start: all foes\n0.8 hit; heals half of it",
+				"description": "{Devouring Heaven}\nOnce per battle, strikes all enemies for 80% damage and heals half of it.",
 				"icon": "aom/chi/abicons/truePaoxiao.png",
 				"addInfo": {
 					"mode": "paoxiao"
@@ -11868,7 +11868,7 @@
 				"addInfo": [
 					0
 				],
-				"description": "{Chaos}\n30% chance after attacking\nto blind the target",
+				"description": "{Chaos}\nHas a 30% chance after attacking to blind the target.",
 				"icon": "aom/chi/abicons/chaos.png"
 			},
 			"b1_aom_myth": {
@@ -11880,7 +11880,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomChiTrueBeast",
 				"val": 1,
-				"description": "{Faceless Chaos}\nOnce, round start: all foes\n0.8 hit, Attack -6 2 rds",
+				"description": "{Faceless Chaos}\nOnce per battle, strikes all enemies for 80% damage. They lose 6 Attack for 2 rounds.",
 				"icon": "aom/chi/abicons/trueDijiang.png",
 				"addInfo": {
 					"mode": "dijiang"

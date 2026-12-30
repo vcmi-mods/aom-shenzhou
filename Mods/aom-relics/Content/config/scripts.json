@@ -13,7 +13,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Relic}\nBattle effects of the\nAge of Mythology relics"
+		"description": "{Relic}\nBattle effects of the Age of Mythology relics."
 	},
 	"aomRlOnce": {
 		"implements": "spellEffect",

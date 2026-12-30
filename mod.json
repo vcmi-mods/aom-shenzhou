@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.7",
+	"version": "0.1.8",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-shenzhou",
 	"modType": "Expansion",
@@ -66,6 +66,10 @@
 			"Some dwelling costs use gems instead of crystal, so the Resource Silo helps: all of it for level 3 and both level 5 dwellings, about half for level 6; the totals are the same",
 			"The Jiji hexagram restores at most 20 health per hero level to each stack (40 when doubled), and stuns at the start of battle cost one round instead of two",
 			"Shorter descriptions for the Three Sovereigns and Heaven and Man skills; the links between the hero lines moved to the wiki page"
+		],
+		"0.1.8": [
+			"Creature abilities, hero specialties and skills are described in the style of the original game: short full sentences instead of notes and symbols. No rules or numbers changed",
+			"The icons of the Three Sovereigns skill in battle stay hidden while they have nothing to show"
 		]
 	},
 	"translations": [

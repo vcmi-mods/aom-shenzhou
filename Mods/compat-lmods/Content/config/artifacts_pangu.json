@@ -292,7 +292,7 @@
 			"Tianshu_ahdts_afxq_afxqfearless": {
 				"type": "FEARFUL",
 				"valueType": "AT_MOST",
-				"description": "{Fearless}\nImmune to fear",
+				"description": "{Fearless}\nImmune to Fear ability.",
 				"val": 0
 			},
 			"Tianshu_ahdts_asnd_asnd2": {
