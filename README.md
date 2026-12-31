@@ -29,6 +29,7 @@
 Submods (optional):
 
 - **Shenzhou Wiki Page** (神州百科): adds a glossary page to the in-game wiki explaining the Ages, the Way of the Three Sovereigns, god powers, the Academy and the myth plots.
+- **Stack Experience** (兵种经验, off by default): turns on stack experience for the whole game, so that veterans can descend as hero units at the Imperial Academy. Creatures of the original game get rank bonuses only with Stack Experience of [In The Wake of Gods](https://github.com/vcmi-mods/wake-of-gods).
 - **English images**: English versions of the pictures with text (the trigram altar beside the hero in battle); used only when the game language is English.
 - **Age of Mythology relics** (神话时代圣物): 49 more relics of other pantheons and their fused sets (Manual of Siege, Pantheon Shrine). Needs [Greek](https://github.com/vcmi-mods/aom-greek) and [Egyptian](https://github.com/vcmi-mods/aom-egyptian).
 - **Compatibility with Atlantis, Norse, Aztec, Greek, Egyptian and Takamagahara** (six submods): load only when [Atlantis](https://github.com/vcmi-mods/aom-atlantean), [Norse](https://github.com/vcmi-mods/aom-norse), [Aztec](https://github.com/vcmi-mods/aom-aztec), [Greek](https://github.com/vcmi-mods/aom-greek), [Egyptian](https://github.com/vcmi-mods/aom-egyptian) or [Takamagahara](https://github.com/vcmi-mods/aom-takamagahara) is enabled, and make their myth units count as myth units for Shenzhou abilities.
