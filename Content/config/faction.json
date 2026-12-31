@@ -2135,7 +2135,7 @@
 				},
 				"special2": {
 					"name": "Imperial Academy",
-					"description": "Descent: while a hero is in town, a veteran at stack experience level 5 can be invested as a hero unit in the upgrade window, paying twice the difference in cost; by the patron of the leading hero, two choices per line:\nDao Swordsman line: Wen Zhong or Huang Tianhua (Fuxi), Nezha or Limu (Nuwa), Julingshen or Chiyou (Shennong);\nFire Archer line: Jiang Ziya or Cangjie (Fuxi), Li Jing or Shiji (Nuwa), Yang Jian or Hou Yi (Shennong).",
+					"description": "Descent: while a hero is in town, a veteran at stack experience level 5 can be invested as a hero unit in the upgrade window, paying twice the difference in cost; by the patron of the leading hero, two choices per line:\nDao Swordsman line: Wen Zhong or Huang Tianhua (Fuxi), Nezha or Limu (Nuwa), Julingshen or Chiyou (Shennong);\nFire Archer line: Jiang Ziya or Cangjie (Fuxi), Li Jing or Shiji (Nuwa), Yang Jian or Hou Yi (Shennong).\nNeeds stack experience, which is off by default: turn on this mod's Stack Experience submod in the launcher.",
 					"cost": {
 						"gold": 2500,
 						"wood": 5,

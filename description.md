@@ -38,6 +38,7 @@ The Shenzhou town of **Age of Mythology: Retold**, set in the primordial world o
 ## Optional submods
 
 - **Wiki page**: explains the mechanics in the in-game wiki.
+- **Stack Experience** (off by default): turns on stack experience for the whole game. Without it veterans cannot descend as hero units at the Imperial Academy. Creatures of the original game get rank bonuses only with In The Wake of Gods.
 - **English images**: English versions of the pictures with text.
 - **Age of Mythology relics**: 49 more relics and two fused sets. Needs Greek and Egyptian.
 - **Compatibility** with Atlantis, Norse, Aztec, Greek, Egyptian and Takamagahara: loads by itself when that mod is enabled, so their myth units count as myth units here too.
@@ -95,6 +96,7 @@ The wall-ramming script is adapted from the batteringRam mod by **Karyoplasma**.
 ## 可选子模组
 
 - **百科**：在游戏内百科里讲解本城机制。
+- **兵种经验**（默认关闭）：为整局游戏开启兵种经验。太学的降神要开了才能用。原版的兵要另装 In The Wake of Gods 才有等级加成。
 - **英文图片**：带字图片的英文版，英文时使用。
 - **神话时代圣物**：其他神系的49件圣物和两套融合宝物，需要希腊和埃及。
 - **兼容**大西洲、北欧、阿兹特克、希腊、埃及、高天原：对方启用时自动加载，让它们的神话兵在本城的能力里也算神话单位。

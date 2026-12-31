@@ -281,7 +281,7 @@
 	"building.aom-shenzhou.aomChinese.special2.bonus.7": "{降神}\n可在太学的城里升级窗口受封降神。",
 	"building.aom-shenzhou.aomChinese.special2.bonus.8": "{降神}\n可在太学的城里升级窗口受封降神。",
 	"building.aom-shenzhou.aomChinese.special2.bonus.9": "{降神}\n可在太学的城里升级窗口受封降神。",
-	"building.aom-shenzhou.aomChinese.special2.description": "降神：英雄在城里时，可在升级窗口把兵种经验达到5级的老兵受封成英雄单位，费用为两者造价之差的两倍，按带兵英雄侍奉的主神，每条线两种任选：\n刀剑手一线：闻仲或黄天化（伏羲）、哪吒或力牧（女娲）、巨灵神或蚩尤（神农）；\n火弓兵一线：姜子牙或仓颉（伏羲）、李靖或石矶（女娲）、杨戬或后羿（神农）。",
+	"building.aom-shenzhou.aomChinese.special2.description": "降神：英雄在城里时，可在升级窗口把兵种经验达到5级的老兵受封成英雄单位，费用为两者造价之差的两倍，按带兵英雄侍奉的主神，每条线两种任选：\n刀剑手一线：闻仲或黄天化（伏羲）、哪吒或力牧（女娲）、巨灵神或蚩尤（神农）；\n火弓兵一线：姜子牙或仓颉（伏羲）、李靖或石矶（女娲）、杨戬或后羿（神农）。\n需要兵种经验，VCMI 默认是关的：在启动器里启用本 mod 的“兵种经验”子 mod。",
 	"building.aom-shenzhou.aomChinese.special2.name": "太学",
 	"building.aom-shenzhou.aomChinese.special3.description": "机关坊每周造2辆铁斧战车，每辆1000金币和1木材，来访英雄可以买下。\n铁斧战车攻城时能像冲车一样撞城门、城墙、箭塔和主堡。\n英雄在城里时点机关坊购买。",
 	"building.aom-shenzhou.aomChinese.special3.name": "机关坊",
