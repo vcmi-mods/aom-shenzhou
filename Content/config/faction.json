@@ -1,7 +1,7 @@
 {
 	"aomChinese": {
 		"name": "Shenzhou",
-		"description": "{Shenzhou}\nAlignment: Neutral, Lawful\nNative terrain: Rough (Highlands if enabled)\nLocation: Jiuzhou - Primordial Wilds\nThe towns of Shenzhou stand among seas of clouds and mountains and revere the Three Sovereigns Fuxi, Nuwa and Shennong. Dao swordsmen and fire archers hold the walls, while the Fei, Pixiu, Chiwen, Qilin, Yazi and Yinglong answer the call from the wilds of the Classic of Mountains and Seas. Age follows age, veterans descend as gods at the Imperial Academy, the central Pillar of Heaven holds up the sky, and the seals of the Four Fiends wait for a hero to break them.",
+		"description": "{Shenzhou}\nAlignment: Neutral, Lawful\nNative terrain: Rough (Highlands if enabled)\nLocation: Jiuzhou - Primordial Wilds\nThe towns of Shenzhou stand among seas of clouds and mountains and revere the Three Sovereigns Fuxi, Nuwa and Shennong. Dao swordsmen and fire archers hold the walls, while the Fei, Pixiu, Chiwen, Qilin, Yazi and Yinglong answer the call from the wilds of the Classic of Mountains and Seas. Age follows age, veterans descend as gods at the Imperial Academy, the central Pillar of Heaven holds up the sky, and the seals of the Four Fiends wait for a hero to break them.\n\n{How to play}: the racial skill Three Sovereigns depends on the hero's class. Heroes of Fuxi cast trigrams, heroes of Nuwa light the twenty-eight mansions and summon the Four Symbols, and heroes of Shennong plant herbs that save the dying. The town advances through the ages as you build, and each age raises creature growth. The in-game wiki (F1) has a full page.",
 		"alignment": "neutral",
 		"nativeTerrain": [
 			"rough"
@@ -499,7 +499,7 @@
 					"cost": {
 						"gold": 1500,
 						"ore": 5,
-						"gems": 2
+						"mercury": 2
 					},
 					"requires": [
 						"allOf",
@@ -517,7 +517,7 @@
 					"cost": {
 						"gold": 1500,
 						"ore": 5,
-						"gems": 2
+						"mercury": 2
 					},
 					"upgrades": "dwellingLvl3"
 				},
@@ -527,7 +527,7 @@
 					"cost": {
 						"gold": 1500,
 						"ore": 5,
-						"gems": 2
+						"mercury": 2
 					},
 					"upgrades": "dwellingUpLvl3",
 					"mode": "auto"
@@ -538,7 +538,7 @@
 					"cost": {
 						"gold": 2000,
 						"wood": 5,
-						"crystal": 3
+						"sulfur": 3
 					},
 					"requires": [
 						"allOf",
@@ -556,7 +556,7 @@
 					"cost": {
 						"gold": 2000,
 						"wood": 5,
-						"crystal": 3
+						"sulfur": 3
 					},
 					"upgrades": "dwellingLvl4"
 				},
@@ -566,7 +566,7 @@
 					"cost": {
 						"gold": 2000,
 						"wood": 5,
-						"crystal": 3
+						"sulfur": 3
 					},
 					"upgrades": "dwellingUpLvl4",
 					"mode": "auto"
@@ -616,7 +616,7 @@
 						"gold": 4500,
 						"wood": 10,
 						"ore": 10,
-						"gems": 5
+						"crystal": 5
 					},
 					"requires": [
 						"allOf",
@@ -633,7 +633,7 @@
 					"description": "The upgraded Qilin Terrace lets you recruit Auspicious Qilin and Flame Qilin, and convert between them in town.",
 					"cost": {
 						"gold": 2000,
-						"gems": 5
+						"crystal": 5
 					},
 					"upgrades": "dwellingLvl6"
 				},
@@ -642,7 +642,7 @@
 					"description": "The upgraded Qilin Terrace lets you recruit Auspicious Qilin and Flame Qilin, and convert between them in town.",
 					"cost": {
 						"gold": 2000,
-						"gems": 5
+						"crystal": 5
 					},
 					"upgrades": "dwellingUpLvl6",
 					"mode": "auto"
